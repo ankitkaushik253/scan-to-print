@@ -74,8 +74,42 @@ section{padding:68px 0}.section-head{text-align:center;margin:0 auto 32px;max-wi
 <div class="contact-grid"><div class="contact-card"><h3>SAI Computers and Technology</h3><p>Computer shop • Print services • Digital assistance</p></div><div class="contact-card"><h3>Contact details</h3><p>WhatsApp: <a href="https://wa.me/919413313483" target="_blank" rel="noopener">9413313483</a></p><p>Email: <a href="mailto:saicomputers.btp@gmail.com">saicomputers.btp@gmail.com</a></p></div></div></div></section>
 </main>
 <footer><div class="wrap foot"><span>© <span id="year"></span> SAI Computers and Technology. All rights reserved.</span><span>Computers • Printing • Digital Services</span></div></footer>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
 <script>
+const firebaseConfig={
+ apiKey:"AIzaSyCLwpWKvhl0rzPklG2jPYXkKwmXRBc3CaQ",
+ authDomain:"sai-computers-admin.firebaseapp.com",
+ projectId:"sai-computers-admin",
+ storageBucket:"sai-computers-admin.firebasestorage.app",
+ messagingSenderId:"700584694367",
+ appId:"1:700584694367:web:3c38cacd86f727468341ea"
+};
+if(!firebase.apps.length) firebase.initializeApp(firebaseConfig);
+const db=firebase.firestore();
 document.getElementById('year').textContent=new Date().getFullYear();
-document.getElementById('printForm').addEventListener('submit',function(e){e.preventDefault();const f=new FormData(this);let msg='New Print Order - SAI Computers and Technology\n';[['name','Name'],['mobile','Mobile'],['type','Print type'],['sides','Sides'],['paper','Paper size'],['orientation','Orientation'],['copies','Copies'],['date','Required date'],['filename','File name'],['notes','Instructions']].forEach(([k,l])=>msg+=l+': '+(f.get(k)||'Not specified')+'\n');msg+='Please confirm the price and order. I will attach the document in this chat.';window.open('https://wa.me/919413313483?text='+encodeURIComponent(msg),'_blank','noopener');});
+document.getElementById('printForm').addEventListener('submit',async function(e){
+ e.preventDefault();
+ const form=this,btn=form.querySelector('button[type="submit"]'),f=new FormData(form);
+ const order={
+  name:String(f.get('name')||'').trim(),mobile:String(f.get('mobile')||'').trim(),
+  printType:String(f.get('type')||''),sides:String(f.get('sides')||''),
+  paperSize:String(f.get('paper')||''),orientation:String(f.get('orientation')||''),
+  copies:Number(f.get('copies')||1),requiredDate:String(f.get('date')||''),
+  filename:String(f.get('filename')||'').trim(),notes:String(f.get('notes')||'').trim(),
+  status:'Pending',paymentStatus:'Pending',createdAt:firebase.firestore.FieldValue.serverTimestamp()
+ };
+ btn.disabled=true;const old=btn.textContent;btn.textContent='Saving order...';
+ try{
+  const ref=await db.collection('printOrders').add(order);
+  let msg='New Print Order - SAI Computers and Technology\\nOrder ID: '+ref.id+'\\n';
+  [['name','Name'],['mobile','Mobile'],['type','Print type'],['sides','Sides'],['paper','Paper size'],['orientation','Orientation'],['copies','Copies'],['date','Required date'],['filename','File name'],['notes','Instructions']].forEach(([k,l])=>msg+=l+': '+(f.get(k)||'Not specified')+'\\n');
+  msg+='Order database mein save ho gaya hai. Please confirm price. I will attach the document in this chat.';
+  window.open('https://wa.me/919413313483?text='+encodeURIComponent(msg),'_blank','noopener');
+  alert('Order save ho gaya! WhatsApp mein details bhej dein aur apni PDF/photo attach karein.');
+  form.reset();
+ }catch(err){alert('Order save nahi hua: '+err.message+'\\nKripya thodi der baad dobara try karein.');}
+ finally{btn.disabled=false;btn.textContent=old;}
+});
 </script>
 </body></html>
