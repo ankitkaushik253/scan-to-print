@@ -35,10 +35,65 @@ button,.linkbtn{border:0;border-radius:11px;padding:13px 17px;font:inherit;font-
 <div class="cards"><div class="card"><b id="totalCount">0</b><span>Total orders</span></div><div class="card"><b id="pendingCount">0</b><span>Pending orders</span></div><div class="card"><b id="paidCount">0</b><span>Paid orders</span></div></div>
 <h3 style="color:#101d35">Print Orders</h3><div class="tablebox"><table><thead><tr><th>Customer</th><th>Mobile</th><th>Print details</th><th>Payment</th><th>Status</th><th>Order date / File</th><th>Actions</th></tr></thead><tbody id="ordersBody"></tbody></table><div class="empty" id="emptyState">Abhi koi order record nahi mila.</div></div>
 <p class="hint">Orders website ke Print Order Form se Firestore mein save hote hain. PDF/photo customer WhatsApp chat mein manually attach karega.</p>
+<hr style="border:0;border-top:1px solid #e4e9f2;margin:30px 0">
+<h3 style="color:#101d35">Vacancy, Jobs & News Manage Karein</h3>
+<p class="hint">Yahan se nayi post publish karein. Active post public website par dikhegi.</p>
+<form id="postForm" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;background:#f8faff;border:1px solid #e4e9f2;padding:18px;border-radius:14px">
+<label>Post type<select id="postCategory" required><option value="Vacancy">New Vacancy</option><option value="Job">Job</option><option value="News">News</option></select></label>
+<label>Title<input id="postTitle" maxlength="100" required placeholder="Post ka title"></label>
+<label style="grid-column:1/-1">Details<textarea id="postDetails" rows="4" maxlength="3000" required placeholder="Puri jankari likhein"></textarea></label>
+<label>Last date (optional)<input id="postDeadline" type="date"></label>
+<label>Link (optional)<input id="postLink" type="url" placeholder="https://..."></label>
+<div style="grid-column:1/-1;display:flex;gap:8px;flex-wrap:wrap"><button class="saveorder" id="publishPostBtn" type="submit">Publish Post</button><button class="secondary" id="cancelEditPost" type="button">Clear</button></div>
+</form>
+<h3 style="color:#101d35;margin-top:25px">Published Posts</h3>
+<div class="tablebox"><table style="min-width:560px"><thead><tr><th>Type</th><th>Title</th><th>Status</th><th>Actions</th></tr></thead><tbody id="postsBody"></tbody></table><div class="empty" id="emptyPosts">Abhi koi post nahi hai.</div></div>
+
 <div class="msg" id="dashMsg" role="status"></div>
 </section>
 </div>
-<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js">
+let editingPostId=null;
+const postForm=document.getElementById('postForm');
+function clearPostForm(){editingPostId=null;postForm.reset();document.getElementById('publishPostBtn').textContent='Publish Post';}
+document.getElementById('cancelEditPost').addEventListener('click',clearPostForm);
+postForm.addEventListener('submit',async e=>{
+ e.preventDefault();
+ const btn=document.getElementById('publishPostBtn');
+ const category=document.getElementById('postCategory').value;
+ const title=document.getElementById('postTitle').value.trim();
+ const details=document.getElementById('postDetails').value.trim();
+ const deadline=document.getElementById('postDeadline').value;
+ const link=document.getElementById('postLink').value.trim();
+ if(link && !/^https:\/\//i.test(link)){dashMsg.textContent='Link https:// se shuru hona chahiye.';return;}
+ btn.disabled=true;btn.textContent='Saving...';
+ const data={category,title,details,deadline,link,active:true,updatedAt:firebase.firestore.FieldValue.serverTimestamp()};
+ try{
+  if(editingPostId){await db.collection('sitePosts').doc(editingPostId).update(data);}
+  else{data.createdAt=firebase.firestore.FieldValue.serverTimestamp();data.createdBy=auth.currentUser.email;await db.collection('sitePosts').add(data);}
+  dashMsg.style.color='#087f5b';dashMsg.textContent='Post website par save ho gayi.';
+  clearPostForm();await loadPosts();
+ }catch(err){dashMsg.style.color='#b42318';dashMsg.textContent='Post save nahi hui: '+err.message;}
+ finally{btn.disabled=false;btn.textContent=editingPostId?'Update Post':'Publish Post';}
+});
+async function loadPosts(){
+ const body=document.getElementById('postsBody');if(!body)return;body.innerHTML='';
+ try{
+  const snap=await db.collection('sitePosts').orderBy('createdAt','desc').limit(100).get();
+  document.getElementById('emptyPosts').classList.toggle('hidden',!snap.empty);
+  snap.forEach(doc=>{
+   const p=doc.data(),tr=document.createElement('tr');
+   [p.category||'',p.title||'',p.active===false?'Hidden':'Live'].forEach(v=>{const td=document.createElement('td');td.textContent=v;tr.appendChild(td);});
+   const td=document.createElement('td');
+   const edit=document.createElement('button');edit.className='saveorder';edit.textContent='Edit';
+   edit.addEventListener('click',()=>{editingPostId=doc.id;document.getElementById('postCategory').value=p.category||'News';document.getElementById('postTitle').value=p.title||'';document.getElementById('postDetails').value=p.details||'';document.getElementById('postDeadline').value=p.deadline||'';document.getElementById('postLink').value=p.link||'';document.getElementById('publishPostBtn').textContent='Update Post';postForm.scrollIntoView({behavior:'smooth',block:'center'});});
+   const del=document.createElement('button');del.className='deleteorder';del.textContent='Delete';del.style.marginLeft='6px';
+   del.addEventListener('click',async()=>{if(!confirm('Is post ko delete karein?'))return;try{await doc.ref.delete();dashMsg.textContent='Post delete ho gayi.';await loadPosts();}catch(err){dashMsg.textContent='Delete nahi hua: '+err.message;}});
+   td.append(edit,del);tr.appendChild(td);body.appendChild(tr);
+  });
+ }catch(err){dashMsg.textContent='Posts load nahi hui. Firestore Rules update karein: '+err.message;}
+}
+</script>
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
 <script>
@@ -59,7 +114,7 @@ function showUser(user){
  const allowed=user && user.email && user.email.toLowerCase()===ADMIN_EMAIL;
  loginPanel.classList.toggle("hidden",!!allowed); dashboard.classList.toggle("hidden",!allowed);
  if(user && !allowed){auth.signOut();loginMsg.textContent="Is email ko admin access nahi hai.";return;}
- if(allowed){document.getElementById("signedIn").textContent="Logged in as "+user.email;loadOrders();}
+ if(allowed){document.getElementById("signedIn").textContent="Logged in as "+user.email;loadOrders();loadPosts();}
 }
 auth.onAuthStateChanged(showUser);
 document.getElementById("loginForm").addEventListener("submit",async e=>{
