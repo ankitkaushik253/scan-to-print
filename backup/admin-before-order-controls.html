@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101d35">
+<title>Admin Login | SAI Computers and Technology</title>
+<style>
+:root{--navy:#101d35;--blue:#2457e6;--ink:#19243a;--muted:#66748b;--line:#e4e9f2;--bg:#f3f6fb}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(135deg,#edf3ff,#f8fbff 55%,#e7f8fa);font-family:Inter,system-ui,Arial,sans-serif;color:var(--ink);min-height:100vh;display:grid;place-items:center;padding:22px}
+.wrap{width:min(960px,100%);display:grid;grid-template-columns:1fr 1fr;background:#fff;border:1px solid var(--line);border-radius:24px;overflow:hidden;box-shadow:0 25px 70px #132b5018}
+.info{padding:48px;background:linear-gradient(145deg,#101d35,#194477);color:#fff;display:flex;flex-direction:column;justify-content:space-between;min-height:510px}
+.brand{font-size:21px;font-weight:850;line-height:1.25}.brand small{display:block;font-size:10px;letter-spacing:1.5px;color:#b8d1f4;margin-top:7px}
+.info h1{font-size:38px;line-height:1.1;letter-spacing:-1.5px;margin:65px 0 12px}.info p{color:#d0def2;max-width:350px;font-size:14px}
+.chip{display:inline-block;border:1px solid #ffffff35;border-radius:30px;padding:8px 12px;font-size:11px;color:#dceaff;width:max-content}
+.panel{padding:48px;display:flex;flex-direction:column;justify-content:center}.panel h2{margin:0;color:var(--navy);font-size:28px}.muted{color:var(--muted);font-size:13px;margin:7px 0 25px}
+label{display:block;font-size:12px;font-weight:750;color:#53617a;margin:14px 0 6px}input{width:100%;padding:13px 14px;border:1px solid #dbe2ed;border-radius:11px;font:inherit;outline:none}input:focus{border-color:#6b91ff;box-shadow:0 0 0 3px #2457e615}
+button,.linkbtn{border:0;border-radius:11px;padding:13px 17px;font:inherit;font-weight:800;cursor:pointer;text-decoration:none;display:inline-flex;justify-content:center;align-items:center}
+.primary{background:var(--blue);color:#fff;width:100%;margin-top:22px}.secondary{background:#eaf0ff;color:#2149bd}.top{display:flex;justify-content:space-between;align-items:center;gap:12px}.status{font-size:12px;color:#0b936d;background:#e8faf3;padding:7px 10px;border-radius:20px}
+.msg{font-size:13px;margin-top:14px;color:#b42318;min-height:18px}.hidden{display:none!important}
+.dashboard{grid-column:1/-1;padding:32px}.dashhead{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}.dashhead h2{margin:0;color:var(--navy)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin:22px 0}.card{border:1px solid var(--line);border-radius:14px;padding:17px;background:#fbfcff}.card b{display:block;font-size:25px;color:var(--navy)}.card span{font-size:12px;color:var(--muted)}
+.tablebox{overflow:auto;border:1px solid var(--line);border-radius:14px}table{border-collapse:collapse;width:100%;min-width:650px}th,td{text-align:left;padding:13px;border-bottom:1px solid var(--line);font-size:12px}th{background:#f5f7fb;color:#53617a}td{color:#28364d}.empty{padding:28px;text-align:center;color:var(--muted);font-size:13px}.hint{font-size:11px;color:var(--muted);margin-top:17px}
+@media(max-width:700px){.wrap{grid-template-columns:1fr}.info{min-height:230px;padding:27px}.info h1{font-size:29px;margin:30px 0 5px}.panel{padding:30px 24px}.dashboard{padding:22px}.cards{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<section class="info"><div class="brand">SAI Computers and Technology<small>COMPUTERS • PRINT • DIGITAL SERVICES</small></div><div><span class="chip">SECURE ADMIN AREA</span><h1>Welcome back.</h1><p>Apne print orders aur website requests ko ek jagah manage karein.</p></div><small style="color:#9db7da">Authorized administrator only</small></section>
+<section class="panel" id="loginPanel">
+<h2>Admin Login</h2><p class="muted">Apne registered admin email se sign in karein.</p>
+<form id="loginForm"><label for="email">Admin Email</label><input id="email" type="email" autocomplete="username" value="saicomputers.btp@gmail.com" required><label for="password">Password</label><input id="password" type="password" autocomplete="current-password" placeholder="Enter your password" required><button class="primary" id="loginBtn" type="submit">Login to Dashboard</button></form>
+<div class="msg" id="loginMsg" role="alert"></div><p class="hint">Password kisi ke saath share na karein. Login Firebase Authentication se verify hota hai.</p>
+</section>
+<section class="dashboard hidden" id="dashboard">
+<div class="dashhead"><div><h2>Admin Dashboard</h2><div class="muted" id="signedIn"></div></div><button class="secondary" id="logoutBtn">Logout</button></div>
+<div class="cards"><div class="card"><b id="totalCount">0</b><span>Total orders</span></div><div class="card"><b id="pendingCount">0</b><span>Pending orders</span></div><div class="card"><b id="paidCount">0</b><span>Paid orders</span></div></div>
+<h3 style="color:#101d35">Print Orders</h3><div class="tablebox"><table><thead><tr><th>Customer</th><th>Mobile</th><th>Print details</th><th>Payment</th><th>Status</th><th>Order date / File</th></tr></thead><tbody id="ordersBody"></tbody></table><div class="empty" id="emptyState">Abhi koi order record nahi mila.</div></div>
+<p class="hint">Orders website ke Print Order Form se Firestore mein save hote hain. PDF/photo customer WhatsApp chat mein manually attach karega.</p>
+<div class="msg" id="dashMsg" role="status"></div>
+</section>
+</div>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+<script>
+const firebaseConfig={
+ apiKey:"AIzaSyCLwpWKvhl0rzPklG2jPYXkKwmXRBc3CaQ",
+ authDomain:"sai-computers-admin.firebaseapp.com",
+ projectId:"sai-computers-admin",
+ storageBucket:"sai-computers-admin.firebasestorage.app",
+ messagingSenderId:"700584694367",
+ appId:"1:700584694367:web:3c38cacd86f727468341ea"
+};
+firebase.initializeApp(firebaseConfig);
+const auth=firebase.auth(), db=firebase.firestore();
+const ADMIN_EMAIL="saicomputers.btp@gmail.com";
+const loginPanel=document.getElementById("loginPanel"), dashboard=document.getElementById("dashboard");
+const loginMsg=document.getElementById("loginMsg"), dashMsg=document.getElementById("dashMsg");
+function showUser(user){
+ const allowed=user && user.email && user.email.toLowerCase()===ADMIN_EMAIL;
+ loginPanel.classList.toggle("hidden",!!allowed); dashboard.classList.toggle("hidden",!allowed);
+ if(user && !allowed){auth.signOut();loginMsg.textContent="Is email ko admin access nahi hai.";return;}
+ if(allowed){document.getElementById("signedIn").textContent="Logged in as "+user.email;loadOrders();}
+}
+auth.onAuthStateChanged(showUser);
+document.getElementById("loginForm").addEventListener("submit",async e=>{
+ e.preventDefault();loginMsg.textContent="";
+ const email=document.getElementById("email").value.trim().toLowerCase();
+ const password=document.getElementById("password").value;
+ if(email!==ADMIN_EMAIL){loginMsg.textContent="Sirf authorized admin email se login karein.";return;}
+ const btn=document.getElementById("loginBtn");btn.disabled=true;btn.textContent="Logging in...";
+ try{await auth.signInWithEmailAndPassword(email,password);}
+ catch(err){loginMsg.textContent=err.code==="auth/invalid-credential"?"Email ya password galat hai.":(err.message||"Login nahi ho paya.");}
+ finally{btn.disabled=false;btn.textContent="Login to Dashboard";document.getElementById("password").value="";}
+});
+document.getElementById("logoutBtn").addEventListener("click",()=>auth.signOut());
+async function loadOrders(){
+ const body=document.getElementById("ordersBody");body.innerHTML="";
+ try{
+  const snap=await db.collection("printOrders").orderBy("createdAt","desc").limit(100).get();
+  let pending=0,paid=0;document.getElementById("totalCount").textContent=snap.size;
+  snap.forEach(doc=>{
+   const o=doc.data(),status=o.status||"Pending",payment=o.paymentStatus||"Pending";
+   if(String(status).toLowerCase()==="pending")pending++;if(String(payment).toLowerCase()==="paid")paid++;
+   const tr=document.createElement("tr");
+   const details=[o.printType||o.type||"—",o.sides||"",o.paperSize||o.paper||"",o.orientation||"",("Copies: "+(o.copies||1)),o.notes||""].filter(Boolean).join(" / ");
+   const when=o.createdAt&&o.createdAt.toDate?o.createdAt.toDate().toLocaleString("en-IN"):"Just now";
+   const file=[o.filename||"No file name",when].join(" • ");
+   const cells=[o.name||o.customerName||"—",o.mobile||o.phone||"—",details,payment,status,file];
+   cells.forEach(v=>{const td=document.createElement("td");td.textContent=String(v);tr.appendChild(td);});body.appendChild(tr);
+  });
+  document.getElementById("pendingCount").textContent=pending;document.getElementById("paidCount").textContent=paid;
+  document.getElementById("emptyState").classList.toggle("hidden",snap.size>0);
+ }catch(err){dashMsg.textContent="Orders load nahi hue. Firestore Rules aur printOrders collection check karein. "+err.message;}
+}
+</script>
+</body></html>
