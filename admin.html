@@ -52,7 +52,23 @@ button,.linkbtn{border:0;border-radius:11px;padding:13px 17px;font:inherit;font-
 <div class="msg" id="dashMsg" role="status"></div>
 </section>
 </div>
-<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js">
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+<script>
+const firebaseConfig={
+ apiKey:"AIzaSyCLwpWKvhl0rzPklG2jPYXkKwmXRBc3CaQ",
+ authDomain:"sai-computers-admin.firebaseapp.com",
+ projectId:"sai-computers-admin",
+ storageBucket:"sai-computers-admin.firebasestorage.app",
+ messagingSenderId:"700584694367",
+ appId:"1:700584694367:web:3c38cacd86f727468341ea"
+};
+firebase.initializeApp(firebaseConfig);
+const auth=firebase.auth(), db=firebase.firestore();
+const ADMIN_EMAIL="saicomputers.btp@gmail.com";
+const loginPanel=document.getElementById("loginPanel"), dashboard=document.getElementById("dashboard");
+const loginMsg=document.getElementById("loginMsg"), dashMsg=document.getElementById("dashMsg");
 let editingPostId=null;
 const postForm=document.getElementById('postForm');
 function clearPostForm(){editingPostId=null;postForm.reset();document.getElementById('publishPostBtn').textContent='Publish Post';}
@@ -93,23 +109,6 @@ async function loadPosts(){
   });
  }catch(err){dashMsg.textContent='Posts load nahi hui. Firestore Rules update karein: '+err.message;}
 }
-</script>
-<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
-<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
-<script>
-const firebaseConfig={
- apiKey:"AIzaSyCLwpWKvhl0rzPklG2jPYXkKwmXRBc3CaQ",
- authDomain:"sai-computers-admin.firebaseapp.com",
- projectId:"sai-computers-admin",
- storageBucket:"sai-computers-admin.firebasestorage.app",
- messagingSenderId:"700584694367",
- appId:"1:700584694367:web:3c38cacd86f727468341ea"
-};
-firebase.initializeApp(firebaseConfig);
-const auth=firebase.auth(), db=firebase.firestore();
-const ADMIN_EMAIL="saicomputers.btp@gmail.com";
-const loginPanel=document.getElementById("loginPanel"), dashboard=document.getElementById("dashboard");
-const loginMsg=document.getElementById("loginMsg"), dashMsg=document.getElementById("dashMsg");
 function showUser(user){
  const allowed=user && user.email && user.email.toLowerCase()===ADMIN_EMAIL;
  loginPanel.classList.toggle("hidden",!!allowed); dashboard.classList.toggle("hidden",!allowed);
