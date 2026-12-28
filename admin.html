@@ -18,7 +18,7 @@ button,.linkbtn{border:0;border-radius:11px;padding:13px 17px;font:inherit;font-
 .primary{background:var(--blue);color:#fff;width:100%;margin-top:22px}.secondary{background:#eaf0ff;color:#2149bd}.top{display:flex;justify-content:space-between;align-items:center;gap:12px}.status{font-size:12px;color:#0b936d;background:#e8faf3;padding:7px 10px;border-radius:20px}
 .msg{font-size:13px;margin-top:14px;color:#b42318;min-height:18px}.hidden{display:none!important}
 .dashboard{grid-column:1/-1;padding:32px}.dashhead{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}.dashhead h2{margin:0;color:var(--navy)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin:22px 0}.card{border:1px solid var(--line);border-radius:14px;padding:17px;background:#fbfcff}.card b{display:block;font-size:25px;color:var(--navy)}.card span{font-size:12px;color:var(--muted)}
-.tablebox{overflow:auto;border:1px solid var(--line);border-radius:14px}table{border-collapse:collapse;width:100%;min-width:650px}th,td{text-align:left;padding:13px;border-bottom:1px solid var(--line);font-size:12px}th{background:#f5f7fb;color:#53617a}td{color:#28364d}.empty{padding:28px;text-align:center;color:var(--muted);font-size:13px}.hint{font-size:11px;color:var(--muted);margin-top:17px}
+.tablebox{overflow:auto;border:1px solid var(--line);border-radius:14px}.actions{min-width:190px}.actions select{width:100%;padding:8px;border:1px solid #dbe2ed;border-radius:8px;margin:3px 0 7px;background:#fff}.actionrow{display:flex;gap:6px}.actionrow button{padding:8px 10px;font-size:11px}.saveorder{background:#2457e6;color:#fff}.deleteorder{background:#fff0f0;color:#b42318}table{border-collapse:collapse;width:100%;min-width:650px}th,td{text-align:left;padding:13px;border-bottom:1px solid var(--line);font-size:12px}th{background:#f5f7fb;color:#53617a}td{color:#28364d}.empty{padding:28px;text-align:center;color:var(--muted);font-size:13px}.hint{font-size:11px;color:var(--muted);margin-top:17px}
 @media(max-width:700px){.wrap{grid-template-columns:1fr}.info{min-height:230px;padding:27px}.info h1{font-size:29px;margin:30px 0 5px}.panel{padding:30px 24px}.dashboard{padding:22px}.cards{grid-template-columns:1fr 1fr}}
 </style>
 </head>
@@ -33,7 +33,7 @@ button,.linkbtn{border:0;border-radius:11px;padding:13px 17px;font:inherit;font-
 <section class="dashboard hidden" id="dashboard">
 <div class="dashhead"><div><h2>Admin Dashboard</h2><div class="muted" id="signedIn"></div></div><button class="secondary" id="logoutBtn">Logout</button></div>
 <div class="cards"><div class="card"><b id="totalCount">0</b><span>Total orders</span></div><div class="card"><b id="pendingCount">0</b><span>Pending orders</span></div><div class="card"><b id="paidCount">0</b><span>Paid orders</span></div></div>
-<h3 style="color:#101d35">Print Orders</h3><div class="tablebox"><table><thead><tr><th>Customer</th><th>Mobile</th><th>Print details</th><th>Payment</th><th>Status</th><th>Order date / File</th></tr></thead><tbody id="ordersBody"></tbody></table><div class="empty" id="emptyState">Abhi koi order record nahi mila.</div></div>
+<h3 style="color:#101d35">Print Orders</h3><div class="tablebox"><table><thead><tr><th>Customer</th><th>Mobile</th><th>Print details</th><th>Payment</th><th>Status</th><th>Order date / File</th><th>Actions</th></tr></thead><tbody id="ordersBody"></tbody></table><div class="empty" id="emptyState">Abhi koi order record nahi mila.</div></div>
 <p class="hint">Orders website ke Print Order Form se Firestore mein save hote hain. PDF/photo customer WhatsApp chat mein manually attach karega.</p>
 <div class="msg" id="dashMsg" role="status"></div>
 </section>
@@ -86,7 +86,29 @@ async function loadOrders(){
    const when=o.createdAt&&o.createdAt.toDate?o.createdAt.toDate().toLocaleString("en-IN"):"Just now";
    const file=[o.filename||"No file name",when].join(" • ");
    const cells=[o.name||o.customerName||"—",o.mobile||o.phone||"—",details,payment,status,file];
-   cells.forEach(v=>{const td=document.createElement("td");td.textContent=String(v);tr.appendChild(td);});body.appendChild(tr);
+   cells.forEach(v=>{const td=document.createElement("td");td.textContent=String(v);tr.appendChild(td);});
+   const actionTd=document.createElement("td");actionTd.className="actions";
+   const paymentSelect=document.createElement("select");
+   ["Pending","Paid","Unpaid"].forEach(v=>{const op=document.createElement("option");op.value=v;op.textContent="Payment: "+v;paymentSelect.appendChild(op);});
+   paymentSelect.value=["Pending","Paid","Unpaid"].includes(payment)?payment:"Pending";
+   const statusSelect=document.createElement("select");
+   ["Pending","Processing","Completed","Cancelled"].forEach(v=>{const op=document.createElement("option");op.value=v;op.textContent="Status: "+v;statusSelect.appendChild(op);});
+   statusSelect.value=["Pending","Processing","Completed","Cancelled"].includes(status)?status:"Pending";
+   const rowBtns=document.createElement("div");rowBtns.className="actionrow";
+   const saveBtn=document.createElement("button");saveBtn.className="saveorder";saveBtn.textContent="Save";
+   saveBtn.addEventListener("click",async()=>{
+    saveBtn.disabled=true;saveBtn.textContent="Saving...";
+    try{await doc.ref.update({paymentStatus:paymentSelect.value,status:statusSelect.value,updatedAt:firebase.firestore.FieldValue.serverTimestamp()});dashMsg.style.color="#087f5b";dashMsg.textContent="Order update ho gaya.";await loadOrders();}
+    catch(err){dashMsg.style.color="#b42318";dashMsg.textContent="Update nahi hua: "+err.message;saveBtn.disabled=false;saveBtn.textContent="Save";}
+   });
+   const deleteBtn=document.createElement("button");deleteBtn.className="deleteorder";deleteBtn.textContent="Delete";
+   deleteBtn.addEventListener("click",async()=>{
+    if(!confirm("Kya aap is order ko delete karna chahte hain?"))return;
+    deleteBtn.disabled=true;deleteBtn.textContent="Deleting...";
+    try{await doc.ref.delete();dashMsg.style.color="#087f5b";dashMsg.textContent="Order delete ho gaya.";await loadOrders();}
+    catch(err){dashMsg.style.color="#b42318";dashMsg.textContent="Delete nahi hua: "+err.message;deleteBtn.disabled=false;deleteBtn.textContent="Delete";}
+   });
+   rowBtns.append(saveBtn,deleteBtn);actionTd.append(paymentSelect,statusSelect,rowBtns);tr.appendChild(actionTd);body.appendChild(tr);
   });
   document.getElementById("pendingCount").textContent=pending;document.getElementById("paidCount").textContent=paid;
   document.getElementById("emptyState").classList.toggle("hidden",snap.size>0);
