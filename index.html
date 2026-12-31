@@ -15,6 +15,13 @@ section{padding:68px 0}.section-head{text-align:center;margin:0 auto 32px;max-wi
 .print{background:linear-gradient(135deg,#101e38,#173b6d);color:white}.print .section-head h2,.print .section-head p{color:white}.print .kicker{color:#8edcf0}.order-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:22px;align-items:start}.formbox{background:white;color:var(--ink);padding:25px;border-radius:20px;box-shadow:0 20px 45px #0002}.formbox h3{margin:0;color:var(--navy)}.sub{color:var(--muted);font-size:13px;margin:3px 0 18px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:13px}label{display:grid;gap:5px;color:#526078;font-size:12px;font-weight:750}input,select,textarea{width:100%;padding:11px 12px;border:1px solid #dce3ed;border-radius:10px;background:#fff;font:inherit;font-size:14px;color:var(--ink);outline:none}input:focus,select:focus,textarea:focus{border-color:#6b91ff;box-shadow:0 0 0 3px #2457e615}.wide{grid-column:1/-1}.formbox button{width:100%;margin-top:4px}.fine{font-size:11px;color:#718097;margin-top:12px;background:#f4f7fc;padding:11px;border-radius:10px}.print-info{padding:12px 4px}.print-info h3{font-size:26px;margin:0 0 8px}.print-info p{color:#c5d3e7;font-size:14px}.checks{list-style:none;padding:0;margin:20px 0}.checks li{margin:10px 0;color:#e2ebf8;font-size:14px}.checks li:before{content:"✓";color:#68e0bd;font-weight:900;margin-right:10px}.printer{display:inline-flex;gap:10px;align-items:center;border:1px solid #ffffff30;padding:11px 14px;border-radius:12px;color:#dce8fa;font-size:12px}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:17px}.contact-card{border:1px solid var(--line);border-radius:18px;background:white;padding:23px}.contact-card h3{margin:0 0 7px;color:var(--navy)}.contact-card p{font-size:14px;color:var(--muted);margin:5px 0}.contact-card a{color:var(--blue);font-weight:700}footer{background:#0b172d;color:#b7c6dc;padding:26px 0;font-size:12px}.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 @media(max-width:800px){.links{display:none}.hero-grid,.order-grid{grid-template-columns:1fr}.hero{padding:55px 0}.cards{grid-template-columns:repeat(2,1fr)}.products{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:540px){.nav{height:70px}.brand{font-size:13px}.mark{width:62px;height:54px}.nav>.btn{padding:10px 12px;font-size:12px}.cards,.products,.contact-grid,.formgrid{grid-template-columns:1fr}.wide{grid-column:auto}h1{letter-spacing:-1.7px}.hero-art{padding:18px}.formbox{padding:18px}section{padding:53px 0}}
+
+.home-banner{width:100%;background:linear-gradient(110deg,#071b50,#0878d7 52%,#f07813);padding:12px 0 0;overflow:hidden}
+.home-banner img{display:block;width:min(1500px,100%);height:auto;max-height:620px;object-fit:contain;margin:0 auto;filter:drop-shadow(0 14px 28px #061b4b40)}
+body{background:radial-gradient(ellipse at 8% 12%,#d4eaff 0,transparent 31%),radial-gradient(ellipse at 94% 30%,#c9f3ff 0,transparent 28%),linear-gradient(145deg,#f7fbff 0%,#eaf2ff 48%,#fff8f0 100%);background-attachment:fixed}
+.card,.product,.contact-card{box-shadow:0 10px 28px #12376b0b}
+.card:hover,.product:hover{border-color:#b8d1ff;box-shadow:0 18px 36px #12376b18}
+@media(max-width:600px){.home-banner{padding:5px 0 0}.home-banner img{max-height:none;width:100%}}
 </style>
 </head>
 <body>
@@ -24,6 +31,7 @@ section{padding:68px 0}.section-head{text-align:center;margin:0 auto 32px;max-wi
 <a class="btn" href="#print">Print Now ↗</a>
 </div></header>
 <main>
+<section class="home-banner" aria-label="SAI Computers and Technology banner"><img src="sai-home-banner.webp" alt="SAI Computers and Technology — eMitra, CSC, GST, ITR and computer services"></section>
 <section class="hero"><div class="wrap hero-grid"><div>
 <span class="eyebrow">YOUR DIGITAL & COMPUTER PARTNER</span>
 <h1>Technology made simple.<br><span class="gradient">Printing made easy.</span></h1>
