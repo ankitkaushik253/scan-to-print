@@ -22,7 +22,7 @@ body{background:radial-gradient(ellipse at 8% 12%,#d4eaff 0,transparent 31%),rad
 .card,.product,.contact-card{box-shadow:0 10px 28px #12376b0b}
 .card:hover,.product:hover{border-color:#b8d1ff;box-shadow:0 18px 36px #12376b18}
 @media(max-width:600px){.home-banner{padding:5px 0 0}.home-banner img{max-height:none;width:100%}}
-</style>
+.result-section{background:#f2f5fa;padding:58px 0}.feed-meta{background:#fff;border:1px solid #dce4ef;border-radius:8px;padding:11px 15px;color:#526078;font-size:12px;margin:0 0 18px}.feed-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}.feed-tab{border:1px solid #cbd5e1;background:#fff;color:#24344e;border-radius:5px;padding:9px 13px;font-size:12px;font-weight:800;cursor:pointer}.feed-tab.active{background:#123c79;color:#fff;border-color:#123c79}.feed-sections{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}.feed-panel{background:#fff;border:1px solid #cfd9e7;border-radius:7px;overflow:hidden;box-shadow:0 4px 14px #172b4d0a}.feed-panel h3{background:#123c79;color:#fff;margin:0;padding:11px 14px;font-size:16px}.feed-list{padding:0;margin:0;list-style:none}.feed-row{border-bottom:1px solid #e6ebf2;padding:10px 13px;display:flex;gap:10px;align-items:flex-start}.feed-row:last-child{border-bottom:0}.feed-row:before{content:"›";font-weight:900;color:#e05a22;font-size:18px;line-height:1.1}.feed-open{padding:0;border:0;background:none;color:#173d78;text-align:left;font:600 13px/1.45 inherit;cursor:pointer}.feed-open:hover{color:#e05a22;text-decoration:underline}.feed-empty{padding:15px;color:#64748b;font-size:13px}.feed-more{display:block;margin:10px 13px 14px;color:#17478a;font-size:12px;font-weight:800;border:0;background:none;cursor:pointer}.feed-disclaimer{font-size:11px;color:#64748b;margin-top:18px}.post-dialog{width:min(680px,calc(100% - 24px));border:0;border-radius:12px;padding:0;box-shadow:0 25px 80px #0b1b3580}.post-dialog::backdrop{background:#08152caa;backdrop-filter:blur(3px)}.dialog-head{background:#123c79;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:12px 17px;font-size:11px;font-weight:900;letter-spacing:.8px}.dialog-head button{border:0;background:#ffffff20;color:#fff;border-radius:6px;padding:7px 10px;cursor:pointer}.dialog-body{padding:22px}.dialog-body h2{font-size:22px;line-height:1.3;color:#152b4c;margin:0 0 18px}.dialog-facts{border:1px solid #e1e7f0;border-radius:8px;overflow:hidden}.dialog-fact{display:grid;grid-template-columns:145px 1fr;gap:12px;padding:10px 12px;border-bottom:1px solid #e8edf3;font-size:13px}.dialog-fact:last-child{border-bottom:0}.dialog-fact strong{color:#314b70}.dialog-fact span{color:#526078}.dialog-links{display:flex;flex-wrap:wrap;gap:9px;margin-top:17px}.dialog-links a{display:inline-block;background:#eaf1ff;color:#164a9a;padding:9px 12px;border-radius:6px;font-size:12px;font-weight:800}.dialog-source{font-size:11px;color:#8491a4;margin:15px 0 0}@media(max-width:720px){.feed-sections{grid-template-columns:1fr}.dialog-fact{grid-template-columns:1fr;gap:3px}}</style>
 </head>
 <body>
 <header><div class="wrap nav">
@@ -81,7 +81,8 @@ body{background:radial-gradient(ellipse at 8% 12%,#d4eaff 0,transparent 31%),rad
 <div class="printer"><span style="font-size:22px">🖨️</span><span><strong>Print desk</strong><br>Order confirmation on WhatsApp</span></div>
 </div></div></div></section>
 
-<section id="updates" class="shop"><div class="wrap"><div class="section-head"><span class="kicker">LATEST UPDATES</span><h2>New Vacancy, Jobs & News</h2><p>Nayi bharti, job opportunities aur zaroori khabrein yahan dekhein.</p></div><div id="publicPosts" class="cards"><div class="card"><p>Latest updates load ho rahe hain...</p></div></div></div></section>
+<section id="updates" class="result-section"><div class="wrap"><div class="section-head"><span class="kicker">SAI SARKARI UPDATE</span><h2>Latest Government Jobs & Results</h2><p>Vacancy, Admit Card, Result, Answer Key aur Admission ki category-wise jankari.</p></div><div class="feed-meta" id="feedMeta">Latest updates load ho rahe hain...</div><div class="feed-tabs" id="feedTabs"></div><div id="publicPosts" class="feed-sections"><div class="feed-loading">Latest updates load ho rahe hain...</div></div><p class="feed-disclaimer">जानकारी उपलब्ध सार्वजनिक सूचनाओं से संकलित है। आवेदन करने से पहले संबंधित विभाग की आधिकारिक अधिसूचना अवश्य जाँचें।</p></div></section>
+<dialog id="postDialog" class="post-dialog"><div class="dialog-head"><span id="dialogCategory">LATEST UPDATE</span><button type="button" id="closePostDialog" aria-label="Close">✕</button></div><div class="dialog-body"><h2 id="dialogTitle"></h2><div id="dialogFacts" class="dialog-facts"></div><div id="dialogLinks" class="dialog-links"></div><p class="dialog-source" id="dialogSource"></p></div></dialog>
 <section id="contact"><div class="wrap"><div class="section-head"><span class="kicker">GET IN TOUCH</span><h2>Let’s get your work done</h2><p>Print order, computer service ya product enquiry — humse sampark karein.</p></div>
 <div class="contact-grid"><div class="contact-card"><h3>SAI Computers and Technology</h3><p>Computer shop • Print services • Digital assistance</p></div><div class="contact-card"><h3>Contact details</h3><p>WhatsApp: <a href="https://wa.me/919413313483" target="_blank" rel="noopener">9413313483</a></p><p>Email: <a href="mailto:saicomputers.btp@gmail.com">saicomputers.btp@gmail.com</a></p></div></div></div></section>
 </main>
@@ -101,51 +102,48 @@ if(!firebase.apps.length) firebase.initializeApp(firebaseConfig);
 const db=firebase.firestore();
 document.getElementById('year').textContent=new Date().getFullYear();
 async function loadPublicPosts(){
- const box=document.getElementById('publicPosts');
- box.innerHTML='';
- const addCard=(p,isAuto=false)=>{
-  const card=document.createElement('article');card.className='card';
-  const icon=document.createElement('div');icon.className='symbol';
-  const cat=p.category||'Latest Updates';
-  icon.textContent=cat==='Latest Jobs'||cat==='Vacancy'?'📢':cat==='Admit Card'?'🎫':cat==='Result'?'🏆':cat==='Answer Key'?'🗝️':cat==='Admission'?'🎓':'📰';
-  const tag=document.createElement('p');tag.style.cssText='color:#2457e6;font-weight:800;font-size:11px;margin:12px 0 0';tag.textContent=cat+(isAuto?' • AUTO UPDATE':'');
-  const title=document.createElement('h3');title.textContent=p.title||'Update';
-  card.append(icon,tag,title);
-  if(p.facts&&p.facts.length){
-   const details=document.createElement('div');details.style.cssText='margin-top:12px;display:grid;gap:8px';
-   p.facts.forEach(f=>{const line=document.createElement('p');line.style.cssText='font-size:12px;color:#526078;margin:0';const strong=document.createElement('strong');strong.textContent=f.label+': ';line.append(strong,document.createTextNode(f.value));details.appendChild(line);});
-   card.appendChild(details);
-  }else if(p.details){const desc=document.createElement('p');desc.style.whiteSpace='pre-wrap';desc.textContent=p.details;card.appendChild(desc);}
-  if(p.deadline){const d=document.createElement('p');d.style.cssText='margin-top:10px;font-size:12px;color:#a15c00';d.textContent='Last date: '+p.deadline;card.appendChild(d);}
-  if(p.officialLinks&&p.officialLinks.length){
-   const links=document.createElement('div');links.style.cssText='display:flex;flex-wrap:wrap;gap:8px;margin-top:14px';
-   p.officialLinks.forEach(x=>{const a=document.createElement('a');a.className='btn light';a.href=x.url;a.target='_blank';a.rel='noopener';a.textContent=(x.label||'Official link').slice(0,42)+' ↗';links.appendChild(a);});
-   card.appendChild(links);
-  }
-  if(isAuto&&!p.detailChecked){const note=document.createElement('p');note.style.cssText='font-size:11px;color:#8a6470;margin-top:10px';note.textContent='Detailed information is being refreshed. Please verify on the official department website.';card.appendChild(note);}
-  box.appendChild(card);
- };
- try{
-  const response=await fetch('auto-updates.json?t='+Date.now(),{cache:'no-store'});
-  if(response.ok){
-   const feed=await response.json();
-   (feed.items||[]).slice(0,80).forEach(p=>addCard(p,true));
-   if(feed.updatedAt){
-    const note=document.createElement('p');note.style.cssText='grid-column:1/-1;color:#64748b;font-size:12px';
-    note.textContent='Auto feed last checked: '+new Date(feed.updatedAt).toLocaleString('en-IN')+' • Listing source: SarkariResult.com.cm. Please verify every detail on the official department website.';
-    box.appendChild(note);
-   }
-  }
- }catch(err){console.warn('Automatic feed unavailable',err);}
- try{
-  const snap=await db.collection('sitePosts').orderBy('createdAt','desc').limit(50).get();
-  snap.forEach(doc=>{const p=doc.data();if(p.active!==false)addCard(p,false);});
- }catch(err){console.warn('Manual posts unavailable',err);}
- if(!box.children.length){
-  box.innerHTML='<div class="card"><div class="symbol">📰</div><h3>Updates are being refreshed</h3><p>Please check again shortly. Always verify recruitment details on the official department website.</p></div>';
+ const box=document.getElementById('publicPosts'),tabs=document.getElementById('feedTabs'),meta=document.getElementById('feedMeta');
+ const categories=['Latest Jobs','Admit Card','Result','Answer Key','Admission','Syllabus','Latest Updates'];
+ const icons={'Latest Jobs':'📢','Admit Card':'🎫','Result':'🏆','Answer Key':'🗝️','Admission':'🎓','Syllabus':'📚','Latest Updates':'📰'};
+ let all=[];
+ function openPost(post){
+  document.getElementById('dialogCategory').textContent=post.category||'LATEST UPDATE';
+  document.getElementById('dialogTitle').textContent=post.title||'Update';
+  const facts=document.getElementById('dialogFacts');facts.innerHTML='';
+  (post.facts||[]).forEach(f=>{const row=document.createElement('div');row.className='dialog-fact';const label=document.createElement('strong');label.textContent=f.label||'Details';const value=document.createElement('span');value.textContent=f.value||'';row.append(label,value);facts.appendChild(row);});
+  if(!facts.children.length){const p=document.createElement('p');p.className='feed-empty';p.textContent='Is update ki detailed jankari abhi feed mein uplabdh nahi hai. Official notification check karein.';facts.appendChild(p);}
+  const links=document.getElementById('dialogLinks');links.innerHTML='';
+  (post.officialLinks||[]).forEach((x,i)=>{const link=document.createElement('a');link.href=x.url;link.target='_blank';link.rel='noopener noreferrer';link.textContent=(x.label&&x.label!=='Click Here'?x.label:(i===0?'Official Website / Notification':'Open official link'))+' ↗';links.appendChild(link);});
+  document.getElementById('dialogSource').textContent='Source listing: '+(post.source||'Public recruitment update')+' • Apply karne se pehle official notice verify karein.';
+  document.getElementById('postDialog').showModal();
  }
+ document.getElementById('closePostDialog').onclick=()=>document.getElementById('postDialog').close();
+ document.getElementById('postDialog').addEventListener('click',e=>{if(e.target===e.currentTarget)e.currentTarget.close();});
+ function render(active='All'){
+  tabs.innerHTML='';
+  [['All','All Updates'],...categories.map(cat=>[cat,cat])].forEach(([key,label])=>{const button=document.createElement('button');button.className='feed-tab'+(active===key?' active':'');button.textContent=label;button.onclick=()=>render(key);tabs.appendChild(button);});
+  box.innerHTML='';
+  (active==='All'?categories:[active]).forEach(cat=>{
+   const items=all.filter(p=>(p.category||'Latest Updates')===cat);
+   const panel=document.createElement('div');panel.className='feed-panel';
+   const heading=document.createElement('h3');heading.textContent=(icons[cat]||'📰')+' '+cat;
+   const list=document.createElement('ul');list.className='feed-list';
+   items.slice(0,active==='All'?12:120).forEach(post=>{const li=document.createElement('li');li.className='feed-row';const btn=document.createElement('button');btn.type='button';btn.className='feed-open';btn.textContent=post.title;btn.onclick=()=>openPost(post);li.appendChild(btn);list.appendChild(li);});
+   if(!items.length){const empty=document.createElement('li');empty.className='feed-empty';empty.textContent='Is category mein abhi koi update nahi mila.';list.appendChild(empty);}
+   panel.append(heading,list);
+   if(active==='All'&&items.length>12){const more=document.createElement('button');more.className='feed-more';more.textContent='View all '+items.length+' '+cat+' →';more.onclick=()=>render(cat);panel.appendChild(more);}
+   box.appendChild(panel);
+  });
+ }
+ try{
+  const response=await fetch('auto-updates.json?t='+Date.now(),{cache:'no-store'});if(!response.ok)throw new Error('Feed HTTP '+response.status);
+  const feed=await response.json();all=Array.isArray(feed)?feed:(feed.items||[]);
+  all=all.filter(p=>!['Latest Job','Admit Card','Result','Admission','Syllabus','Answer Key'].includes((p.title||'').trim()));
+  meta.textContent='Auto updated: '+(feed.updatedAt?new Date(feed.updatedAt).toLocaleString('en-IN'):'latest feed')+' • '+all.length+' updates available';
+  render('All');
+ }catch(err){console.warn('Automatic feed unavailable',err);meta.textContent='Updates load nahi ho paaye. Kripya thodi der baad refresh karein.';box.innerHTML='<div class="feed-panel"><div class="feed-empty">Automatic updates abhi load nahi ho rahe hain.</div></div>';}
+ try{const snap=await db.collection('sitePosts').orderBy('createdAt','desc').limit(50).get();snap.forEach(doc=>{const p=doc.data();if(p.active!==false)all.unshift(p);});if(all.length)render('All');}catch(err){console.warn('Manual posts unavailable',err);}
 }
-
 document.getElementById('printForm').addEventListener('submit',async function(e){
  e.preventDefault();
  const form=this,btn=form.querySelector('button[type="submit"]'),f=new FormData(form);
