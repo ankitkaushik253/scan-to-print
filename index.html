@@ -110,7 +110,7 @@ async function loadPublicPosts(){
    const panel=document.createElement('div');panel.className='feed-panel';
    const heading=document.createElement('h3');heading.textContent=(icons[cat]||'📰')+' '+cat;
    const list=document.createElement('ul');list.className='feed-list';
-   items.slice(0,active==='All'?12:120).forEach(post=>{const li=document.createElement('li');li.className='feed-row';const btn=document.createElement('button');btn.type='button';btn.className='feed-open';btn.textContent=post.title;btn.onclick=()=>openPost(post);li.appendChild(btn);list.appendChild(li);});
+   items.slice(0,active==='All'?12:500).forEach(post=>{const li=document.createElement('li');li.className='feed-row';const btn=document.createElement('button');btn.type='button';btn.className='feed-open';btn.textContent=post.title;btn.onclick=()=>openPost(post);li.appendChild(btn);list.appendChild(li);});
    if(!items.length){const empty=document.createElement('li');empty.className='feed-empty';empty.textContent='Is category mein abhi koi update nahi mila.';list.appendChild(empty);}
    panel.append(heading,list);
    if(active==='All'&&items.length>12){const more=document.createElement('button');more.className='feed-more';more.textContent='View all '+items.length+' '+cat+' →';more.onclick=()=>render(cat);panel.appendChild(more);}
