@@ -9,7 +9,7 @@ import json, re, time
 SOURCE = "https://sarkariresult.com.cm/"
 OUT = "auto-updates.json"
 MAX_ITEMS = 100
-MAX_DETAILS = 80
+MAX_DETAILS = 35
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; SAI-Computers-Updates/2.0; +https://ankitkaushik253.github.io/scan-to-print/)"}
 
 class PageParser(HTMLParser):
@@ -133,7 +133,7 @@ def main():
     data={"source":SOURCE,"updatedAt":datetime.now(timezone.utc).isoformat(),"items":enriched,
           "detailCount":sum(1 for x in enriched if x.get("detailChecked"))}
     with open(OUT,"w",encoding="utf-8") as f:
-        json.dump(data,f,ensure_ascii=False,indent=2); f.write("\\n")
+        json.dump(data,f,ensure_ascii=False,indent=2); f.write("\n")
     print(f"Saved {len(enriched)} listings; detailed pages checked: {data['detailCount']}")
 
 if __name__=="__main__": main()
