@@ -85,8 +85,8 @@ const db=firebase.firestore();
 document.getElementById('year').textContent=new Date().getFullYear();
 async function loadPublicPosts(){
  const box=document.getElementById('publicPosts'),tabs=document.getElementById('feedTabs'),meta=document.getElementById('feedMeta');
- const categories=['Latest Jobs','Admit Card','Result','Answer Key','Admission','Syllabus','Latest Updates'];
- const icons={'Latest Jobs':'📢','Admit Card':'🎫','Result':'🏆','Answer Key':'🗝️','Admission':'🎓','Syllabus':'📚','Latest Updates':'📰'};
+ const categories=['Latest Jobs','Admit Card','Result','Answer Key','Admission','Syllabus','Exam Date','Scholarship','Government Schemes','Important Updates','Latest Updates'];
+ const icons={'Latest Jobs':'📢','Admit Card':'🎫','Result':'🏆','Answer Key':'🗝️','Admission':'🎓','Syllabus':'📚','Exam Date':'📅','Scholarship':'🎓','Government Schemes':'🏛️','Important Updates':'📌','Latest Updates':'📰'};
  let all=[];
  function openPost(post){
   document.getElementById('dialogCategory').textContent=post.category||'LATEST UPDATE';
