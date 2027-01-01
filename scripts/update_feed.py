@@ -139,7 +139,7 @@ def main():
             archive_assigned.add(url)
         found.append({"category":category_for(title,url,category),"title":title,"url":url,"source":SOURCE})
     home=Parser(); home.feed(fetch(SOURCE))
-    for link in home.links: add(link,category_for(link["title"],link["url"]))
+    for link in home.links: add(link,category_for(link["title"],link["url"],"Important Updates"))
     for category,slug in CATEGORY_PAGES:
         empty_pages = 0
         for page in range(1,MAX_CATEGORY_PAGES+1):
