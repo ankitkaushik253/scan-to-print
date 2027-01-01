@@ -73,7 +73,7 @@ def category_for(title,url,default="Latest Updates"):
       ("Scholarship",r"scholarship| छात्रवृत्ति"),
       ("Government Schemes",r"yojana|scheme|benefit|pension|आवास योजना"),
       ("Latest Jobs",r"job|vacancy|recruit|online[\s_-]?form|apply|apprentice|constable|officer|assistant|teacher|engineer|group[\s_-]?[abcdy]|bharti"),
-      ("Important Updates",r"notice|notification|correction|extension|revised|document[\s_-]?upload"),
+      ("Important Updates",r"important[\s_-]?update|notice|notification|correction|extension|revised|postpon|cancel|reschedul|document[\s_-]?upload|document[\s_-]?verification|certificate|objection|representation|short[\s_-]?notice|public[\s_-]?notice|press[\s_-]?release|new[\s_-]?rule|guideline|instruction|amendment|addendum|corrigendum"),
     ]
     for cat,pattern in rules:
         if re.search(pattern,text): return cat
