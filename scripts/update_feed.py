@@ -8,9 +8,11 @@ import json, re, time
 
 SOURCE = "https://sarkariresult.com.cm/"
 OUT = "auto-updates.json"
-MAX_ITEMS = 180
-MAX_DETAILS = 70
+MAX_ITEMS = 500
+MAX_DETAILS = 90
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; SAI-Computers-Updates/3.0)"}
+# These are the source site's actual public category archive paths.
+# The crawler also visits archive pagination so older active notices are not missed.
 CATEGORY_PAGES = [
     ("Latest Jobs", "latest-jobs"),
     ("Admit Card", "admit-card"),
@@ -18,11 +20,8 @@ CATEGORY_PAGES = [
     ("Answer Key", "answer-key"),
     ("Admission", "admission"),
     ("Syllabus", "syllabus"),
-    ("Exam Date", "exam-date"),
-    ("Scholarship", "scholarship"),
-    ("Government Schemes", "government-scheme"),
-    ("Important Updates", "important-updates"),
 ]
+MAX_CATEGORY_PAGES = 10
 class Parser(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True)
@@ -134,11 +133,23 @@ def main():
     home=Parser(); home.feed(fetch(SOURCE))
     for link in home.links: add(link,category_for(link["title"],link["url"]))
     for category,slug in CATEGORY_PAGES:
-        try:
-            parser=Parser(); parser.feed(fetch(urljoin(SOURCE,slug+"/")))
-            for link in parser.links: add(link,category)
-        except Exception as exc:
-            print("Category page skipped:",slug,str(exc)[:120])
+        for page in range(1,MAX_CATEGORY_PAGES+1):
+            page_path = f"{slug}/" if page == 1 else f"{slug}/page/{page}/"
+            page_url = urljoin(SOURCE,page_path)
+            try:
+                parser=Parser(); parser.feed(fetch(page_url))
+                before = len(found)
+                for link in parser.links: add(link,category)
+                added = len(found)-before
+                print(f"Scanned {category} page {page}: {added} new links")
+                # Stop after two consecutive empty archive pages; this avoids
+                # wasting time on archives that do not have further pagination.
+                if added == 0 and page > 1:
+                    break
+            except Exception as exc:
+                print("Category page skipped:",page_url,str(exc)[:120])
+                if page > 1:
+                    break
     if not found: raise RuntimeError("No post links found; keeping previous feed.")
     found=found[:MAX_ITEMS]
     enriched=[]
@@ -153,7 +164,7 @@ def main():
         else:
             item["facts"]=[]; item["officialLinks"]=[]; item["detailChecked"]=False
         enriched.append(item)
-        if i<MAX_DETAILS: time.sleep(.12)
+        if i<MAX_DETAILS: time.sleep(.08)
     payload={"source":SOURCE,"updatedAt":datetime.now(timezone.utc).isoformat(),
              "items":enriched,"detailCount":sum(1 for x in enriched if x.get("detailChecked"))}
     with open(OUT,"w",encoding="utf-8") as output:
