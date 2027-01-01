@@ -1,234 +1,1712 @@
 {
   "source": "https://sarkariresult.com.cm/",
-  "updatedAt": "2027-01-01T14:49:20.866092+00:00",
+  "updatedAt": "2027-01-01T14:59:28.500493+00:00",
   "items": [
-    {
-      "category": "Latest Updates",
-      "title": "Skip to content",
-      "url": "https://sarkariresult.com.cm/#content",
-      "source": "https://sarkariresult.com.cm/"
-    },
-    {
-      "category": "Result",
-      "title": "Sarkari Result™",
-      "url": "https://sarkariresult.com.cm/",
-      "source": "https://sarkariresult.com.cm/"
-    },
     {
       "category": "Latest Jobs",
       "title": "Latest Job",
       "url": "https://sarkariresult.com.cm/latest-jobs/",
-      "source": "https://sarkariresult.com.cm/"
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [
+        {
+          "label": "Last Date",
+          "value": "BPSC AEDO Online Form 2026 – Last Date Today31 December 2026"
+        },
+        {
+          "label": "Important",
+          "value": "Admit Card"
+        }
+      ],
+      "officialLinks": [],
+      "detailChecked": true
     },
     {
       "category": "Admit Card",
       "title": "Admit Card",
       "url": "https://sarkariresult.com.cm/admit-card/",
-      "source": "https://sarkariresult.com.cm/"
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [
+        {
+          "label": "Exam Date",
+          "value": "RPSC APO Mains Exam Date 2026"
+        },
+        {
+          "label": "Qualification",
+          "value": "Bihar Library Eligibility Test BLET Admit Card 2026"
+        },
+        {
+          "label": "Important",
+          "value": "Admit Card"
+        }
+      ],
+      "officialLinks": [],
+      "detailChecked": true
     },
     {
       "category": "Result",
       "title": "Result",
       "url": "https://sarkariresult.com.cm/result/",
-      "source": "https://sarkariresult.com.cm/"
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [
+        {
+          "label": "Qualification",
+          "value": "UPSSSC Sports Directorate Eligibility Result 2026"
+        },
+        {
+          "label": "Important",
+          "value": "Admit Card"
+        }
+      ],
+      "officialLinks": [],
+      "detailChecked": true
     },
     {
       "category": "Admission",
       "title": "Admission",
       "url": "https://sarkariresult.com.cm/admission/",
-      "source": "https://sarkariresult.com.cm/"
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [
+        {
+          "label": "Last Date",
+          "value": "Bihar BSEB DElEd 2027 Online Form – Last Date Today"
+        },
+        {
+          "label": "Important",
+          "value": "Admit Card"
+        }
+      ],
+      "officialLinks": [],
+      "detailChecked": true
     },
     {
       "category": "Syllabus",
       "title": "Syllabus",
       "url": "https://sarkariresult.com.cm/syllabus/",
-      "source": "https://sarkariresult.com.cm/"
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [
+        {
+          "label": "Last Date",
+          "value": "ASRB ICAR Technical Assistant Online Form 2026 – Last Date Today"
+        },
+        {
+          "label": "Important",
+          "value": "Admit Card"
+        }
+      ],
+      "officialLinks": [],
+      "detailChecked": true
     },
     {
       "category": "Answer Key",
       "title": "Answer Key",
       "url": "https://sarkariresult.com.cm/answer-key/",
-      "source": "https://sarkariresult.com.cm/"
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [
+        {
+          "label": "Qualification",
+          "value": "Jharkhand Teacher Eligibility Test JHTET Answer Key 2026 – Out"
+        },
+        {
+          "label": "Important",
+          "value": "Admit Card"
+        }
+      ],
+      "officialLinks": [],
+      "detailChecked": true
     },
     {
-      "category": "Latest Updates",
-      "title": "More",
-      "url": "https://sarkariresult.com.cm/#",
-      "source": "https://sarkariresult.com.cm/"
-    },
-    {
-      "category": "Scheme",
+      "category": "Latest Jobs",
       "title": "CM Kamal Yojana Online Form 2026",
       "url": "https://sarkariresult.com.cm/up-cm-kamal-yojana-2026/",
-      "source": "https://sarkariresult.com.cm/"
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [
+        {
+          "label": "Post Date",
+          "value": "Post Date: January 1, 2027"
+        },
+        {
+          "label": "Apply Start",
+          "value": "First Application Start Date : 14 & 15 December 2026"
+        },
+        {
+          "label": "Last Date",
+          "value": "Last Date  : As per Schedule"
+        },
+        {
+          "label": "Fee",
+          "value": "Application Fee"
+        },
+        {
+          "label": "Age Limit",
+          "value": "Minimum Age : 18 Years"
+        },
+        {
+          "label": "Qualification",
+          "value": "CM Kamal Yojana UP 2026: Online Registration, Eligibility, Form & ₹20,000 Benefit – नए साल से पहले महिलाओं को बड़ी सौगात! 50 लाख महिलाओं के खातों में पहुंचे ₹10,000, कुल लाभार्थियों का आंकड़ा 1.64 करोड़ के पार; जानें जनवरी में किसकी आएगी बा"
+        },
+        {
+          "label": "Important",
+          "value": "Admit Card"
+        }
+      ],
+      "officialLinks": [
+        {
+          "label": "CM Kamal Yojana UP 2026: Online Registration, Eligibility, Form & ₹20,",
+          "url": "https://cmkamal.up.gov.in/"
+        },
+        {
+          "label": "cmkamal.up.gov.in",
+          "url": "https://cmkamal.up.gov.in/"
+        },
+        {
+          "label": "cmkamal.up.gov.in",
+          "url": "https://cmkamal.up.gov.in/?utm_source=chatgpt.com"
+        },
+        {
+          "label": "Self Apply (Aavedan)",
+          "url": "https://cmkamal.up.gov.in/Apply/Aavedan.aspx"
+        },
+        {
+          "label": "Sahayak / CSC Apply",
+          "url": "https://cmkamal.up.gov.in/Apply/Aavedan.aspx?mode=anya"
+        }
+      ],
+      "detailChecked": true
     },
     {
       "category": "Latest Jobs",
       "title": "Railway RRB Group D Form (35,600 Posts)",
       "url": "https://sarkariresult.com.cm/rrb-group-d-2027/",
-      "source": "https://sarkariresult.com.cm/"
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [
+        {
+          "label": "Post Date",
+          "value": "Post Date: January 1, 2027"
+        },
+        {
+          "label": "Apply Start",
+          "value": "Online Apply Start Date : 05 January 2027 Tentative"
+        },
+        {
+          "label": "Last Date",
+          "value": "Online Apply Last Date : 03 February 2027 Tentative"
+        },
+        {
+          "label": "Exam Date",
+          "value": "CBT-I Exam Date : Notify Later"
+        },
+        {
+          "label": "Fee",
+          "value": "Application Fee"
+        },
+        {
+          "label": "Age Limit",
+          "value": "Minimum Age : 18 Years Tentative"
+        },
+        {
+          "label": "Qualification",
+          "value": "Question: What is the eligibility for Railway RRB Group D Vacancy 2027?"
+        },
+        {
+          "label": "Important",
+          "value": "Admit Card"
+        }
+      ],
+      "officialLinks": [
+        {
+          "label": "Railway Recruitment Boards (RRB)",
+          "url": "https://indianrailways.gov.in/"
+        },
+        {
+          "label": "03 February 2027.",
+          "url": "https://rrb.indianrailways.gov.in/"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://rrb.indianrailways.gov.in/-/image/1798608896046102026Level1-IndicativeNotice.pdf/examsDocuments"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://rrb.indianrailways.gov.in/"
+        }
+      ],
+      "detailChecked": true
     },
     {
       "category": "Admission",
       "title": "UP Polytechnic JEECUP Admission Form 2027",
       "url": "https://sarkariresult.com.cm/up-polytechnic-jeecup-2027/",
-      "source": "https://sarkariresult.com.cm/"
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [
+        {
+          "label": "Post Date",
+          "value": "Post Date: December 14, 2026"
+        },
+        {
+          "label": "Apply Start",
+          "value": "Online Apply Start Date : 01 December 2026"
+        },
+        {
+          "label": "Last Date",
+          "value": "Last Date Online Payment : 20 April 2027"
+        },
+        {
+          "label": "Exam Date",
+          "value": "Exam Date :  07 – 15 May 2027"
+        },
+        {
+          "label": "Fee",
+          "value": "Application Fee"
+        },
+        {
+          "label": "Age Limit",
+          "value": "Maximum Age : NA"
+        },
+        {
+          "label": "Qualification",
+          "value": "Question: What is the eligibility for UP Polytechnic JEECUP Online Form 2027?"
+        },
+        {
+          "label": "Important",
+          "value": "Admit Card"
+        }
+      ],
+      "officialLinks": [
+        {
+          "label": "Click Here",
+          "url": "https://cdnbbsr.s3waas.gov.in/s325db67c5657914454081c6a18e93d6dd/uploads/2026/11/20261130479036053.pdf"
+        }
+      ],
+      "detailChecked": true
     },
     {
       "category": "Latest Jobs",
       "title": "UP Police Constable Form (2954 Posts)",
       "url": "https://sarkariresult.com.cm/up-police-constable-2027/",
-      "source": "https://sarkariresult.com.cm/"
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [
+        {
+          "label": "Post Date",
+          "value": "Post Date: January 1, 2027"
+        },
+        {
+          "label": "Apply Start",
+          "value": "Online Apply Last Date : 10 January 2027"
+        },
+        {
+          "label": "Last Date",
+          "value": "Question: Form Ki Last Date Kya Hai?"
+        },
+        {
+          "label": "Exam Date",
+          "value": "Exam Date : Notify Later"
+        },
+        {
+          "label": "Fee",
+          "value": "Application Fee"
+        },
+        {
+          "label": "Age Limit",
+          "value": "Question: Age Limit?"
+        },
+        {
+          "label": "Qualification",
+          "value": "Question: Qualifications?"
+        },
+        {
+          "label": "Selection",
+          "value": "Question: Mode Of Selection?"
+        },
+        {
+          "label": "Important",
+          "value": "Admit Card"
+        }
+      ],
+      "officialLinks": [
+        {
+          "label": "Uttar Pradesh Police Recruitment and Promotion Board (UPPRPB)",
+          "url": "https://uppbpb.gov.in/Home/Index"
+        },
+        {
+          "label": "10 January 2027",
+          "url": "https://uppbpb.gov.in/"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://uppbpb.gov.in/FilesUploaded/Notice/Notice_Constable_2026eb1b9005-fc79-4111-bc25-4b935dc60727.pdf"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://uppbpb.gov.in/Home/Index"
+        }
+      ],
+      "detailChecked": true
     },
     {
       "category": "Latest Jobs",
       "title": "UP Police SI Online Form (1668 Posts)",
       "url": "https://sarkariresult.com.cm/up-police-si-2027/",
-      "source": "https://sarkariresult.com.cm/"
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [
+        {
+          "label": "Post Date",
+          "value": "Post Date: January 1, 2027"
+        },
+        {
+          "label": "Apply Start",
+          "value": "Online Apply Last Date : 04 January 2027"
+        },
+        {
+          "label": "Exam Date",
+          "value": "Exam Date : Notify Later"
+        },
+        {
+          "label": "Fee",
+          "value": "Application Fee"
+        },
+        {
+          "label": "Age Limit",
+          "value": "Minimum Age : 21 Years"
+        },
+        {
+          "label": "Qualification",
+          "value": "Preference Qualification (Not Mandatory) :"
+        },
+        {
+          "label": "Important",
+          "value": "Admit Card"
+        }
+      ],
+      "officialLinks": [
+        {
+          "label": "Uttar Pradesh Police Recruitment and Promotion Board (UPPRPB)",
+          "url": "https://uppbpb.gov.in/Home/Index"
+        },
+        {
+          "label": "04 January 2027",
+          "url": "https://uppbpb.gov.in/"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://uppbpb.gov.in/FilesUploaded/Notice/1-%20Application%20Form%20Vigyapti%20Dated-04.12.20261e36f29e-6d40-44e1-afef-f0d3ddc6d69f.pdf"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://uppbpb.gov.in/Home/Index"
+        }
+      ],
+      "detailChecked": true
     },
     {
       "category": "Latest Updates",
       "title": "UPSRTC Conductor Form (4087 Posts)",
       "url": "https://sarkariresult.com.cm/upsrtc-bus-conductor-2027/",
-      "source": "https://sarkariresult.com.cm/"
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [
+        {
+          "label": "Post Date",
+          "value": "Post Date: January 1, 2027"
+        },
+        {
+          "label": "Apply Start",
+          "value": "Online Apply Last Date : 08 January 2027"
+        },
+        {
+          "label": "Last Date",
+          "value": "Fee Payment Last Date : 08 January 2027"
+        },
+        {
+          "label": "Fee",
+          "value": "Application Fee"
+        },
+        {
+          "label": "Age Limit",
+          "value": "For Minimum Age: 18 years"
+        },
+        {
+          "label": "Qualification",
+          "value": "Question: What is the eligibility for UPSRTC Bus Conductor Recruitment 2027?"
+        },
+        {
+          "label": "Important",
+          "value": "Admit Card"
+        }
+      ],
+      "officialLinks": [
+        {
+          "label": "Uttar Pradesh State Road Transport Corporation (UPSRTC)",
+          "url": "https://upsrtc.up.gov.in/"
+        },
+        {
+          "label": "08 January 2027.",
+          "url": "https://upsrtc.up.gov.in/"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://erp.sugamyatra.up.in/recruitment"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsrtc.up.gov.in/site/writereaddata/UploadNews/corrigendum/pdf/C_202612241646559255.pdf"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsrtc.up.gov.in/"
+        }
+      ],
+      "detailChecked": true
     },
     {
       "category": "Latest Updates",
       "title": "Assam Rifles Technical / Tradesman Form",
       "url": "https://sarkariresult.com.cm/assam-rifles-technical-tradesman-2026/",
-      "source": "https://sarkariresult.com.cm/"
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [
+        {
+          "label": "Post Date",
+          "value": "Post Date: December 30, 2026"
+        },
+        {
+          "label": "Apply Start",
+          "value": "Online Apply Last Date : 18 January 2027"
+        },
+        {
+          "label": "Fee",
+          "value": "Application Fee"
+        },
+        {
+          "label": "Age Limit",
+          "value": "Minimum Age : 18 Years"
+        },
+        {
+          "label": "Qualification",
+          "value": "Question: What is the eligibility for Assam Rifles Technical / Tradesman Vacancy 2026?"
+        },
+        {
+          "label": "Important",
+          "value": "Admit Card"
+        }
+      ],
+      "officialLinks": [
+        {
+          "label": "Assam Rifles",
+          "url": "https://www.assamrifles.gov.in/"
+        },
+        {
+          "label": "18 January 2027.",
+          "url": "https://www.assamrifles.gov.in/"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://www.assamrifles.gov.in/onlineapp/Default.aspx"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://www.assamrifles.gov.in/"
+        }
+      ],
+      "detailChecked": true
     },
     {
       "category": "Result",
       "title": "CISF Constable Driver Result 2026 – Out",
       "url": "https://sarkariresult.com.cm/cisf-constable-driver-trade-test-dv-admit-card-2025/",
-      "source": "https://sarkariresult.com.cm/"
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [
+        {
+          "label": "Post Date",
+          "value": "Post Date: January 1, 2027"
+        },
+        {
+          "label": "Apply Start",
+          "value": "Online Apply Last Date : 04 March 2025"
+        },
+        {
+          "label": "Exam Date",
+          "value": "Exam Date : 01 December 2026"
+        },
+        {
+          "label": "Fee",
+          "value": "Application Fee"
+        },
+        {
+          "label": "Age Limit",
+          "value": "Minimum Age : 21 Years"
+        },
+        {
+          "label": "Qualification",
+          "value": "Candidates must have passed Matriculation (10th Class) or an equivalent qualification from a recognized board or university."
+        },
+        {
+          "label": "Important",
+          "value": "Admit Card"
+        }
+      ],
+      "officialLinks": [
+        {
+          "label": "Click Here",
+          "url": "https://cisfrectt.cisf.gov.in/ct_driver_dcpo2024/driver_dcpo_login.php"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://cisfrectt.cisf.gov.in/file_open.php?fnm=LN7EM7mdA6tQ2oL-HfcACgZjzKRt6Zf3h_sDkXPhwBGYZQwl6UFTyUoBb_9uxaXZZoNcSZUYcxwZ-CZgSZTlXqjiuvdtdVBTMfgO1W68dso"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://cisfrectt.cisf.gov.in/file_open.php?fnm=0-uy-dmRV4_Aa_4ln7AvEV2TaJ6HyoJaNS5vH4YX3AM3jNR2NMqRwfREtgOPlO9bnVRv1XeqCOlL5Htgt4QWiWKhciqtx1ObOPIt7lDSVgQ"
+        },
+        {
+          "label": "Link-I",
+          "url": "https://cisfrectt.cisf.gov.in/ct_driver_dcpo2024/driver_dcpo_login.php"
+        },
+        {
+          "label": "Link-II",
+          "url": "https://cisfrectt.cisf.gov.in/index.php"
+        }
+      ],
+      "detailChecked": true
     },
     {
       "category": "Result",
       "title": "Bank Of Baroda LBO Result 2026 – Out",
       "url": "https://sarkariresult.com.cm/2026-bank-of-baroda-lbo-aug26/",
-      "source": "https://sarkariresult.com.cm/"
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [
+        {
+          "label": "Post Date",
+          "value": "Post Date: December 31, 2026"
+        },
+        {
+          "label": "Apply Start",
+          "value": "Online Apply Start Date : 18 August 2026"
+        },
+        {
+          "label": "Last Date",
+          "value": "Last Date For Fee Payment : 17 September 2026"
+        },
+        {
+          "label": "Exam Date",
+          "value": "Exam Date : 03 October 2026"
+        },
+        {
+          "label": "Fee",
+          "value": "Application Fee"
+        },
+        {
+          "label": "Age Limit",
+          "value": "Minimum Age : 21 Years"
+        },
+        {
+          "label": "Important",
+          "value": "Admit Card"
+        }
+      ],
+      "officialLinks": [
+        {
+          "label": "Click Here",
+          "url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-09/Notification-23-21.pdf"
+        }
+      ],
+      "detailChecked": true
     },
     {
       "category": "Answer Key",
       "title": "NTA CSIR UGC NET December Answer Key 2026 – Out",
       "url": "https://sarkariresult.com.cm/nta-csir-ugc-net-december-2026/",
-      "source": "https://sarkariresult.com.cm/"
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [
+        {
+          "label": "Post Date",
+          "value": "Post Date: December 31, 2026"
+        },
+        {
+          "label": "Last Date",
+          "value": "Fee Payment Last Date :  09 November 2026"
+        },
+        {
+          "label": "Exam Date",
+          "value": "Exam Date : 19, 22 & 27 December 2026"
+        },
+        {
+          "label": "Fee",
+          "value": "Application Fee"
+        },
+        {
+          "label": "Age Limit",
+          "value": "Maximum Age : 30 Years (JRF)"
+        },
+        {
+          "label": "Important",
+          "value": "Admit Card"
+        }
+      ],
+      "officialLinks": [
+        {
+          "label": "Click Here",
+          "url": "https://cdnbbsr.s3waas.gov.in/s3efdf562ce2fb0ad460fd8e9d33e57f57/uploads/2026/12/20261231465639625.pdf"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://cdnbbsr.s3waas.gov.in/s3efdf562ce2fb0ad460fd8e9d33e57f57/uploads/2026/12/20261211530609952.pdf"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://cdnbbsr.s3waas.gov.in/s3efdf562ce2fb0ad460fd8e9d33e57f57/uploads/2026/11/20261127679742814.pdf"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://cdnbbsr.s3waas.gov.in/s3efdf562ce2fb0ad460fd8e9d33e57f57/uploads/2026/11/20261120931917201.pdf"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://cdnbbsr.s3waas.gov.in/s3efdf562ce2fb0ad460fd8e9d33e57f57/uploads/2026/11/202611051186247901.pdf"
+        }
+      ],
+      "detailChecked": true
     },
     {
       "category": "Result",
       "title": "UPSSSC PET Result 2026",
       "url": "https://sarkariresult.com.cm/upsssc-pet-2026/",
-      "source": "https://sarkariresult.com.cm/"
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [
+        {
+          "label": "Post Date",
+          "value": "Post Date: December 31, 2026"
+        },
+        {
+          "label": "Apply Start",
+          "value": "Application Start : 03 August 2026"
+        },
+        {
+          "label": "Last Date",
+          "value": "Last Date Correction : 08 September 2026"
+        },
+        {
+          "label": "Exam Date",
+          "value": "Exam Date : 23 , 24 & 25 October 2026"
+        },
+        {
+          "label": "Fee",
+          "value": "Application Fee"
+        },
+        {
+          "label": "Age Limit",
+          "value": "For Minimum Age : 18 Years"
+        },
+        {
+          "label": "Qualification",
+          "value": "Candidates must have passed at least the Class 10 (High School) exam from any recognized board, or hold any higher qualification from a recognized university in India."
+        },
+        {
+          "label": "Important",
+          "value": "Admit Card"
+        }
+      ],
+      "officialLinks": [
+        {
+          "label": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
+          "url": "https://upsssc.gov.in/"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsssc.gov.in/Online_App/Results.aspx?ID=183&Result_Type=P&Exam_Code=7&Advt_Code=740&Dept_Code=681&Post_Code=1&OnlyIntview=No"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsssc.gov.in/News.aspx?id=1"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsssc.gov.in/News.aspx?id=2"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsssc.gov.in/ViewPdf.aspx?OuX6Xmtab/U5Id2In3FOnEaxS3/8B1MM4ZxJgQdL8UY="
+        }
+      ],
+      "detailChecked": true
     },
     {
       "category": "Result",
       "title": "RRB ALP CEN 01/2026 Result / Score Card 2026",
       "url": "https://sarkariresult.com.cm/rrb-alp-2026/",
-      "source": "https://sarkariresult.com.cm/"
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [
+        {
+          "label": "Post Date",
+          "value": "Post Date: December 31, 2026"
+        },
+        {
+          "label": "Apply Start",
+          "value": "Online Apply Start Date : 15 May 2026"
+        },
+        {
+          "label": "Last Date",
+          "value": "Online Apply Last Date : 14 June 2026"
+        },
+        {
+          "label": "Exam Date",
+          "value": "Exam Date : 03 – 05 November 2026"
+        },
+        {
+          "label": "Fee",
+          "value": "Application Fee"
+        },
+        {
+          "label": "Age Limit",
+          "value": "Minimum Age : 18 Years"
+        },
+        {
+          "label": "Qualification",
+          "value": "For Zone-wise eligibility, check the official notification…Click Here"
+        },
+        {
+          "label": "Important",
+          "value": "Admit Card"
+        }
+      ],
+      "officialLinks": [
+        {
+          "label": "Railway Recruitment Board (RRB)",
+          "url": "https://indianrailways.gov.in/"
+        },
+        {
+          "label": "Result",
+          "url": "https://rrb.indianrailways.gov.in/-/image/1798609269366CEN_01_2026_ALP_CBT-1_RESULT.pdf/examsDocuments"
+        },
+        {
+          "label": "Cutoff",
+          "url": "https://rrb.indianrailways.gov.in/-/image/1798609269366CEN_01_2026_ALP_CBT-1_RESULT.pdf/examsDocuments"
+        },
+        {
+          "label": "Result",
+          "url": "https://rrb.indianrailways.gov.in/-/image/1798632158802Result_012026.pdf/examsDocuments"
+        },
+        {
+          "label": "Cutoff",
+          "url": "https://rrb.indianrailways.gov.in/-/image/1798630374773Cut_off_012026.pdf/examsDocuments"
+        }
+      ],
+      "detailChecked": true
     },
     {
       "category": "Result",
       "title": "Railway RRB Technician Grade-III Result / Score Card 2026",
       "url": "https://sarkariresult.com.cm/rrb-technician-2026/",
-      "source": "https://sarkariresult.com.cm/"
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [
+        {
+          "label": "Post Date",
+          "value": "Post Date: December 31, 2026"
+        },
+        {
+          "label": "Apply Start",
+          "value": "Online Apply Last Date : 29 July 2026"
+        },
+        {
+          "label": "Exam Date",
+          "value": "Exam Date : 06 – 09 October 2026"
+        },
+        {
+          "label": "Fee",
+          "value": "Application Fee"
+        },
+        {
+          "label": "Age Limit",
+          "value": "Minimum Age : 18 Years"
+        },
+        {
+          "label": "Important",
+          "value": "Admit Card"
+        }
+      ],
+      "officialLinks": [
+        {
+          "label": "Railway Recruitment Board RRB Railway",
+          "url": "https://indianrailways.gov.in/"
+        },
+        {
+          "label": "Result",
+          "url": "https://rrb.indianrailways.gov.in/-/image/1798456445544DV_TECHNICIAN_GRADE_1.pdf/examsDocuments"
+        },
+        {
+          "label": "Cutoff",
+          "url": "https://rrb.indianrailways.gov.in/-/image/1798456445544DV_TECHNICIAN_GRADE_1.pdf/examsDocuments"
+        },
+        {
+          "label": "Result",
+          "url": "https://rrb.indianrailways.gov.in/-/image/1798436066763Result_Tech_1.pdf/examsDocuments"
+        },
+        {
+          "label": "Cutoff",
+          "url": "https://rrb.indianrailways.gov.in/-/image/1798436138196Cut_off_Tech_1.pdf/examsDocuments"
+        }
+      ],
+      "detailChecked": true
     },
     {
       "category": "Result",
       "title": "UPSC Engineering Services Final Result / Marks 2026",
       "url": "https://sarkariresult.com.cm/upsc-engineering-services-2026/",
-      "source": "https://sarkariresult.com.cm/"
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [
+        {
+          "label": "Post Date",
+          "value": "Post Date: December 31, 2026"
+        },
+        {
+          "label": "Apply Start",
+          "value": "Online Apply Last Date : 16 October 2025"
+        },
+        {
+          "label": "Exam Date",
+          "value": "Exam Date : 08 February 2026"
+        },
+        {
+          "label": "Fee",
+          "value": "Application Fee"
+        },
+        {
+          "label": "Age Limit",
+          "value": "Minimum Age : 21 Year"
+        },
+        {
+          "label": "Important",
+          "value": "Admit Card"
+        }
+      ],
+      "officialLinks": [
+        {
+          "label": "Union Public Service Commission (UPSC)",
+          "url": "https://upsc.gov.in/"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://www.upsc.gov.in/sites/default/files/NameList-WR-ESEM-26-Engl-240726.pdf"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsconline.nic.in/login"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://www.upsc.gov.in/sites/default/files/e-ACPressNote-ESEM-2026-Engl-120626.pdf"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsc.gov.in/sites/default/files/ESPE_2026_WR_RollList_Name_Eng_26022026.pdf"
+        }
+      ],
+      "detailChecked": true
     },
     {
       "category": "Result",
       "title": "UPSSSC Junior Engineer JE (Electrical) Eligibility Result 2026",
       "url": "https://sarkariresult.com.cm/upsssc-junior-engineer-je-electrical-2026/",
-      "source": "https://sarkariresult.com.cm/"
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [
+        {
+          "label": "Post Date",
+          "value": "Post Date: December 31, 2026"
+        },
+        {
+          "label": "Apply Start",
+          "value": "Online Apply Last Date : 27 November 2026"
+        },
+        {
+          "label": "Last Date",
+          "value": "Correction Last Date : 04 December 2026"
+        },
+        {
+          "label": "Exam Date",
+          "value": "Exam Date : Notify Later"
+        },
+        {
+          "label": "Fee",
+          "value": "Application Fee"
+        },
+        {
+          "label": "Age Limit",
+          "value": "For Maximum Age : 40 Years"
+        },
+        {
+          "label": "Qualification",
+          "value": "Eligibility Result : 30 December 2026 Available Now"
+        },
+        {
+          "label": "Important",
+          "value": "Admit Card"
+        }
+      ],
+      "officialLinks": [
+        {
+          "label": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
+          "url": "http://upsssc.gov.in/"
+        },
+        {
+          "label": "27 November 2026.",
+          "url": "https://upsssc.gov.in//default.aspx"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsssc.gov.in/Online_App/Results.aspx?ID=183&Result_Type=P&Exam_Code=7&Advt_Code=740&Dept_Code=681&Post_Code=1&OnlyIntview=No"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsssc.gov.in/ViewPdf.aspx?ndTdyHBdGC/PEV6JTDsH8rhslVCRLs4pOMCemNmk42k="
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsssc.gov.in/AllNotifications.aspx"
+        }
+      ],
+      "detailChecked": true
     },
     {
       "category": "Latest Updates",
       "title": "UPSSSC Pharmacist Document Upload 2026",
       "url": "https://sarkariresult.com.cm/upsssc-pharmacist-2026/",
-      "source": "https://sarkariresult.com.cm/"
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [
+        {
+          "label": "Post Date",
+          "value": "Post Date: December 31, 2026"
+        },
+        {
+          "label": "Apply Start",
+          "value": "Online Apply Start Date : 09 March 2026"
+        },
+        {
+          "label": "Last Date",
+          "value": "Correction Last Date : 05 April 2026"
+        },
+        {
+          "label": "Exam Date",
+          "value": "Exam Date : 29 June 2026"
+        },
+        {
+          "label": "Fee",
+          "value": "Application Fee"
+        },
+        {
+          "label": "Age Limit",
+          "value": "Minimum Age : 18 Years"
+        },
+        {
+          "label": "Important",
+          "value": "Admit Card"
+        }
+      ],
+      "officialLinks": [
+        {
+          "label": "Uttar Pradesh Subordinate Services Selection Commission (UPSSSC)",
+          "url": "https://upsssc.gov.in/"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsssc.gov.in/Modify/Applicant_Login_DocUploadForDV.aspx?ID=DV"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsssc.gov.in/ViewPdf.aspx?7hUceyFKl2wu+ICuZWMVxElAKTEQyyRH+RRa5LQNUIY="
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsssc.gov.in/Online_App/Results.aspx?ID=178&Result_Type=M&Exam_Code=5&Advt_Code=569&Dept_Code=558&Post_Code=1&OnlyIntview=No"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsssc.gov.in/ViewPdf.aspx?/3sHgvd3RA8299SeuofZvErTlP9KtbMWmIq/GIcsoOo="
+        }
+      ],
+      "detailChecked": true
     },
     {
       "category": "Result",
       "title": "UPSSSC Junior Engineer JE (Mechanical) Eligibility Result 2026",
       "url": "https://sarkariresult.com.cm/upsssc-junior-engineer-je-mechanical-2026/",
-      "source": "https://sarkariresult.com.cm/"
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [
+        {
+          "label": "Post Date",
+          "value": "Post Date: December 31, 2026"
+        },
+        {
+          "label": "Apply Start",
+          "value": "Online Apply Last Date : 25 November 2026"
+        },
+        {
+          "label": "Last Date",
+          "value": "Correction Last Date : 02 December 2026"
+        },
+        {
+          "label": "Exam Date",
+          "value": "Exam Date : Notify Later"
+        },
+        {
+          "label": "Fee",
+          "value": "Application Fee"
+        },
+        {
+          "label": "Age Limit",
+          "value": "For Maximum Age : 40 Years"
+        },
+        {
+          "label": "Qualification",
+          "value": "Eligibility Result : 30 December 2026 Available Now"
+        },
+        {
+          "label": "Important",
+          "value": "Admit Card"
+        }
+      ],
+      "officialLinks": [
+        {
+          "label": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
+          "url": "http://upsssc.gov.in/"
+        },
+        {
+          "label": "25 November 2026.",
+          "url": "https://upsssc.gov.in//default.aspx"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsssc.gov.in/Online_App/Results.aspx?ID=182&Result_Type=P&Exam_Code=7&Advt_Code=739&Dept_Code=674&Post_Code=1&OnlyIntview=No"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsssc.gov.in/ViewPdf.aspx?ndTdyHBdGC8Sja7rdO9i9tYDiYqspKZLWqWu0p6KgBg="
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsssc.gov.in//AllNotifications.aspx"
+        }
+      ],
+      "detailChecked": true
     },
     {
       "category": "Result",
       "title": "ISRO ISTRAC Various Post Result 2026",
       "url": "https://sarkariresult.com.cm/isro-2026/",
-      "source": "https://sarkariresult.com.cm/"
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [
+        {
+          "label": "Post Date",
+          "value": "Post Date: December 30, 2026"
+        },
+        {
+          "label": "Apply Start",
+          "value": "Online Apply Last Date : 20 July 2026"
+        },
+        {
+          "label": "Exam Date",
+          "value": "Exam Date : 25 September 2026"
+        },
+        {
+          "label": "Fee",
+          "value": "Application Fee"
+        },
+        {
+          "label": "Age Limit",
+          "value": "Minimum Age : 18 Years"
+        },
+        {
+          "label": "Qualification",
+          "value": "Question: What is the eligibility for ISRO ISTRAC Various Post Vacancy 2026?"
+        },
+        {
+          "label": "Important",
+          "value": "Admit Card"
+        }
+      ],
+      "officialLinks": [
+        {
+          "label": "Indian Space Research Organization ISRO",
+          "url": "https://www.isro.gov.in/"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://www.isro.gov.in/ISTRACRecruitment4.html"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://www.isro.gov.in/"
+        }
+      ],
+      "detailChecked": true
     },
     {
       "category": "Result",
       "title": "UPSC CDS-I OTA Final Result 2026",
       "url": "https://sarkariresult.com.cm/upsc-cds-i-2026/",
-      "source": "https://sarkariresult.com.cm/"
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [
+        {
+          "label": "Post Date",
+          "value": "Post Date: December 30, 2026"
+        },
+        {
+          "label": "Apply Start",
+          "value": "Online Apply Last Date : 30 December 2025"
+        },
+        {
+          "label": "Exam Date",
+          "value": "Exam Date : 12 April 2026"
+        },
+        {
+          "label": "Fee",
+          "value": "Application Fee"
+        },
+        {
+          "label": "Important",
+          "value": "Admit Card"
+        }
+      ],
+      "officialLinks": [
+        {
+          "label": "Union Public Service Commission UPSC",
+          "url": "https://upsc.gov.in/whats-new"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://www.upsc.gov.in/sites/default/files/FR-CDSE-I-2026-Engl-021126.pdf"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsc.gov.in/sites/default/files/WR-NameList-CDS-I-26-Engl-200526.pdf"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsc.gov.in/sites/default/files/WR-RollList-CDSE-I-2026-Engl-080526.pdf"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsc.gov.in/whats-new/Combined%20Defence%20Services%20Examination%20%28I%29%2C%202026/Provisional%20Answer%20Key"
+        }
+      ],
+      "detailChecked": true
     },
     {
       "category": "Result",
       "title": "SBI Probationary Officers PO Final Result 2026 – Out",
       "url": "https://sarkariresult.com.cm/sbi-po-2026/",
-      "source": "https://sarkariresult.com.cm/"
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [
+        {
+          "label": "Post Date",
+          "value": "Post Date: December 29, 2026"
+        },
+        {
+          "label": "Apply Start",
+          "value": "Online Apply Last Date : 08 July 2026"
+        },
+        {
+          "label": "Exam Date",
+          "value": "Pre Exam Date : 02 August 2026"
+        },
+        {
+          "label": "Fee",
+          "value": "Application Fee"
+        },
+        {
+          "label": "Age Limit",
+          "value": "Minimum Age : 21 Years"
+        },
+        {
+          "label": "Important",
+          "value": "Admit Card"
+        }
+      ],
+      "officialLinks": [],
+      "detailChecked": true
     },
     {
       "category": "Result",
       "title": "DRDO CEPTAM-11 Tech-A Final Result 2026",
       "url": "https://sarkariresult.com.cm/drdo-ceptam-11-2026/",
-      "source": "https://sarkariresult.com.cm/"
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [
+        {
+          "label": "Post Date",
+          "value": "Post Date: December 29, 2026"
+        },
+        {
+          "label": "Apply Start",
+          "value": "Online Apply Last Date : 11 January 2026"
+        },
+        {
+          "label": "Exam Date",
+          "value": "Exam Date : 23 March 2026"
+        },
+        {
+          "label": "Fee",
+          "value": "Application Fee"
+        },
+        {
+          "label": "Age Limit",
+          "value": "Minimum Age : 18 Years"
+        },
+        {
+          "label": "Important",
+          "value": "Admit Card"
+        }
+      ],
+      "officialLinks": [
+        {
+          "label": "Defence Research and Development Organisation (DRDO)",
+          "url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://drdo.gov.in/drdo/sites/default/files/vacancy/Tier_II_CBT_intimation26052026.pdf"
+        },
+        {
+          "label": "Hindi",
+          "url": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/CEPTAM-11_AdvtHindi.pdf"
+        },
+        {
+          "label": "English",
+          "url": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/CEPTAM-11_AdvtEnglish.pdf"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies"
+        }
+      ],
+      "detailChecked": true
     },
     {
       "category": "Result",
       "title": "UPSSSC Junior Assistant Typing Test Result 2026",
       "url": "https://sarkariresult.com.cm/upsssc-junior-assistant-2026/",
-      "source": "https://sarkariresult.com.cm/"
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [
+        {
+          "label": "Post Date",
+          "value": "Post Date: December 29, 2026"
+        },
+        {
+          "label": "Apply Start",
+          "value": "Application Start : 23 December 2024"
+        },
+        {
+          "label": "Last Date",
+          "value": "Last Date Correction : 29 January 2025"
+        },
+        {
+          "label": "Exam Date",
+          "value": "Exam Date : 01 February 2026"
+        },
+        {
+          "label": "Fee",
+          "value": "Application Fee"
+        },
+        {
+          "label": "Age Limit",
+          "value": "For Minimum Age : 18 Years"
+        },
+        {
+          "label": "Qualification",
+          "value": "Eligibility Result : 09 October 2025"
+        },
+        {
+          "label": "Important",
+          "value": "Admit Card"
+        }
+      ],
+      "officialLinks": [
+        {
+          "label": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
+          "url": "https://upsssc.gov.in/"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsssc.gov.in/ViewPdf.aspx?OTdWNDySAIEM1Pa15RG8IUmsRRlSXK1TTkfNH9YuHeE="
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsssc.gov.in/upssscadmitcard/admitCard.aspx?ID=INTRIM"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsssc.gov.in/ViewPdf.aspx?ac6O9w3lhlchc+l3v/OHF86ejpE2NV42YO5LdNhc9iI="
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsssc.gov.in/ViewPdf.aspx?oz18p+5dX7Gl2bLH1y/LKVVGP7bJW1DuKFWKGArP0PU="
+        }
+      ],
+      "detailChecked": true
     },
     {
       "category": "Result",
       "title": "UPSSSC Junior Analyst Food 2024 Final Result With Marks",
       "url": "https://sarkariresult.com.cm/upsssc-junior-analyst-food-result-2025/",
-      "source": "https://sarkariresult.com.cm/"
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [
+        {
+          "label": "Post Date",
+          "value": "Post Date: December 29, 2026"
+        },
+        {
+          "label": "Apply Start",
+          "value": "Online Apply Start On : 15 April 2024"
+        },
+        {
+          "label": "Last Date",
+          "value": "Correction Last Date : 22 May 2024"
+        },
+        {
+          "label": "Exam Date",
+          "value": "Exam Date : 16 February 2025"
+        },
+        {
+          "label": "Fee",
+          "value": "Application Fee"
+        },
+        {
+          "label": "Qualification",
+          "value": "Eligibility Result : 24 December 2024"
+        },
+        {
+          "label": "Important",
+          "value": "Admit Card"
+        }
+      ],
+      "officialLinks": [
+        {
+          "label": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
+          "url": "http://upsssc.gov.in/"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsssc.gov.in/online_app/Applicant_Login_MainExamResult.aspx"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsssc.gov.in//ViewPdf.aspx?9DDBDEi7BqWv3y7+Fr4RH1heoMbVCNO/d4hiSQbjExM="
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsssc.gov.in/ViewPdf.aspx?fLOxCwysx4IsP0rZdPoEsYfd1JDQJayXi2fuxP4aZRY="
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsssc.gov.in/ResultsDire.aspx"
+        }
+      ],
+      "detailChecked": true
     },
     {
       "category": "Result",
       "title": "UPCISB UP Cooperative Bank Various Post Final Result 2026",
       "url": "https://sarkariresult.com.cm/upcisb-cooperative-bank-2026/",
-      "source": "https://sarkariresult.com.cm/"
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [
+        {
+          "label": "Post Date",
+          "value": "Post Date: December 29, 2026"
+        },
+        {
+          "label": "Apply Start",
+          "value": "Online Apply Last Date : 15 May 2026"
+        },
+        {
+          "label": "Exam Date",
+          "value": "Exam Date : 17 – 21 September 2026"
+        },
+        {
+          "label": "Fee",
+          "value": "Application Fee"
+        },
+        {
+          "label": "Age Limit",
+          "value": "Minimum Age : 21 Years"
+        },
+        {
+          "label": "Important",
+          "value": "Admit Card"
+        }
+      ],
+      "officialLinks": [
+        {
+          "label": "Uttar Pradesh Co-operative Institutional Service Board (UPCISB)",
+          "url": "https://upcisb.upsdc.gov.in/"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upcisb.upsdc.gov.in/Home/ResultDetails"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upcisb.upsdc.gov.in/"
+        }
+      ],
+      "detailChecked": true
     },
     {
       "category": "Answer Key",
       "title": "CISF ASI Paramedical Staff Answer Key 2026 – Out",
       "url": "https://sarkariresult.com.cm/cisf-asi-paramedical-staff-2026/",
-      "source": "https://sarkariresult.com.cm/"
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [
+        {
+          "label": "Post Date",
+          "value": "Post Date: December 29, 2026"
+        },
+        {
+          "label": "Apply Start",
+          "value": "Online Apply Last Date : 07 July 2026"
+        },
+        {
+          "label": "Exam Date",
+          "value": "Exam Date : 26 December 2026"
+        },
+        {
+          "label": "Fee",
+          "value": "Application Fee"
+        },
+        {
+          "label": "Age Limit",
+          "value": "Minimum Age : 18 Years"
+        },
+        {
+          "label": "Important",
+          "value": "Admit Card"
+        }
+      ],
+      "officialLinks": [
+        {
+          "label": "Central Industrial Security Force (CISF)",
+          "url": "https://cisfrectt.cisf.gov.in/"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://cisfrectt.cisf.gov.in/file_open.php?fnm=5NY6_YaXBjez3LFO9cyd4qM04hWhuJs79WbXPryQ-zGkmt7rPYzEsiRYqw9GiINHgBweWAv0tcHpFwmvC_V13zrbRbeRVgLqCr03xsbhY4s"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://cisfrectt.cisf.gov.in/file_open.php?fnm=ymrchecHGpfHeZBsgNT2FH7-92X6uOioWRbSx_NqIBNxu4XEAs4Nkr5trxQDPwdTik6Jzcu3S2xmz5Wr0NzwXG_K0aBcsDWjgv2li0O-aps"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://cisfrectt.cisf.gov.in/file_open.php?fnm=NBKjFdMj3aQGubxIVkOhImB1mCI556TXZPfGrEgztmxG1lvYWwnweNoYZnF1moLrNDKoRmkIGc_zjxU5ZriMxST5vjyIsgiliE0dLmY8Fgo"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://cisfrectt.cisf.gov.in/para_medical_staff26/para_medical_login.php"
+        }
+      ],
+      "detailChecked": true
     },
     {
       "category": "Result",
       "title": "BSF CAPF HC (Ministerial) CBT Result 2026 – Out",
       "url": "https://sarkariresult.com.cm/bsf-hcm-asi-steno-2025/",
-      "source": "https://sarkariresult.com.cm/"
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [
+        {
+          "label": "Post Date",
+          "value": "Post Date: December 28, 2026"
+        },
+        {
+          "label": "Apply Start",
+          "value": "Online Apply Last Date : 08 July 2024"
+        },
+        {
+          "label": "Exam Date",
+          "value": "Exam Date : 01 – 03 September 2026"
+        },
+        {
+          "label": "Fee",
+          "value": "Application Fee"
+        },
+        {
+          "label": "Age Limit",
+          "value": "Minimum Age : 18 Years"
+        },
+        {
+          "label": "Important",
+          "value": "Admit Card"
+        }
+      ],
+      "officialLinks": [
+        {
+          "label": "Border Security Force (BSF)",
+          "url": "https://bsf.gov.in/"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://rectt.bsf.gov.in/auth/login"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://rectt.bsf.gov.in/"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://rectt.bsf.gov.in/static/bsf/pdf/234fb396-0d25-11ef-ba98-0a050616f7db.pdf?rel=2024060301"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://bsf.gov.in/"
+        }
+      ],
+      "detailChecked": true
     },
     {
       "category": "Result",
       "title": "RRVUNL Junior Engineer JE Result 2026",
       "url": "https://sarkariresult.com.cm/rrvunl-je-junior-assistant-2026/",
-      "source": "https://sarkariresult.com.cm/"
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [
+        {
+          "label": "Post Date",
+          "value": "Post Date: December 28, 2026"
+        },
+        {
+          "label": "Apply Start",
+          "value": "Online Apply Start Date : 05 August 2026"
+        },
+        {
+          "label": "Last Date",
+          "value": "Last Date For Fee Payment : 31 August 2026"
+        },
+        {
+          "label": "Exam Date",
+          "value": "Exam Date : 19 – 20 & 22 December 2026"
+        },
+        {
+          "label": "Fee",
+          "value": "Application Fee"
+        },
+        {
+          "label": "Important",
+          "value": "Admit Card"
+        }
+      ],
+      "officialLinks": [
+        {
+          "label": "Rajasthan Rajya Vidyut Utpadan Nigam Ltd. (RVUNL)",
+          "url": "https://energy.rajasthan.gov.in/rrvun/#/pages/sm/department-page/373376/2700"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://jankalyanfile.rajasthan.gov.in/WebMyWayFiles/DepartmentMaster/183/2026/Oct/30409/183c9350bd1-0990-44ea-b75f-f5ab6dc473c0.pdf"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://energy.rajasthan.gov.in/rrvun/#/pages/sm/department-page/375572/3407"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://energy.rajasthan.gov.in/rrvun/#/pages/sm/department-page/373376/2700"
+        }
+      ],
+      "detailChecked": true
     },
     {
       "category": "Answer Key",
       "title": "NTA UGC NET JRF December Answer Key 2026",
       "url": "https://sarkariresult.com.cm/nta-ugc-net-december-2026-2/",
-      "source": "https://sarkariresult.com.cm/"
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [
+        {
+          "label": "Post Date",
+          "value": "Post Date: December 28, 2026"
+        },
+        {
+          "label": "Last Date",
+          "value": "Fee Payment Last Date :  31 October 2026"
+        },
+        {
+          "label": "Exam Date",
+          "value": "Exam Date : 14 – 19 December 2026"
+        },
+        {
+          "label": "Fee",
+          "value": "Application Fee"
+        },
+        {
+          "label": "Age Limit",
+          "value": "Maximum Age : 30 Years (JRF)"
+        },
+        {
+          "label": "Important",
+          "value": "Admit Card"
+        }
+      ],
+      "officialLinks": [
+        {
+          "label": "Click Here",
+          "url": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/12/202612271409987623.pdf"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/12/20261208672015002.pdf"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/11/20261125928720756.pdf"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/11/202611191150926021.pdf"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610271960110862.pdf"
+        }
+      ],
+      "detailChecked": true
     },
     {
       "category": "Result",
       "title": "ONGC Apprentice Result 2026",
       "url": "https://sarkariresult.com.cm/ongc-apprentice-2026/",
-      "source": "https://sarkariresult.com.cm/"
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [
+        {
+          "label": "Post Date",
+          "value": "Post Date: December 28, 2026"
+        },
+        {
+          "label": "Apply Start",
+          "value": "Online Apply Start Date : 29 October 2026"
+        },
+        {
+          "label": "Last Date",
+          "value": "Online Apply Last Date : 20 November 2026"
+        },
+        {
+          "label": "Fee",
+          "value": "Application Fee"
+        },
+        {
+          "label": "Age Limit",
+          "value": "Minimum Age : 18 Years"
+        },
+        {
+          "label": "Qualification",
+          "value": "Note – छात्रो से ये अनुरोध किया जाता है की वो अपना फॉर्म भरने से पहले Official Notification को ध्यान से जरूर पढे उसके बाद ही अपना फॉर्म भरे । (Last Date, Age Limit, & Education Qualification)"
+        },
+        {
+          "label": "Important",
+          "value": "Admit Card"
+        }
+      ],
+      "officialLinks": [
+        {
+          "label": "Click Here",
+          "url": "https://www.apprenticeshipindia.gov.in/"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://nats.education.gov.in/"
+        }
+      ],
+      "detailChecked": true
     },
     {
       "category": "Result",
@@ -255,7 +1733,7 @@
       "source": "https://sarkariresult.com.cm/"
     },
     {
-      "category": "Admit Card",
+      "category": "Latest Updates",
       "title": "SSC Stenographer Grade C & D Skill Test Date 2026 – Out",
       "url": "https://sarkariresult.com.cm/ssc-stenographer-2026/",
       "source": "https://sarkariresult.com.cm/"
@@ -393,7 +1871,7 @@
       "source": "https://sarkariresult.com.cm/"
     },
     {
-      "category": "Admit Card",
+      "category": "Latest Jobs",
       "title": "NBEMS Group A, B & C Various Post Skill Test Date 2026",
       "url": "https://sarkariresult.com.cm/nbems-various-post-2026/",
       "source": "https://sarkariresult.com.cm/"
@@ -585,364 +2063,41 @@
       "source": "https://sarkariresult.com.cm/"
     },
     {
-      "category": "Admission",
+      "category": "Latest Jobs",
       "title": "UP Scholarship Online Form 2026-27",
       "url": "https://sarkariresult.com.cm/up-scholarship-2026/",
       "source": "https://sarkariresult.com.cm/"
     },
     {
-      "category": "Admission",
+      "category": "Latest Updates",
       "title": "Rajasthan Uttar Matric Scholarship 2026",
       "url": "https://sarkariresult.com.cm/rajasthan-uttar-matric-scholarship-2026/",
       "source": "https://sarkariresult.com.cm/"
     },
     {
-      "category": "Scheme",
+      "category": "Latest Updates",
       "title": "Aadhar Card Download, Correction, Status 2026",
       "url": "https://sarkariresult.com.cm/aadhar-card-download-correction-status-2026/",
       "source": "https://sarkariresult.com.cm/"
     },
     {
-      "category": "Scheme",
+      "category": "Latest Updates",
       "title": "PAN Card Registration, Correction & Other Service 2026",
       "url": "https://sarkariresult.com.cm/pan-card-registration-correction-other-service-2026/",
       "source": "https://sarkariresult.com.cm/"
     },
     {
-      "category": "Scheme",
+      "category": "Latest Updates",
       "title": "UP Income, Cast, Residential Certificate Online Verification 2026",
       "url": "https://sarkariresult.com.cm/up-income-cast-residential-certificate-online-verification-2026/",
       "source": "https://sarkariresult.com.cm/"
     },
     {
-      "category": "Scheme",
+      "category": "Latest Jobs",
       "title": "Bihar Income, Cast, Residential Certificate Online Apply & Verification 2026",
       "url": "https://sarkariresult.com.cm/bihar-income-cast-residential-certificate-online-apply-verification-2026/",
       "source": "https://sarkariresult.com.cm/"
-    },
-    {
-      "category": "Scheme",
-      "title": "Voter ID Registration & Other Voter Service 2026",
-      "url": "https://sarkariresult.com.cm/voter-id-registration-other-voter-service-2026/",
-      "source": "https://sarkariresult.com.cm/"
-    },
-    {
-      "category": "Latest Updates",
-      "title": "Bihar Dakhil Kharij, Registration Online 2026",
-      "url": "https://sarkariresult.com.cm/bihar-dakhil-kharij-registration-online-2026/",
-      "source": "https://sarkariresult.com.cm/"
-    },
-    {
-      "category": "Latest Updates",
-      "title": "UP Dakhil Kharij, Registration Online 2026",
-      "url": "https://sarkariresult.com.cm/up-dakhil-kharij-registration-online-2026/",
-      "source": "https://sarkariresult.com.cm/"
-    },
-    {
-      "category": "Scheme",
-      "title": "Delhi Laxmi Yojana Form 2026",
-      "url": "https://sarkariresult.com.cm/delhi-laxmi-yojana-2026/",
-      "source": "https://sarkariresult.com.cm/"
-    },
-    {
-      "category": "Latest Updates",
-      "title": "UP Police OTR Registration 2025",
-      "url": "https://sarkariresult.com.cm/up-police-upprpb-one-time-registration-otr-online-form-2025/",
-      "source": "https://sarkariresult.com.cm/"
-    },
-    {
-      "category": "Latest Jobs",
-      "title": "NTA CMAT 2027 Online Form",
-      "url": "https://sarkariresult.com.cm/nta-cmat-2027/",
-      "source": "https://sarkariresult.com.cm/"
-    },
-    {
-      "category": "Latest Jobs",
-      "title": "KVS Class 1 Online Form 2027",
-      "url": "https://sarkariresult.com.cm/kvs-class-1-2027/",
-      "source": "https://sarkariresult.com.cm/"
-    },
-    {
-      "category": "Latest Jobs",
-      "title": "NTA CUET PG Online Form 2027",
-      "url": "https://sarkariresult.com.cm/cuet-pg-2027/",
-      "source": "https://sarkariresult.com.cm/"
-    },
-    {
-      "category": "Latest Jobs",
-      "title": "UP RTE Online Form 2027",
-      "url": "https://sarkariresult.com.cm/up-rte-2027/",
-      "source": "https://sarkariresult.com.cm/"
-    },
-    {
-      "category": "Latest Updates",
-      "title": "UP Free TABLET / Laptop E KYC Portal 2026",
-      "url": "https://sarkariresult.com.cm/up-tablet-laptop-e-kyc-portal-2026/",
-      "source": "https://sarkariresult.com.cm/"
-    },
-    {
-      "category": "Latest Jobs",
-      "title": "NTA AISSEE 2027 Online Form",
-      "url": "https://sarkariresult.com.cm/nta-aissee-2027/",
-      "source": "https://sarkariresult.com.cm/"
-    },
-    {
-      "category": "Admission",
-      "title": "Bihar BSEB DELED Spot Admission 2025-27",
-      "url": "https://sarkariresult.com.cm/bihar-bseb-deled-spot-admission-2025-27/",
-      "source": "https://sarkariresult.com.cm/"
-    },
-    {
-      "category": "Admission",
-      "title": "BCECE Mop-Up Revised Counselling Schedule 2025",
-      "url": "https://sarkariresult.com.cm/bcece-online-mop-up-counselling-2025/",
-      "source": "https://sarkariresult.com.cm/"
-    },
-    {
-      "category": "Admission",
-      "title": "Bihar ITI CAT Offline Mop-Up Counselling 2025",
-      "url": "https://sarkariresult.com.cm/bihar-iti-cat-2025-offline-mop-up-counselling-date-extended/",
-      "source": "https://sarkariresult.com.cm/"
-    },
-    {
-      "category": "Admission",
-      "title": "UP Polytechnic JEECUP Online Counseling 2025",
-      "url": "https://sarkariresult.com.cm/up-polytechnic-jeecup-online-counseling-2025/",
-      "source": "https://sarkariresult.com.cm/"
-    },
-    {
-      "category": "Admission",
-      "title": "MUIT Diploma Admissions Online Form 2025",
-      "url": "https://sarkariresult.com.cm/muit-diploma-admissions-online-form-2025/",
-      "source": "https://sarkariresult.com.cm/"
-    },
-    {
-      "category": "Latest Jobs",
-      "title": "MUIT Noida MAJMC, BAJMC, Bachelor of Animation Online Form 2025",
-      "url": "https://sarkariresult.com.cm/muit-noida-majmc-bajmc-bachelor-of-animation-online-form-2025/",
-      "source": "https://sarkariresult.com.cm/"
-    },
-    {
-      "category": "Latest Jobs",
-      "title": "Central Sanskrit University CSU Prak Shastri Online Form 2025",
-      "url": "https://sarkariresult.com.cm/central-sanskrit-university-csu-prak-shastri-online-form-2025/",
-      "source": "https://sarkariresult.com.cm/"
-    },
-    {
-      "category": "Latest Jobs",
-      "title": "MPESB MP Police Constable Driver Online Form 2026",
-      "url": "https://sarkariresult.com.cm/mp-police-constable-driver-2026/",
-      "source": "https://sarkariresult.com.cm/"
-    },
-    {
-      "category": "Latest Jobs",
-      "title": "MPESB Group 3 Sub Engineer & Other Post Online Form 2026",
-      "url": "https://sarkariresult.com.cm/mpesb-group-3-sub-engineer-2026/",
-      "source": "https://sarkariresult.com.cm/"
-    },
-    {
-      "category": "Latest Jobs",
-      "title": "ITBP HC (Motor Mechanic) Online Form 2026",
-      "url": "https://sarkariresult.com.cm/itbp-hc-motor-mechanic-2026/",
-      "source": "https://sarkariresult.com.cm/"
-    },
-    {
-      "category": "Latest Jobs",
-      "title": "UKSSSC Group C Various Post Online Form 2026",
-      "url": "https://sarkariresult.com.cm/uksssc-group-c-2026/",
-      "source": "https://sarkariresult.com.cm/"
-    },
-    {
-      "category": "Latest Jobs",
-      "title": "JSSC 10+2 Inter Level JILCCE Online form 2026",
-      "url": "https://sarkariresult.com.cm/jssc-102-inter-level-jilcce-2026/",
-      "source": "https://sarkariresult.com.cm/"
-    },
-    {
-      "category": "Latest Jobs",
-      "title": "RRC SR Apprentice Online Form 2026 (4471 Posts)",
-      "url": "https://sarkariresult.com.cm/rrc-sr-apprentice-2026/",
-      "source": "https://sarkariresult.com.cm/"
-    },
-    {
-      "category": "Latest Jobs",
-      "title": "RRC ECOR Apprentice Online Form 2026",
-      "url": "https://sarkariresult.com.cm/rrc-ecor-apprentice-2026/",
-      "source": "https://sarkariresult.com.cm/"
-    },
-    {
-      "category": "Latest Jobs",
-      "title": "PGCIL Apprentice Online Form 2026",
-      "url": "https://sarkariresult.com.cm/pgcil-apprentice-2026/",
-      "source": "https://sarkariresult.com.cm/"
-    },
-    {
-      "category": "Latest Jobs",
-      "title": "RCF Kapurthala Apprentice Online Form 2026",
-      "url": "https://sarkariresult.com.cm/rcf-kapurthala-apprentice-2026/",
-      "source": "https://sarkariresult.com.cm/"
-    },
-    {
-      "category": "Latest Jobs",
-      "title": "Odisha Anganwadi Bharti Online Form 2026",
-      "url": "https://sarkariresult.com.cm/odisha-anganwadi-bharti-2026/",
-      "source": "https://sarkariresult.com.cm/"
-    },
-    {
-      "category": "Latest Jobs",
-      "title": "UPSRTC Ghaziabad Bus Conductor Online Form 2027",
-      "url": "https://sarkariresult.com.cm/upsrtc-ghaziabad-bus-conductor-2027/",
-      "source": "https://sarkariresult.com.cm/"
-    },
-    {
-      "category": "Latest Jobs",
-      "title": "UPSRTC Meerut Bus Conductor Online Form 2027",
-      "url": "https://sarkariresult.com.cm/upsrtc-meerut-bus-conductor-2027/",
-      "source": "https://sarkariresult.com.cm/"
-    },
-    {
-      "category": "Latest Jobs",
-      "title": "UP Ballia ECCE Educator Online Form 2026",
-      "url": "https://sarkariresult.com.cm/up-ballia-ecce-educator-2026/",
-      "source": "https://sarkariresult.com.cm/"
-    },
-    {
-      "category": "Latest Jobs",
-      "title": "UP Balrampur ECCE Educator Online Form 2026",
-      "url": "https://sarkariresult.com.cm/up-balrampur-ecce-educator-2026/",
-      "source": "https://sarkariresult.com.cm/"
-    },
-    {
-      "category": "Latest Jobs",
-      "title": "UP Saharanpur ECCE Educator Online Form 2026",
-      "url": "https://sarkariresult.com.cm/up-saharanpur-ecce-educator-2026/",
-      "source": "https://sarkariresult.com.cm/"
-    },
-    {
-      "category": "Latest Jobs",
-      "title": "UP Mahoba ECCE Educator Online Form 2026",
-      "url": "https://sarkariresult.com.cm/up-mahoba-ecce-educator-2026/",
-      "source": "https://sarkariresult.com.cm/"
-    },
-    {
-      "category": "Latest Jobs",
-      "title": "UP Varanasi ECCE Educator Online Form 2026",
-      "url": "https://sarkariresult.com.cm/up-varanasi-ecce-educator-form-2026/",
-      "source": "https://sarkariresult.com.cm/"
-    },
-    {
-      "category": "Latest Jobs",
-      "title": "UP Unnao ECCE Educator Online Form 2026",
-      "url": "https://sarkariresult.com.cm/up-unnao-ecce-educator-2026/",
-      "source": "https://sarkariresult.com.cm/"
-    },
-    {
-      "category": "Latest Jobs",
-      "title": "UP Sant Ravidas Nagar ECCE Educator Online Form 2026",
-      "url": "https://sarkariresult.com.cm/up-sant-ravidas-nagar-ecce-educator-2026/",
-      "source": "https://sarkariresult.com.cm/"
-    },
-    {
-      "category": "Latest Jobs",
-      "title": "UP Ayodhya ECCE Educator Online Form 2026",
-      "url": "https://sarkariresult.com.cm/up-ayodhya-ecce-educator-form-2026/",
-      "source": "https://sarkariresult.com.cm/"
-    },
-    {
-      "category": "Latest Jobs",
-      "title": "UP Varanasi ECCE Educator Online Form 2026",
-      "url": "https://sarkariresult.com.cm/up-varanasi-ecce-educator-2026/",
-      "source": "https://sarkariresult.com.cm/"
-    },
-    {
-      "category": "Latest Jobs",
-      "title": "UP Prayagraj ECCE Educator Online Form 2026",
-      "url": "https://sarkariresult.com.cm/up-prayagraj-ecce-educator-2026/",
-      "source": "https://sarkariresult.com.cm/"
-    },
-    {
-      "category": "Latest Jobs",
-      "title": "UP Sant Kabir Nagar ECCE Educator Online Form 2026",
-      "url": "https://sarkariresult.com.cm/up-sant-kabir-nagar-ecce-educator-2026/",
-      "source": "https://sarkariresult.com.cm/"
-    },
-    {
-      "category": "Latest Jobs",
-      "title": "UP Bulandshahar ECCE Educator Online Form 2026",
-      "url": "https://sarkariresult.com.cm/up-bulandshahar-ecce-educator-2026/",
-      "source": "https://sarkariresult.com.cm/"
-    },
-    {
-      "category": "Latest Jobs",
-      "title": "UP Kanpur ECCE Educator Online Form 2026",
-      "url": "https://sarkariresult.com.cm/up-kanpur-ecce-educator-2026/",
-      "source": "https://sarkariresult.com.cm/"
-    },
-    {
-      "category": "Latest Jobs",
-      "title": "ASRB ICAR Technical Assistant Online Form 2026",
-      "url": "https://sarkariresult.com.cm/asrb-icar-technical-assistant-2026/",
-      "source": "https://sarkariresult.com.cm/"
-    },
-    {
-      "category": "Admit Card",
-      "title": "CTET Exam Admit Card 2026",
-      "url": "https://sarkariresult.com.cm/ctet-september-2026/",
-      "source": "https://sarkariresult.com.cm/"
-    },
-    {
-      "category": "Latest Jobs",
-      "title": "UPPSC Various Posts Online Form 2026",
-      "url": "https://sarkariresult.com.cm/uppsc-various-posts-2026/",
-      "source": "https://sarkariresult.com.cm/"
-    },
-    {
-      "category": "Admit Card",
-      "title": "AAI Junior Executive & Manager Admit Card 2026",
-      "url": "https://sarkariresult.com.cm/aai-junior-executive-manager-2026/",
-      "source": "https://sarkariresult.com.cm/"
-    },
-    {
-      "category": "Result",
-      "title": "Bharat Result",
-      "url": "http://sarkariresult.com.cm/result/",
-      "source": "https://sarkariresult.com.cm/"
-    },
-    {
-      "category": "Result",
-      "title": "Up Police Result",
-      "url": "http://sarkariresult.com.cm/up-police-constable-result-2024/",
-      "source": "https://sarkariresult.com.cm/"
-    },
-    {
-      "category": "Result",
-      "title": "Bihar Police Result",
-      "url": "http://sarkariresult.com.cm/bihar-police-constable-result-2024/",
-      "source": "https://sarkariresult.com.cm/"
-    },
-    {
-      "category": "Result",
-      "title": "Sarkari Result 2027",
-      "url": "http://sarkariresult.com.cm/sarkari-result-2024/",
-      "source": "https://sarkariresult.com.cm/"
-    },
-    {
-      "category": "Result",
-      "title": "Sarkari result",
-      "url": "http://sarkariresult.com.cm/",
-      "source": "https://sarkariresult.com.cm/"
-    },
-    {
-      "category": "Result",
-      "title": "SarkariResult.com.cm",
-      "url": "http://SarkariResult.com.cm",
-      "source": "https://sarkariresult.com.cm/"
-    },
-    {
-      "category": "Latest Updates",
-      "title": "Contact",
-      "url": "http://sarkariresult.com.cm/contact/",
-      "source": "https://sarkariresult.com.cm/"
     }
-  ]
+  ],
+  "detailCount": 35
 }
