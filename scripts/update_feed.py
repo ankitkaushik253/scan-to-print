@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build a factual jobs feed from public listing pages; avoid copying full article text."""
+"""Refresh SAI public jobs feed from public SarkariResult category and detail pages."""
 from html.parser import HTMLParser
 from urllib.request import Request, urlopen
 from urllib.parse import urljoin, urlparse
@@ -8,132 +8,146 @@ import json, re, time
 
 SOURCE = "https://sarkariresult.com.cm/"
 OUT = "auto-updates.json"
-MAX_ITEMS = 100
-MAX_DETAILS = 35
-HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; SAI-Computers-Updates/2.0; +https://ankitkaushik253.github.io/scan-to-print/)"}
+MAX_ITEMS = 180
+MAX_DETAILS = 70
+HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; SAI-Computers-Updates/3.0)"}
+CATEGORY_PAGES = [
+    ("Latest Jobs", "latest-jobs"),
+    ("Admit Card", "admit-card"),
+    ("Result", "result"),
+    ("Answer Key", "answer-key"),
+    ("Admission", "admission"),
+    ("Syllabus", "syllabus"),
+]
 
-class PageParser(HTMLParser):
+class Parser(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True)
-        self.blocks, self.links = [], []
-        self.capture = None
-        self.anchor = None
+        self.links=[]
+        self.blocks=[]
+        self.anchor=None
+        self.stack=[]
     def handle_starttag(self, tag, attrs):
-        attrs = dict(attrs)
-        if tag in ("h1","h2","h3","h4","p","li"):
-            self.capture = {"tag":tag,"text":""}
-        if tag == "a" and attrs.get("href"):
-            self.anchor = {"href":attrs["href"],"text":""}
-    def handle_data(self, data):
-        if self.capture is not None: self.capture["text"] += data
-        if self.anchor is not None: self.anchor["text"] += data
-    def handle_endtag(self, tag):
-        if self.capture is not None and tag == self.capture["tag"]:
-            text = clean(self.capture["text"])
-            if text: self.blocks.append({"tag":self.capture["tag"],"text":text})
-            self.capture = None
-        if tag == "a" and self.anchor is not None:
-            text = clean(self.anchor["text"])
-            href = urljoin(SOURCE, self.anchor["href"])
-            if text: self.links.append({"text":text,"url":href})
-            self.anchor = None
+        attrs=dict(attrs)
+        if tag=="a" and attrs.get("href"):
+            self.anchor={"href":attrs["href"],"text":""}
+        if tag in ("h1","h2","h3","h4","p","li","td","th"):
+            self.stack.append({"tag":tag,"text":""})
+    def handle_data(self,data):
+        for item in self.stack: item["text"]+=data
+        if self.anchor is not None: self.anchor["text"]+=data
+    def handle_endtag(self,tag):
+        if self.anchor is not None and tag=="a":
+            label=clean(self.anchor["text"])
+            url=urljoin(SOURCE,self.anchor["href"])
+            if label: self.links.append({"title":label,"url":url})
+            self.anchor=None
+        for i in range(len(self.stack)-1,-1,-1):
+            if self.stack[i]["tag"]==tag:
+                item=self.stack.pop(i)
+                value=clean(item["text"])
+                if value and len(value)<=500: self.blocks.append(value)
+                break
 
 def clean(s):
-    return re.sub(r"\\s+"," ",s or "").strip()
-
-def category_for(title):
-    s=title.lower()
-    for cat,pat in [
-      ("Admit Card",r"admit|hall ticket|exam city|exam date"),
-      ("Result",r"result|score.?card|merit list|cut.?off"),
-      ("Answer Key",r"answer key|response sheet"),
-      ("Admission",r"admission|counselling|entrance"),
-      ("Syllabus",r"syllabus|exam pattern"),
-      ("Latest Jobs",r"job|vacancy|recruit|online form|apply|apprentice|constable|officer|assistant|teacher|engineer|group [abcdy]|bharti"),
-    ]:
-        if re.search(pat,s): return cat
-    return "Latest Updates"
+    return re.sub(r"\s+"," ",s or "").strip()
 
 def fetch(url):
     req=Request(url,headers=HEADERS)
-    with urlopen(req,timeout=20) as r:
-        return r.read().decode("utf-8","replace")
+    with urlopen(req,timeout=25) as response:
+        return response.read().decode("utf-8","replace")
 
-def facts_from_page(url):
-    parser=PageParser()
-    parser.feed(fetch(url))
-    lines=[]
-    for b in parser.blocks:
-        t=b["text"]
-        if len(t)>320: continue
-        if t not in lines: lines.append(t)
-    # Keep short, factual snippets only; never copy long article paragraphs.
-    patterns=[
-      ("Post Date",r"post date|published|updated on"),
-      ("Total Posts",r"total post|total vacancy|vacancy details|number of post"),
-      ("Apply Start",r"apply start|online apply|application start|registration start"),
-      ("Last Date",r"last date|closing date|end date|last date for"),
+def category_for(title,url,default="Latest Updates"):
+    text=(title+" "+url).lower()
+    rules=[
+      ("Admit Card",r"admit.?card|hall.?ticket|exam.?city|call.?letter"),
+      ("Result",r"result|score.?card|merit.?list|cut.?off"),
+      ("Answer Key",r"answer.?key|response.?sheet"),
+      ("Admission",r"admission|counselling|entrance|jeecup|deled"),
+      ("Syllabus",r"syllabus|exam.?pattern"),
+      ("Latest Jobs",r"job|vacancy|recruit|online.?form|apply|apprentice|constable|officer|assistant|teacher|engineer|group.?[abcdy]|bharti"),
+    ]
+    for cat,pattern in rules:
+        if re.search(pattern,text): return cat
+    return default
+
+def detail_for(url):
+    parser=Parser(); parser.feed(fetch(url))
+    text_lines=[]
+    for line in parser.blocks:
+        if len(line)>260: continue
+        if line not in text_lines: text_lines.append(line)
+    # Only show concise lines that appear to contain the named field.
+    fields=[
+      ("Post Date",r"^post date\s*[:\-]"),
+      ("Total Posts",r"total posts?|total vacancies|number of posts?"),
+      ("Apply Start",r"apply (?:online )?start|online apply start|registration start"),
+      ("Last Date",r"last date|closing date|fee payment last date"),
       ("Exam Date",r"exam date| परीक्षा तिथि"),
-      ("Fee",r"application fee|exam fee|fee details"),
+      ("Application Fee",r"application fee|exam fee"),
       ("Age Limit",r"age limit|minimum age|maximum age"),
-      ("Qualification",r"eligibility|educational qualification|qualification"),
-      ("Selection",r"selection process|mode of selection"),
-      ("Important",r"notification|admit card|answer key|result date"),
+      ("Qualification",r"educational qualification|qualification|eligibility"),
+      ("Selection Process",r"selection process|mode of selection"),
     ]
     facts=[]
-    used=set()
-    for label,pat in patterns:
-        matches=[x for x in lines if re.search(pat,x,re.I)]
+    for label,pattern in fields:
+        matches=[line for line in text_lines if re.search(pattern,line,re.I)]
         if matches:
-            # prefer concise lines and avoid entire paragraphs
-            val=min(matches,key=len)[:240]
-            if val not in used:
-                facts.append({"label":label,"value":val})
-                used.add(val)
-    # Capture relevant official application/notification destinations.
+            # Avoid generic FAQ questions and choose a compact factual line.
+            matches=[x for x in matches if not re.match(r"question\s*:",x,re.I)]
+            if matches:
+                value=min(matches,key=len)
+                facts.append({"label":label,"value":value[:220]})
     official=[]
-    for a in parser.links:
-        host=urlparse(a["url"]).netloc.lower()
-        if host and "sarkariresult.com.cm" not in host and not any(x in host for x in ("google.com","youtube.com","whatsapp.com","instagram.com","facebook.com","play.google.com")):
-            if any(k in (a["text"]+" "+a["url"]).lower() for k in ("official","apply","notification","short notice","recruit","rrb","ssc","upsc","gov.in")):
-                item={"label":a["text"][:70],"url":a["url"]}
-                if item not in official: official.append(item)
-        if len(official)>=5: break
+    for link in parser.links:
+        host=urlparse(link["url"]).netloc.lower()
+        if not host or host.endswith("sarkariresult.com.cm"): continue
+        if any(x in host for x in ("facebook.com","instagram.com","youtube.com","whatsapp.com","google.com")): continue
+        label=link["title"][:80]
+        if any(k in (label+" "+link["url"]).lower() for k in ("official","apply","notification","download","gov.in","rrb","ssc","upsc","recruit","click here")):
+            if not any(x["url"]==link["url"] for x in official):
+                official.append({"label":label or "Official link","url":link["url"]})
+        if len(official)>=8: break
     return facts,official
 
 def main():
-    parser=PageParser()
-    parser.feed(fetch(SOURCE))
-    seen=set(); items=[]
-    for a in parser.links:
-        url=a["url"]; title=a["text"]
+    found=[]; seen=set()
+    def add(link,category):
+        url=link["url"]; title=link["title"]
         host=urlparse(url).netloc.lower()
-        if not title or not host.endswith("sarkariresult.com.cm") or url.rstrip("/") == SOURCE.rstrip("/"): continue
-        if any(x in title.lower() for x in ("skip to content","view more","home","contact us","privacy policy","disclaimer","more")): continue
-        if url in seen: continue
+        if not title or not host.endswith("sarkariresult.com.cm"): return
+        if url.rstrip("/") in {SOURCE.rstrip("/"),"https://sarkariresult.com.cm/latest-jobs","https://sarkariresult.com.cm/admit-card","https://sarkariresult.com.cm/result","https://sarkariresult.com.cm/answer-key","https://sarkariresult.com.cm/admission","https://sarkariresult.com.cm/syllabus"}: return
+        if len(title)<5 or title.lower() in ("home","more","view all","read more","click here"): return
+        if url in seen: return
         seen.add(url)
-        items.append({"category":category_for(title),"title":title,"url":url,"source":SOURCE})
-    items=items[:MAX_ITEMS]
-    if not items: raise RuntimeError("No listing links found; preserving previous feed.")
+        found.append({"category":category_for(title,url,category),"title":title,"url":url,"source":SOURCE})
+    home=Parser(); home.feed(fetch(SOURCE))
+    for link in home.links: add(link,category_for(link["title"],link["url"]))
+    for category,slug in CATEGORY_PAGES:
+        try:
+            parser=Parser(); parser.feed(fetch(urljoin(SOURCE,slug+"/")))
+            for link in parser.links: add(link,category)
+        except Exception as exc:
+            print("Category page skipped:",slug,str(exc)[:120])
+    if not found: raise RuntimeError("No post links found; keeping previous feed.")
+    found=found[:MAX_ITEMS]
     enriched=[]
-    for i,item in enumerate(items):
-        if i < MAX_DETAILS:
+    for i,item in enumerate(found):
+        if i<MAX_DETAILS:
             try:
-                facts,official=facts_from_page(item["url"])
-                item["facts"]=facts
-                item["officialLinks"]=official
+                item["facts"],item["officialLinks"]=detail_for(item["url"])
                 item["detailChecked"]=True
-            except Exception as e:
-                item["facts"]=[]
-                item["officialLinks"]=[]
-                item["detailChecked"]=False
-                item["detailError"]=str(e)[:140]
+            except Exception as exc:
+                item["facts"]=[]; item["officialLinks"]=[]; item["detailChecked"]=False
+                item["detailError"]=str(exc)[:120]
+        else:
+            item["facts"]=[]; item["officialLinks"]=[]; item["detailChecked"]=False
         enriched.append(item)
-        time.sleep(0.15)
-    data={"source":SOURCE,"updatedAt":datetime.now(timezone.utc).isoformat(),"items":enriched,
-          "detailCount":sum(1 for x in enriched if x.get("detailChecked"))}
-    with open(OUT,"w",encoding="utf-8") as f:
-        json.dump(data,f,ensure_ascii=False,indent=2); f.write("\n")
-    print(f"Saved {len(enriched)} listings; detailed pages checked: {data['detailCount']}")
+        if i<MAX_DETAILS: time.sleep(.12)
+    payload={"source":SOURCE,"updatedAt":datetime.now(timezone.utc).isoformat(),
+             "items":enriched,"detailCount":sum(1 for x in enriched if x.get("detailChecked"))}
+    with open(OUT,"w",encoding="utf-8") as output:
+        json.dump(payload,output,ensure_ascii=False,indent=2); output.write("\n")
+    print(f"Saved {len(enriched)} posts; detailed pages checked: {payload['detailCount']}")
 
 if __name__=="__main__": main()
