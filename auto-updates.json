@@ -1,6 +1,6 @@
 {
   "source": "https://sarkariresult.com.cm/",
-  "updatedAt": "2027-01-01T15:13:17.198410+00:00",
+  "updatedAt": "2027-01-01T15:16:48.547595+00:00",
   "items": [
     {
       "category": "Government Schemes",
@@ -306,7 +306,7 @@
       "detailChecked": true
     },
     {
-      "category": "Latest Updates",
+      "category": "Latest Jobs",
       "title": "UPSRTC Conductor Form (4087 Posts)",
       "url": "https://sarkariresult.com.cm/upsrtc-bus-conductor-2027/",
       "source": "https://sarkariresult.com.cm/",
@@ -361,7 +361,7 @@
       "detailChecked": true
     },
     {
-      "category": "Latest Updates",
+      "category": "Latest Jobs",
       "title": "Assam Rifles Technical / Tradesman Form",
       "url": "https://sarkariresult.com.cm/assam-rifles-technical-tradesman-2026/",
       "source": "https://sarkariresult.com.cm/",
@@ -2270,7 +2270,7 @@
       "detailChecked": true
     },
     {
-      "category": "Latest Updates",
+      "category": "Admit Card",
       "title": "SSC Stenographer Grade C & D Skill Test Date 2026 – Out",
       "url": "https://sarkariresult.com.cm/ssc-stenographer-2026/",
       "source": "https://sarkariresult.com.cm/",
@@ -3051,7 +3051,7 @@
       "detailChecked": true
     },
     {
-      "category": "Latest Updates",
+      "category": "Admit Card",
       "title": "Railway RRB Isolated Categories Application Status 2026 – Out",
       "url": "https://sarkariresult.com.cm/rrb-isolated-categories-2026/",
       "source": "https://sarkariresult.com.cm/",
@@ -4649,180 +4649,1288 @@
       "title": "LIC HFL Junior Assistant Online Form 2027",
       "url": "https://sarkariresult.com.cm/lic-hfl-junior-assistant-2027/",
       "source": "https://sarkariresult.com.cm/",
-      "facts": [],
-      "officialLinks": [],
-      "detailChecked": false
+      "facts": [
+        {
+          "label": "Post Date",
+          "value": "Post Date: December 28, 2026"
+        },
+        {
+          "label": "Apply Start",
+          "value": "Online Apply Start Date : 26 December 2026"
+        },
+        {
+          "label": "Last Date",
+          "value": "Revised Last Date Notice"
+        },
+        {
+          "label": "Exam Date",
+          "value": "Exam Date : Notify Later"
+        },
+        {
+          "label": "Application Fee",
+          "value": "Application Fee"
+        },
+        {
+          "label": "Age Limit",
+          "value": "Minimum Age : 21 Years"
+        },
+        {
+          "label": "Qualification",
+          "value": "LIC HFL Junior Assistant Examination 2027 : Eligibility Criteria"
+        },
+        {
+          "label": "Selection Process",
+          "value": "LIC HFL Junior Assistant Recruitment 2027 : Mode Of Selection"
+        }
+      ],
+      "officialLinks": [
+        {
+          "label": "Click Here",
+          "url": "https://online.lichousing.com/submit_resume_jr_assistant/index.php"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://cdn.lichousing.com/2026/12/Junior-Assistant-Recruitment-Notification-Addendum-2026.pdf"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://cdn.lichousing.com/2026/12/Junior-Assistant-Recruitment-Notification-December-2027.pdf"
+        },
+        {
+          "label": "Click Here",
+          "url": "http://www.lichousing.com/"
+        }
+      ],
+      "detailChecked": true
     },
     {
       "category": "Latest Jobs",
       "title": "United Insurance UIIC Assistant Online Form 2026",
       "url": "https://sarkariresult.com.cm/uiic-assistant-2027/",
       "source": "https://sarkariresult.com.cm/",
-      "facts": [],
-      "officialLinks": [],
-      "detailChecked": false
+      "facts": [
+        {
+          "label": "Post Date",
+          "value": "Post Date: December 28, 2026"
+        },
+        {
+          "label": "Apply Start",
+          "value": "Online Apply Start Date : 26 December 2026"
+        },
+        {
+          "label": "Last Date",
+          "value": "Online Apply Last Date : 14 January 2027"
+        },
+        {
+          "label": "Exam Date",
+          "value": "Exam Date : 20 February 2027"
+        },
+        {
+          "label": "Application Fee",
+          "value": "Application Fee"
+        },
+        {
+          "label": "Age Limit",
+          "value": "Minimum Age : 21 Years"
+        },
+        {
+          "label": "Qualification",
+          "value": "Eligibility Criteria"
+        },
+        {
+          "label": "Selection Process",
+          "value": "United Insurance UIIC Assistant Recruitment 2026 : Mode Of Selection"
+        }
+      ],
+      "officialLinks": [
+        {
+          "label": "Click Here",
+          "url": "https://ibpsreg.ibps.in/uiiclajul26/"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://uiic.co.in/web/sites/default/files/Recruitment_UiiC/Uiic-assistant-notification-2026.pdf"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://uiic.co.in/web/careers/recruitment"
+        }
+      ],
+      "detailChecked": true
     },
     {
       "category": "Latest Jobs",
       "title": "CRPF Paramedical Staff Online Form 2027",
       "url": "https://sarkariresult.com.cm/crpf-paramedical-staff-2027/",
       "source": "https://sarkariresult.com.cm/",
-      "facts": [],
-      "officialLinks": [],
-      "detailChecked": false
+      "facts": [
+        {
+          "label": "Post Date",
+          "value": "Post Date: December 28, 2026"
+        },
+        {
+          "label": "Apply Start",
+          "value": "Online Apply Start Date : 01 January 2027"
+        },
+        {
+          "label": "Last Date",
+          "value": "Online Apply Last Date : 30 January 2027"
+        },
+        {
+          "label": "Exam Date",
+          "value": "Exam Date : Notify Later"
+        },
+        {
+          "label": "Application Fee",
+          "value": "Application Fee"
+        },
+        {
+          "label": "Age Limit",
+          "value": "Minimum Age : 18 – 20 Years (Post Wise)"
+        },
+        {
+          "label": "Qualification",
+          "value": "Eligibility Criteria"
+        },
+        {
+          "label": "Selection Process",
+          "value": "CRPF Paramedical Staff Recruitment 2027 : Mode Of Selection"
+        }
+      ],
+      "officialLinks": [
+        {
+          "label": "Central Reserve Police Force (CRPF)",
+          "url": "https://rect.crpf.gov.in/"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://rect.crpf.gov.in/Upload/Recruitment/NOTICE_FOR_RECRUITMENT_OF_PARA_MEDICAL_STAFF_IN_CRPF_340122026-630.pdf"
+        }
+      ],
+      "detailChecked": true
     },
     {
       "category": "Latest Jobs",
       "title": "Allahabad High Court UPHJS Online Form 2027",
       "url": "https://sarkariresult.com.cm/allahabad-high-court-uphjs-2027/",
       "source": "https://sarkariresult.com.cm/",
-      "facts": [],
-      "officialLinks": [],
-      "detailChecked": false
+      "facts": [
+        {
+          "label": "Post Date",
+          "value": "Post Date: December 28, 2026"
+        },
+        {
+          "label": "Apply Start",
+          "value": "Online Apply Start Date : 15 February 2027"
+        },
+        {
+          "label": "Last Date",
+          "value": "Online Apply Last Date : 15 March 2027"
+        },
+        {
+          "label": "Exam Date",
+          "value": "Exam Date : Notify Later"
+        },
+        {
+          "label": "Application Fee",
+          "value": "Application Fee"
+        },
+        {
+          "label": "Age Limit",
+          "value": "Minimum Age : 35 Year"
+        },
+        {
+          "label": "Qualification",
+          "value": "Eligibility Criteria"
+        },
+        {
+          "label": "Selection Process",
+          "value": "Allahabad High Court HJS Recruitment 2027 : Mode Of Selection"
+        }
+      ],
+      "officialLinks": [
+        {
+          "label": "Click Here",
+          "url": "https://www.allahabadhighcourt.in/event/event_28021_24-12-2026.pdf"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://www.allahabadhighcourt.in/"
+        }
+      ],
+      "detailChecked": true
     },
     {
       "category": "Latest Jobs",
       "title": "Indian Navy 10+2 B.Tech Cadet Entry July 2027 Online Form",
       "url": "https://sarkariresult.com.cm/indian-navy-102-b-tech-july-2027/",
       "source": "https://sarkariresult.com.cm/",
-      "facts": [],
-      "officialLinks": [],
-      "detailChecked": false
+      "facts": [
+        {
+          "label": "Post Date",
+          "value": "Post Date: December 28, 2026"
+        },
+        {
+          "label": "Total Posts",
+          "value": "Total Post"
+        },
+        {
+          "label": "Apply Start",
+          "value": "Online Apply Start Date : 18 December 2026"
+        },
+        {
+          "label": "Last Date",
+          "value": "Online Apply Last Date : 11 January 2027"
+        },
+        {
+          "label": "Exam Date",
+          "value": "Exam Date : Notify Soon"
+        },
+        {
+          "label": "Application Fee",
+          "value": "Application Fee"
+        },
+        {
+          "label": "Age Limit",
+          "value": "Note – छात्रो से ये अनुरोध किया जाता है की वो अपना फॉर्म भरने से पहले Official Notification को ध्यान से जरूर पढे उसके बाद ही अपना फॉर्म भरे । (Last Date, Age Limit, & Education Qualification)"
+        },
+        {
+          "label": "Qualification",
+          "value": "Indian Navy 10+2 -B.Tech Cadet Entry July 2027 Recruitment : Education Qualification"
+        },
+        {
+          "label": "Selection Process",
+          "value": "Indian Navy 10+2 -B.Tech Cadet Entry July 2027 Recruitment : Mode Of Selection"
+        }
+      ],
+      "officialLinks": [
+        {
+          "label": "Join Indian Navy (Nausena Bharti)",
+          "url": "https://www.joinindiannavy.gov.in/"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://www.joinindiannavy.gov.in/account/state"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://www.joinindiannavy.gov.in/files/10+2_B.Tech_Jul_27_Notification.pdf"
+        }
+      ],
+      "detailChecked": true
     },
     {
       "category": "Latest Jobs",
       "title": "Indian Army SSC Technical 69th Women October 2027 Online Form",
       "url": "https://sarkariresult.com.cm/indian-army-ssc-technical-69th-women-oct2027/",
       "source": "https://sarkariresult.com.cm/",
-      "facts": [],
-      "officialLinks": [],
-      "detailChecked": false
+      "facts": [
+        {
+          "label": "Post Date",
+          "value": "Post Date: December 25, 2026"
+        },
+        {
+          "label": "Apply Start",
+          "value": "Online Apply Start Date : 04 January 2027"
+        },
+        {
+          "label": "Last Date",
+          "value": "Online Apply Last Date : 02 February 2027"
+        },
+        {
+          "label": "Exam Date",
+          "value": "Exam Date : Notify Soon"
+        },
+        {
+          "label": "Application Fee",
+          "value": "Application Fee"
+        },
+        {
+          "label": "Age Limit",
+          "value": "Minimum Age : 20 Years"
+        },
+        {
+          "label": "Qualification",
+          "value": "Eligibility Criteria"
+        },
+        {
+          "label": "Selection Process",
+          "value": "Indian Army SSC Technical 69th Women October Recruitment 2027 : Mode Of Selection"
+        }
+      ],
+      "officialLinks": [
+        {
+          "label": "Click Here",
+          "url": "https://joinindianarmy.nic.in/Authentication.aspx"
+        }
+      ],
+      "detailChecked": true
     },
     {
       "category": "Answer Key",
       "title": "UPSSSC Forensic Science Laboratory Final Answer Key 2026",
       "url": "https://sarkariresult.com.cm/upsssc-fsl-2026/",
       "source": "https://sarkariresult.com.cm/",
-      "facts": [],
-      "officialLinks": [],
-      "detailChecked": false
+      "facts": [
+        {
+          "label": "Post Date",
+          "value": "Post Date: December 31, 2026"
+        },
+        {
+          "label": "Apply Start",
+          "value": "Online Apply Start Date : 27 July 2026"
+        },
+        {
+          "label": "Last Date",
+          "value": "Correction Last Date : 24 August 2026"
+        },
+        {
+          "label": "Exam Date",
+          "value": "Exam Date : 27 September 2026"
+        },
+        {
+          "label": "Application Fee",
+          "value": "Application Fee"
+        },
+        {
+          "label": "Age Limit",
+          "value": "For Minimum Age : 21 Years"
+        },
+        {
+          "label": "Qualification",
+          "value": "Download Eligibility Result"
+        },
+        {
+          "label": "Selection Process",
+          "value": "UPSSSC Forensic Science Laboratory Online Form 2026 : Mode of Selection"
+        }
+      ],
+      "officialLinks": [
+        {
+          "label": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
+          "url": "http://upsssc.gov.in/"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsssc.gov.in/ViewPdf.aspx?D4+DbM4dLdW9WIjg1lNlzE5UkHDHM8uVI4Ib8VGyD/o="
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsssc.gov.in/ViewPdf.aspx?ZN8URFFI860me/GHz5M7XKQmgXuE8HhOgJTfFgNcAv8="
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsssc.gov.in/upssscadmitcard/admitCard.aspx?ID=MAIN"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsssc.gov.in/ViewPdf.aspx?sW91nE7NciLdHO1e8e0+/nDq8f/eUYUtQ+d+3wwM2mw="
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsssc.gov.in/upssscadvdistinti/AdmitCard_wc.aspx?ID=MAIN&L=ac"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsssc.gov.in/ViewPdf.aspx?hTQ3HtYzRoAXcLKXigQshpe+JSHFh0P80LE4P6PJyFU="
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsssc.gov.in/Interface/Authentication.aspx?NO/WElvPxNJJ/MszfbTUoiya6+j+60nloRK/wJ+Hma/peo+LypGARxykN88mZ0GWnpIBcPHGPx6XKnMmy76dwCXeE3KYnOjOH3riGr1fN9P9B2Efupj9zX0CKJSMG6ToGn9MH0ABA3Sd9Ni7A20mRA=="
+        }
+      ],
+      "detailChecked": true
     },
     {
       "category": "Answer Key",
       "title": "UPSSSC Forest Guard / Wildlife Guard Final Answer Key 2026",
       "url": "https://sarkariresult.com.cm/upsssc-forest-guard-wildlife-guard-2026/",
       "source": "https://sarkariresult.com.cm/",
-      "facts": [],
-      "officialLinks": [],
-      "detailChecked": false
+      "facts": [
+        {
+          "label": "Post Date",
+          "value": "Post Date: December 31, 2026"
+        },
+        {
+          "label": "Apply Start",
+          "value": "Online Apply Start Date : 30 June 2026"
+        },
+        {
+          "label": "Last Date",
+          "value": "Correction Last Date : 27 July 2026"
+        },
+        {
+          "label": "Exam Date",
+          "value": "Exam Date : 27 September 2026"
+        },
+        {
+          "label": "Application Fee",
+          "value": "Application Fee"
+        },
+        {
+          "label": "Age Limit",
+          "value": "Minimum Age : 18 Years"
+        },
+        {
+          "label": "Qualification",
+          "value": "Eligibility Criteria"
+        },
+        {
+          "label": "Selection Process",
+          "value": "UPSSSC Forest Guard / Wildlife Guard Recruitment 2026 : Mode Of Selection"
+        }
+      ],
+      "officialLinks": [
+        {
+          "label": "Uttar Pradesh Subordinate Services Selection Commission (UPSSSC)",
+          "url": "https://upsssc.gov.in/"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsssc.gov.in/ViewPdf.aspx?D4+DbM4dLdUQdMz0pXkI0dWYqjrQW6A6qDlUXO8FReA="
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsssc.gov.in/ViewPdf.aspx?ZN8URFFI860PhaxUu0xU10tgz62UQZ3LsU2YEr6U990="
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsssc.gov.in/upssscadmitcard/admitCard.aspx?ID=MAIN"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsssc.gov.in/ViewPdf.aspx?sW91nE7NciLVMJix89SvwOUZnDhCCcG45DKA0V6jiNI="
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsssc.gov.in/upssscadvdistinti/AdmitCard_wc.aspx?ID=MAIN&L=ac"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsssc.gov.in/ViewPdf.aspx?hTQ3HtYzRoCZChEGG4z8Dq1u5zf7Y0TTTU0lpjO5m+g="
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsssc.gov.in/Interface/Authentication.aspx?NO/WElvPxNJJ/MszfbTUoiya6+j+60nloRK/wJ+Hma/peo+LypGARxykN88mZ0GWnpIBcPHGPx6XKnMmy76dwCXeE3KYnOjOH3riGr1fN9P9B2Efupj9zX0CKJSMG6ToGn9MH0ABA3Sd9Ni7A20mRA=="
+        }
+      ],
+      "detailChecked": true
     },
     {
       "category": "Answer Key",
       "title": "Haryana HTET Answer Key 2026 – Out",
       "url": "https://sarkariresult.com.cm/haryana-htet-online-form-2026/",
       "source": "https://sarkariresult.com.cm/",
-      "facts": [],
-      "officialLinks": [],
-      "detailChecked": false
+      "facts": [
+        {
+          "label": "Post Date",
+          "value": "Post Date: December 28, 2026"
+        },
+        {
+          "label": "Apply Start",
+          "value": "Online Apply Start Date : 18 November 2026"
+        },
+        {
+          "label": "Last Date",
+          "value": "Fee Payment Last Date : 27 November 2026"
+        },
+        {
+          "label": "Exam Date",
+          "value": "Exam Date : 26 – 27 December 2026"
+        },
+        {
+          "label": "Application Fee",
+          "value": "Application Fee"
+        },
+        {
+          "label": "Qualification",
+          "value": "Eligibility"
+        },
+        {
+          "label": "Selection Process",
+          "value": "Haryana HTET Online Form 2026 : Mode of Selection"
+        }
+      ],
+      "officialLinks": [
+        {
+          "label": "Click Here",
+          "url": "https://bseh.org.in/levelanswerkey26"
+        },
+        {
+          "label": "Click here",
+          "url": "https://bseh.org.in/uploads/files/e704dda9f1901af44a713b3f79af9800.pdf"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://htet2026.org/"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://bseh.org.in/uploads/files/b15973f37f27f95289237266da1a1898.pdf"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://htet2026.org/htet2023/Information_Bulletin%20HTET-2026.pdf"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://bseh.org.in/home"
+        }
+      ],
+      "detailChecked": true
     },
     {
       "category": "Answer Key",
       "title": "Supreme Court Junior Court Attendant Answer Key 2026 – Out",
       "url": "https://sarkariresult.com.cm/supreme-court-junior-court-attendant-2026/",
       "source": "https://sarkariresult.com.cm/",
-      "facts": [],
-      "officialLinks": [],
-      "detailChecked": false
+      "facts": [
+        {
+          "label": "Post Date",
+          "value": "Post Date: December 28, 2026"
+        },
+        {
+          "label": "Apply Start",
+          "value": "Apply Online Start Date : 04 November 2026"
+        },
+        {
+          "label": "Last Date",
+          "value": "Apply Online Last Date : 25 November 2026"
+        },
+        {
+          "label": "Exam Date",
+          "value": "Exam Date : 26 December 2026"
+        },
+        {
+          "label": "Application Fee",
+          "value": "Application Fee"
+        },
+        {
+          "label": "Age Limit",
+          "value": "Maximum Age : 27 Years"
+        },
+        {
+          "label": "Qualification",
+          "value": "Eligibility Criteria"
+        },
+        {
+          "label": "Selection Process",
+          "value": "Supreme Court Junior Court Attendant Recruitment 2026 : Mode Of Selection"
+        }
+      ],
+      "officialLinks": [
+        {
+          "label": "Supreme Court of India SCI",
+          "url": "https://www.sci.gov.in/"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://cdn3.digialm.com/EForms/configuredHtml/32912/102788/kPUDLqWekklIXZZ061/login.html"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026122297.pdf"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://cdn3.digialm.com/EForms/configuredHtml/32912/102788/kPUDLqWekklIXZZ061/Index.html"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/10/2026101560.pdf"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://www.sci.gov.in/recruitments/"
+        }
+      ],
+      "detailChecked": true
     },
     {
       "category": "Answer Key",
       "title": "MPESB Primary and Secondary Teachers MSPSTET Answer Key 2026",
       "url": "https://sarkariresult.com.cm/mpesb-primary-and-secondary-teachers-mspstet-2026/",
       "source": "https://sarkariresult.com.cm/",
-      "facts": [],
-      "officialLinks": [],
-      "detailChecked": false
+      "facts": [
+        {
+          "label": "Post Date",
+          "value": "Post Date: December 28, 2026"
+        },
+        {
+          "label": "Apply Start",
+          "value": "Online Apply Start Date : 21 August 2026"
+        },
+        {
+          "label": "Last Date",
+          "value": "Correction Last Date : 06 October 2026"
+        },
+        {
+          "label": "Exam Date",
+          "value": "Exam Date : 20 December 2026"
+        },
+        {
+          "label": "Application Fee",
+          "value": "Application Fee"
+        },
+        {
+          "label": "Age Limit",
+          "value": "Minimum Age : 18 Years"
+        },
+        {
+          "label": "Qualification",
+          "value": "Eligibility Criteria"
+        },
+        {
+          "label": "Selection Process",
+          "value": "MPESB Primary and Secondary Teachers MSPSTET Recruitment 2026 : Mode Of Selection"
+        }
+      ],
+      "officialLinks": [
+        {
+          "label": "Madhya Pradesh Employees Selection Board (MPESB)",
+          "url": "https://esb.mp.gov.in/e_default.html"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://chayan.mponline.gov.in/PORTAL/Services/PMSTET/objection/ObjEntryForm.aspx"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://chayan.mponline.gov.in/PORTAL/Services/PMSTET/AdmitCard/AdmitCard.aspx"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://esb.mponline.gov.in/Portal/Examinations/Vyapam/examsList.aspx"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://esb.mp.gov.in/Advertisement/ADV_2026/MSTET_PSTET_2026_for_teacher_FormDate_Change_18092026.pdf"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://esb.mp.gov.in/Rulebooks/RB_2026/MSPSTET_2026_RuleBookforTeachers_17082026.pdf"
+        }
+      ],
+      "detailChecked": true
     },
     {
       "category": "Answer Key",
       "title": "UPESSC UP TGT Answer Key 2026",
       "url": "https://sarkariresult.com.cm/upessc-up-tgt-2026/",
       "source": "https://sarkariresult.com.cm/",
-      "facts": [],
-      "officialLinks": [],
-      "detailChecked": false
+      "facts": [
+        {
+          "label": "Post Date",
+          "value": "Post Date: December 25, 2026"
+        },
+        {
+          "label": "Apply Start",
+          "value": "Online Apply Start Date : 24 October 2026"
+        },
+        {
+          "label": "Last Date",
+          "value": "Correction Last Date : 30 November 2026"
+        },
+        {
+          "label": "Exam Date",
+          "value": "Exam Date : 23 – 24 December 2026"
+        },
+        {
+          "label": "Application Fee",
+          "value": "Application Fee"
+        },
+        {
+          "label": "Age Limit",
+          "value": "Minimum Age : 21 Years"
+        },
+        {
+          "label": "Qualification",
+          "value": "Eligibility Criteria"
+        },
+        {
+          "label": "Selection Process",
+          "value": "UPESSC UP TGT Assistant Teacher Recruitment 2026 : Mode Of Selection"
+        }
+      ],
+      "officialLinks": [
+        {
+          "label": "Uttar Pradesh Education Service Selection Commission UPESSC",
+          "url": "https://upessc.up.gov.in/"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://www.upessc.net/upesscdec2026TGTQC/login.aspx"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://apply.upessc.org/login"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://apply.upessc.org/"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upessc.up.gov.in/Notice/47ad-baf9-4893-45ef-1f16.pdf"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://www.upessc.up.gov.in/Notice/5520-7034-4820-d1bb-554c.pdf"
+        }
+      ],
+      "detailChecked": true
     },
     {
       "category": "Answer Key",
       "title": "Jharkhand Teacher Eligibility Test JHTET Answer Key 2026 – Out",
       "url": "https://sarkariresult.com.cm/jhtet-online-form-2026/",
       "source": "https://sarkariresult.com.cm/",
-      "facts": [],
-      "officialLinks": [],
-      "detailChecked": false
+      "facts": [
+        {
+          "label": "Post Date",
+          "value": "Post Date: December 24, 2026"
+        },
+        {
+          "label": "Apply Start",
+          "value": "Online Apply Start Date : 21 April 2026"
+        },
+        {
+          "label": "Last Date",
+          "value": "Last Date For Fee Payment : 20 July 2026"
+        },
+        {
+          "label": "Exam Date",
+          "value": "Exam Date : 01 November 2026"
+        },
+        {
+          "label": "Application Fee",
+          "value": "Application Fee"
+        },
+        {
+          "label": "Qualification",
+          "value": "Eligibility Criteria"
+        },
+        {
+          "label": "Selection Process",
+          "value": "Jharkhand Teacher Eligibility Test Online Form 2026 : Mode Of Selection"
+        }
+      ],
+      "officialLinks": [
+        {
+          "label": "Click Here",
+          "url": "https://jactetonline.com/"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://jac-projects.s3.ap-south-1.amazonaws.com/JHTET_2026/PRODUCTION_CANDIDATE_DOCS/NOTICES/1790664361_6bff44bde7.pdf?response-content-type=application%2Fpdf&response-content-disposition=inline&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAYBPIGXBXP63UTJ4E%2F20260929%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20260929T170133Z&X-Amz-SignedHeaders=host&X-Amz-Expires=3600&X-Amz-Signature=70d7f54c4197fc5d3624bc8e4bfaafe9cb12b6c2d32de7469f26ca569fdc9376"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://jac-projects.s3.ap-south-1.amazonaws.com/JHTET_2026/PRODUCTION_CANDIDATE_DOCS/NOTICES/1782128382_d0ef1f2df4.pdf?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAYBPIGXBXP63UTJ4E%2F20260625%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20260625T081039Z&X-Amz-SignedHeaders=host&X-Amz-Expires=3600&X-Amz-Signature=79a0a8ddb6c4e46bfa1015390ae6243b1230dcb36278a40eb26e47ef52360859"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://jac-projects.s3.ap-south-1.amazonaws.com/JHTET_2026/PRODUCTION_CANDIDATE_DOCS/NOTICES/1780403389_11f1854847.pdf?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAYBPIGXBXP63UTJ4E%2F20260603%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20260603T012311Z&X-Amz-SignedHeaders=host&X-Amz-Expires=3600&X-Amz-Signature=abaff3b0d7e102e1234e1e4b2c3a3f6d1fb1112bf52514d2ae2f76be171356d5"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://jacexamportal.in/web_notice/2026_JHTET_PRESS_ADV.pdf"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://jacexamportal.in/web_notice/2026_JHTET_NOTIFICATION.pdf"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://jacexamportal.in/web_notice/2026_JHTET_SYLLABUS.pdf"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://jacexamportal.in/"
+        }
+      ],
+      "detailChecked": true
     },
     {
       "category": "Answer Key",
       "title": "Supreme Court SCI Court Assistant Answer Key 2026 – Out",
       "url": "https://sarkariresult.com.cm/supreme-court-assistant-2026/",
       "source": "https://sarkariresult.com.cm/",
-      "facts": [],
-      "officialLinks": [],
-      "detailChecked": false
+      "facts": [
+        {
+          "label": "Post Date",
+          "value": "Post Date: December 24, 2026"
+        },
+        {
+          "label": "Apply Start",
+          "value": "Apply Online Start Date : 03 November 2026"
+        },
+        {
+          "label": "Last Date",
+          "value": "Apply Online Last Date : 24 November 2026"
+        },
+        {
+          "label": "Exam Date",
+          "value": "Exam Date : 22 December 2026"
+        },
+        {
+          "label": "Application Fee",
+          "value": "Application Fee"
+        },
+        {
+          "label": "Age Limit",
+          "value": "Maximum Age : 35 Years"
+        },
+        {
+          "label": "Qualification",
+          "value": "Eligibility Criteria"
+        },
+        {
+          "label": "Selection Process",
+          "value": "Supreme Court SCI Court Assistant Recruitment 2026 : Mode Of Selection"
+        }
+      ],
+      "officialLinks": [
+        {
+          "label": "Supreme Court of India SCI",
+          "url": "https://www.sci.gov.in/"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://cdn.digialm.com/EForms/configuredHtml/32912/103177/qFQ6pc28SKg3N2aijS/login.html"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026122440.pdf"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://cdn3.digialm.com/EForms/configuredHtml/32912/103177/qFQ6pc28SKg3N2aijS/login.html"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026121880.pdf"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://cdn3.digialm.com/EForms/configuredHtml/32912/103177/qFQ6pc28SKg3N2aijS/Index.html"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/10/2026101374-1.pdf"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://www.sci.gov.in/recruitments/"
+        }
+      ],
+      "detailChecked": true
     },
     {
       "category": "Answer Key",
       "title": "UPSSSC Vidhan Bhawan Guard / Fire Guard Answer Key 2026",
       "url": "https://sarkariresult.com.cm/upsssc-vidhan-bhawan-guard-fire-guard-2026/",
       "source": "https://sarkariresult.com.cm/",
-      "facts": [],
-      "officialLinks": [],
-      "detailChecked": false
+      "facts": [
+        {
+          "label": "Post Date",
+          "value": "Post Date: December 23, 2026"
+        },
+        {
+          "label": "Apply Start",
+          "value": "Online Apply Start Date : 09 June 2026"
+        },
+        {
+          "label": "Last Date",
+          "value": "Correction Last Date : 06 July 2026"
+        },
+        {
+          "label": "Exam Date",
+          "value": "Exam Date : 20 December 2026"
+        },
+        {
+          "label": "Application Fee",
+          "value": "Application Fee"
+        },
+        {
+          "label": "Age Limit",
+          "value": "Minimum Age : 18 Years"
+        },
+        {
+          "label": "Qualification",
+          "value": "Eligibility Criteria"
+        },
+        {
+          "label": "Selection Process",
+          "value": "UPSSSC Vidhan Bhawan Guard / Fire Guard Recruitment 2026 : Mode Of Selection"
+        }
+      ],
+      "officialLinks": [
+        {
+          "label": "Uttar Pradesh Subordinate Services Selection Commission (UPSSSC)",
+          "url": "https://upsssc.gov.in/"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsssc.gov.in/ViewPdf.aspx?q0YLifDtAANziXfoK896tDfbpgmCcJuN14xBHGpA1wk="
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsssc.gov.in/upssscadmitcard/admitCard.aspx?ID=MAIN"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsssc.gov.in/ViewPdf.aspx?eHwWVflgABXvWSb4qFrZdwAHVxES+VX2TFM67T8YHcU="
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsssc.gov.in/upssscadvdistinti/AdmitCard_wc.aspx?ID=MAIN&L=ac"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsssc.gov.in/ViewPdf.aspx?UJG/+vNmHKpRfP3IdOsTeREJPlnJX4H+d72O85czOjU="
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsssc.gov.in/Interface/Authentication.aspx?NO/WElvPxNJJ/MszfbTUoiya6+j+60nloRK/wJ+Hma/peo+LypGARxykN88mZ0GWnpIBcPHGPx6XKnMmy76dwCXeE3KYnOjOH3riGr1fN9P9B2Efupj9zX0CKJSMG6ToGn9MH0ABA3Sd9Ni7A20mRA=="
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsssc.gov.in/ViewPdf.aspx?Y4xbAdM1Qk3NFZsKvFUIS5GrgH7FqWWLlUWSnON7Kjw="
+        }
+      ],
+      "detailChecked": true
     },
     {
       "category": "Answer Key",
       "title": "UPSSSC Auditor / Assistant Accountant Answer Key 2026",
       "url": "https://sarkariresult.com.cm/upsssc-auditor-assistant-accountant-2026/",
       "source": "https://sarkariresult.com.cm/",
-      "facts": [],
-      "officialLinks": [],
-      "detailChecked": false
+      "facts": [
+        {
+          "label": "Post Date",
+          "value": "Post Date: December 23, 2026"
+        },
+        {
+          "label": "Apply Start",
+          "value": "Online Apply Start Date : 14 July 2026"
+        },
+        {
+          "label": "Last Date",
+          "value": "Correction Last Date : 10 August 2026"
+        },
+        {
+          "label": "Exam Date",
+          "value": "Exam Date : 20 December 2026"
+        },
+        {
+          "label": "Application Fee",
+          "value": "Application Fee"
+        },
+        {
+          "label": "Qualification",
+          "value": "Download Eligibility Result"
+        },
+        {
+          "label": "Selection Process",
+          "value": "UPSSSC Auditor / Assistant Accountant Online Form 2026 : Mode of Selection"
+        }
+      ],
+      "officialLinks": [
+        {
+          "label": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
+          "url": "http://upsssc.gov.in/"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsssc.gov.in/ViewPdf.aspx?q0YLifDtAANq2r92qS7mjTliQ7rwv6td9ZnyaraHMik="
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsssc.gov.in/upssscadmitcard/admitCard.aspx?ID=MAIN"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsssc.gov.in/ViewPdf.aspx?eHwWVflgABXCfirXTZYgK1eKXeRazPye9o5xYogvXIE="
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsssc.gov.in/upssscadvdistinti/AdmitCard_wc.aspx?ID=MAIN&L=ac"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsssc.gov.in/ViewPdf.aspx?UJG/+vNmHKrrXJoG9bkrIT+DZX3/KMaiK8tgVklaezM="
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsssc.gov.in/Interface/Authentication.aspx?NO/WElvPxNJJ/MszfbTUoiya6+j+60nloRK/wJ+Hma/peo+LypGARxykN88mZ0GWnpIBcPHGPx6XKnMmy76dwCXeE3KYnOjOH3riGr1fN9P9B2Efupj9zX0CKJSMG6ToGn9MH0ABA3Sd9Ni7A20mRA=="
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsssc.gov.in/ViewPdf.aspx?Y4xbAdM1Qk3LVYO8KZLbg0TRB/mCKrGKQNGqrHViKeU="
+        }
+      ],
+      "detailChecked": true
     },
     {
       "category": "Answer Key",
       "title": "UPSSSC Veterinary Pharmacist Answer Key 2026",
       "url": "https://sarkariresult.com.cm/upsssc-veterinary-pharmacist-2026/",
       "source": "https://sarkariresult.com.cm/",
-      "facts": [],
-      "officialLinks": [],
-      "detailChecked": false
+      "facts": [
+        {
+          "label": "Post Date",
+          "value": "Post Date: December 23, 2026"
+        },
+        {
+          "label": "Apply Start",
+          "value": "Online Apply Start Date : 14 September 2026"
+        },
+        {
+          "label": "Last Date",
+          "value": "Correction Last Date : 12 October 2026"
+        },
+        {
+          "label": "Exam Date",
+          "value": "Exam Date : 21 December 2026"
+        },
+        {
+          "label": "Application Fee",
+          "value": "Application Fee"
+        },
+        {
+          "label": "Age Limit",
+          "value": "For Minimum Age : 18 Years"
+        },
+        {
+          "label": "Qualification",
+          "value": "Download Eligibility Result"
+        },
+        {
+          "label": "Selection Process",
+          "value": "UPSSSC Veterinary Pharmacist Online Form 2026 : Mode of Selection"
+        }
+      ],
+      "officialLinks": [
+        {
+          "label": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
+          "url": "http://upsssc.gov.in/"
+        },
+        {
+          "label": "05 October 2026.",
+          "url": "https://upsssc.gov.in//default.aspx"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsssc.gov.in/ViewPdf.aspx?q0YLifDtAANrQY4YdCS9+D6y9T6X3jtJrNwtdOWaFQM="
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsssc.gov.in/upssscadmitcard/admitCard.aspx?ID=MAIN"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsssc.gov.in/ViewPdf.aspx?YxsSyLpEBt/SUK7DI05u2KhZKK8yT7/7uaYzvwJNnKc="
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsssc.gov.in/upssscadvdistinti/AdmitCard_wc.aspx?ID=MAIN&L=ac"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsssc.gov.in/ViewPdf.aspx?bYRPvUsXI+6NrE5yUvRd71SrX+NRXyWpu3w6sSKDTdc="
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsssc.gov.in/Interface/Authentication.aspx?NO/WElvPxNJJ/MszfbTUoiya6+j+60nloRK/wJ+Hma/peo+LypGARxykN88mZ0GWnpIBcPHGPx6XKnMmy76dwCXeE3KYnOjOH3riGr1fN9P9B2Efupj9zX0CKJSMG6ToGn9MH0ABA3Sd9Ni7A20mRA=="
+        }
+      ],
+      "detailChecked": true
     },
     {
       "category": "Admit Card",
       "title": "NIELIT CCC Online Form, Admit Card, Result 2026",
       "url": "https://sarkariresult.com.cm/nielit-ccc-exam-2026/",
       "source": "https://sarkariresult.com.cm/",
-      "facts": [],
-      "officialLinks": [],
-      "detailChecked": false
+      "facts": [
+        {
+          "label": "Post Date",
+          "value": "Post Date: October 9, 2026"
+        },
+        {
+          "label": "Apply Start",
+          "value": "Online Apply Start Date : January 2026"
+        },
+        {
+          "label": "Last Date",
+          "value": "Online Apply Last Date : December 2026"
+        },
+        {
+          "label": "Exam Date",
+          "value": "Exam Date : Every Month"
+        },
+        {
+          "label": "Application Fee",
+          "value": "Application Fee"
+        },
+        {
+          "label": "Age Limit",
+          "value": "No Age Limit is required for any candidate."
+        },
+        {
+          "label": "Qualification",
+          "value": "What is the eligibility for NIELIT CCC 2026?"
+        }
+      ],
+      "officialLinks": [
+        {
+          "label": "National Institute of Electronics and Information Technology (NIELIT)",
+          "url": "https://student.nielit.gov.in/"
+        },
+        {
+          "label": "NIELIT Student Portal",
+          "url": "https://student.nielit.gov.in/?utm_source=chatgpt.com"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://student.nielit.gov.in/WEB/DownloadAdmitCard.aspx?qs=TZ5h711O2yvsUka4UwJKUrMNmkDNSRCG/cNzAt4OIa+reKN9JjAGFg=="
+        },
+        {
+          "label": "Click Here",
+          "url": "https://student.nielit.gov.in/WEB/Result.aspx?qs=XhKiZ9Tp1NEo8Y+yOzlb6G6IUX8CzY7S81jz99mCt8GPB/ixGvOPVaNggbU53Sxu"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://student.nielit.gov.in/CAND/CertificateRegistration.aspx?qs=XhKiZ9Tp1NEo8Y+yOzlb6G6IUX8CzY7S81jz99mCt8GPB/ixGvOPVaNggbU53Sxu"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://student.nielit.gov.in/WEB/FilledForm.aspx?qs=XhKiZ9Tp1NEo8Y+yOzlb6G6IUX8CzY7S81jz99mCt8GPB/ixGvOPVcH+F8pDLkEC"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://certificate.nielit.gov.in/"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://papers.sarkariexam.com/previous-paper/?exam=199&cat=CCC"
+        }
+      ],
+      "detailChecked": true
     },
     {
       "category": "Scholarship",
       "title": "UP Scholarship Online Form 2026-27",
       "url": "https://sarkariresult.com.cm/up-scholarship-2026/",
       "source": "https://sarkariresult.com.cm/",
-      "facts": [],
-      "officialLinks": [],
-      "detailChecked": false
+      "facts": [
+        {
+          "label": "Post Date",
+          "value": "Post Date: September 18, 2026"
+        },
+        {
+          "label": "Apply Start",
+          "value": "Online Apply Start Date : 22 July 2026"
+        },
+        {
+          "label": "Last Date",
+          "value": "New Candidate Last Date : 31 October 2026"
+        },
+        {
+          "label": "Application Fee",
+          "value": "Application Fee"
+        },
+        {
+          "label": "Age Limit",
+          "value": "Note – छात्रो से ये अनुरोध किया जाता है की वो अपना फॉर्म भरने से पहले Official Notification को ध्यान से जरूर पढे उसके बाद ही अपना फॉर्म भरे । (Last Date, Age Limit, & Education Qualification)"
+        },
+        {
+          "label": "Qualification",
+          "value": "Eligibility"
+        }
+      ],
+      "officialLinks": [
+        {
+          "label": "Social Welfare Department of Uttar Pradesh",
+          "url": "https://scholarship.up.gov.in/"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://scholarship.up.gov.in/Popup.aspx"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://scholarship.up.gov.in/RegistrationNew.aspx"
+        },
+        {
+          "label": "Fresh",
+          "url": "https://scholarship.up.gov.in/LoginStudentPreFresh.aspx"
+        },
+        {
+          "label": "Renewal",
+          "url": "https://scholarship.up.gov.in/LoginStudentPreRenew.aspx"
+        },
+        {
+          "label": "Fresh",
+          "url": "https://scholarship.up.gov.in/LoginStudentPostInter.aspx"
+        },
+        {
+          "label": "Renewal",
+          "url": "https://scholarship.up.gov.in/LoginStudentPostRenewInter.aspx"
+        },
+        {
+          "label": "Fresh",
+          "url": "https://scholarship.up.gov.in/LoginStudentPost.aspx"
+        }
+      ],
+      "detailChecked": true
     },
     {
       "category": "Scholarship",
       "title": "Rajasthan Uttar Matric Scholarship 2026",
       "url": "https://sarkariresult.com.cm/rajasthan-uttar-matric-scholarship-2026/",
       "source": "https://sarkariresult.com.cm/",
-      "facts": [],
-      "officialLinks": [],
-      "detailChecked": false
+      "facts": [
+        {
+          "label": "Post Date",
+          "value": "Post Date: September 1, 2026"
+        },
+        {
+          "label": "Apply Start",
+          "value": "Online Apply Start Date : 15 August 2026"
+        },
+        {
+          "label": "Last Date",
+          "value": "Online Apply Last Date : 31 October 2026"
+        },
+        {
+          "label": "Application Fee",
+          "value": "Application Fee"
+        },
+        {
+          "label": "Age Limit",
+          "value": "Note – छात्रो से ये अनुरोध किया जाता है की वो अपना फॉर्म भरने से पहले Official Notification को ध्यान से जरूर पढे उसके बाद ही अपना फॉर्म भरे, (Last Date, Age Limit, & Education Qualification एक बार अच्छे से जरुरु चेक करे)"
+        },
+        {
+          "label": "Qualification",
+          "value": "Rajasthan Uttar Matric Scholarship 2026 : Eligibility Criteria"
+        }
+      ],
+      "officialLinks": [
+        {
+          "label": "Social Welfare Department, Government of Rajasthan",
+          "url": "https://sje.rajasthan.gov.in/"
+        },
+        {
+          "label": "Registration",
+          "url": "https://sso.rajasthan.gov.in/register"
+        },
+        {
+          "label": "Login",
+          "url": "https://sso.rajasthan.gov.in/signin"
+        }
+      ],
+      "detailChecked": true
     },
     {
       "category": "Important Updates",
@@ -4942,7 +6050,7 @@
       "detailChecked": false
     },
     {
-      "category": "Latest Updates",
+      "category": "Latest Jobs",
       "title": "UP Free TABLET / Laptop E KYC Portal 2026",
       "url": "https://sarkariresult.com.cm/up-tablet-laptop-e-kyc-portal-2026/",
       "source": "https://sarkariresult.com.cm/",
@@ -5633,7 +6741,2446 @@
       "facts": [],
       "officialLinks": [],
       "detailChecked": false
+    },
+    {
+      "category": "Latest Jobs",
+      "title": "MPPSC Food Safety Officer FSO Online Form 2025",
+      "url": "https://sarkariresult.com.cm/mppsc-food-safety-officer-fso-recruitment-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Latest Jobs",
+      "title": "UP Police Jail Warder Online Form 2025",
+      "url": "https://sarkariresult.com.cm/up-police-jail-warder-recruitment-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Latest Jobs",
+      "title": "NCRTC Various Post Vacancy Cancelled Notice 2025",
+      "url": "https://sarkariresult.com.cm/ncrtc-various-post-vacancy-cancelled-notice-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Latest Jobs",
+      "title": "UPPSC Various Post Online Form 2025",
+      "url": "https://sarkariresult.com.cm/uppsc-various-post-recruitment-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Latest Jobs",
+      "title": "Allahabad High Court Research Associates Online Form 2025 – Start",
+      "url": "https://sarkariresult.com.cm/allahabad-high-court-research-associates-recruitment-2025-start/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Latest Jobs",
+      "title": "Rail Wheel Factory RWF Apprentices Online Form 2025",
+      "url": "https://sarkariresult.com.cm/rail-wheel-factory-rwf-apprentices-online-form-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Latest Jobs",
+      "title": "UPSC Assistant Professor Online Form 2025",
+      "url": "https://sarkariresult.com.cm/upsc-assistant-professor-online-form-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Latest Jobs",
+      "title": "Union Bank of India Apprentice Online Form 2025 – Date Extend",
+      "url": "https://sarkariresult.com.cm/union-bank-of-india-apprentice-recruitment-2025-date-extend/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Latest Jobs",
+      "title": "MPPSC Assistant Professor Online Form 2025",
+      "url": "https://sarkariresult.com.cm/madhya-pradesh-mppsc-assistant-professor-recruitment-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Latest Jobs",
+      "title": "Indian Overseas Bank IOB Apprentice Online Form 2025",
+      "url": "https://sarkariresult.com.cm/indian-overseas-bank-iob-apprentice-recruitment-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Latest Jobs",
+      "title": "IFFCO Apprentice Online Form 2025",
+      "url": "https://sarkariresult.com.cm/iffco-apprentice-recruitment-2025-2/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Latest Jobs",
+      "title": "SECL Apprentice Online Form 2025",
+      "url": "https://sarkariresult.com.cm/secl-apprentice-recruitment-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Government Schemes",
+      "title": "Indian Army NCC Special Entry Scheme 58th Course Online Form 2025",
+      "url": "https://sarkariresult.com.cm/indian-army-ncc-special-entry-scheme-58th-course-recruitment-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Latest Jobs",
+      "title": "MP Rojgar Panjiyan Online Form 2025",
+      "url": "https://sarkariresult.com.cm/mp-rojgar-panjiyan-online-form-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Latest Jobs",
+      "title": "Indian Navy SSC Officer January Online Form 2025",
+      "url": "https://sarkariresult.com.cm/indian-navy-ssc-officer-january-recruitment-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Latest Jobs",
+      "title": "NTPC Assistant Executive Online Form 2025",
+      "url": "https://sarkariresult.com.cm/ntpc-assistant-executive-recruitment-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Latest Jobs",
+      "title": "UP Anganwadi Online Form 2024",
+      "url": "https://sarkariresult.com.cm/up-aganwadi-recruitment-2024-apply-now/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Latest Jobs",
+      "title": "CSIR IICT Junior Secretariat Assistant Online Form 2025",
+      "url": "https://sarkariresult.com.cm/csir-iict-junior-secretariat-assistant-recruitment-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Latest Jobs",
+      "title": "IOCL Apprentice Online Form 2025",
+      "url": "https://sarkariresult.com.cm/iocl-apprentice-recruitment-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Latest Jobs",
+      "title": "Indian Air Force Airmen Group-Y Online Form 2025",
+      "url": "https://sarkariresult.com.cm/indian-air-force-airmen-group-y-recruitment-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Latest Jobs",
+      "title": "Railway RRC NER Gorakhpur Apprentice Online Form 2025",
+      "url": "https://sarkariresult.com.cm/railway-rrc-ner-gorakhpur-apprentice-recruitment-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Latest Jobs",
+      "title": "MPESB Group 4 Online Form 2025",
+      "url": "https://sarkariresult.com.cm/mpesb-group-4-recruitment-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Latest Jobs",
+      "title": "Bombay High Court Clerk Online Form 2025",
+      "url": "https://sarkariresult.com.cm/bombay-high-court-clerk-recruitment-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Latest Jobs",
+      "title": "BHEL Engineer Trainee and Supervisor Trainee Online Form 2025",
+      "url": "https://sarkariresult.com.cm/bhel-engineer-trainee-and-supervisor-trainee-recruitment-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Latest Jobs",
+      "title": "Mazagon Dock MDL Graduate/ Diploma Apprentice Online Form 2025",
+      "url": "https://sarkariresult.com.cm/mazagon-dock-mdl-graduate-diploma-apprentice-recruitment-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Latest Jobs",
+      "title": "KSSSCI Non-Teaching Online Form 2025",
+      "url": "https://sarkariresult.com.cm/ksssci-non-teaching-online-form-2024-apply-now/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Scholarship",
+      "title": "Bihar Post Matric Scholarship 2025",
+      "url": "https://sarkariresult.com.cm/bihar-post-matric-scholarship-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Latest Jobs",
+      "title": "Indian Army SSC Tech Online Form 2025 – Start",
+      "url": "https://sarkariresult.com.cm/indian-army-ssc-tech-online-form-2025-start/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Latest Jobs",
+      "title": "HDFC Bank PO Online Form 2025 – Start",
+      "url": "https://sarkariresult.com.cm/hdfc-bank-po-recruitment-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Latest Jobs",
+      "title": "Telangana High Court Online Form 2025",
+      "url": "https://sarkariresult.com.cm/telangana-high-court-recruitment-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Latest Jobs",
+      "title": "Central Bank of India SO Online Form 2025",
+      "url": "https://sarkariresult.com.cm/central-bank-of-india-so-online-form-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Latest Jobs",
+      "title": "CSIR CRRI Scientist Online Form 2024 – Start",
+      "url": "https://sarkariresult.com.cm/csir-crri-scientist-online-form-2024/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Latest Jobs",
+      "title": "RSMSSB Paramedical Staff Online Form 2025",
+      "url": "https://sarkariresult.com.cm/rsmssb-paramedical-staff-online-form-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Latest Jobs",
+      "title": "Indian Navy 10+2 -B.Tech Cadet Entry July 2025 Online Form",
+      "url": "https://sarkariresult.com.cm/indian-navy-102-b-tech-cadet-entry-july-2025-online-form/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Latest Jobs",
+      "title": "MAHATRANSCO Various Post Online Form 2024",
+      "url": "https://sarkariresult.com.cm/mahatransco-various-post-recruitment-2024/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Latest Jobs",
+      "title": "Bihar Vidhan Sabha DEO, Driver & Various Post Fee payment 2024 – Link Activated",
+      "url": "https://sarkariresult.com.cm/bihar-vidhan-sabha-deo-driver-various-post-online-form-2024/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Latest Jobs",
+      "title": "Railway RRC NWR Apprentice Online Form 2024 – Last Date Today",
+      "url": "https://sarkariresult.com.cm/railway-rrc-nwr-apprentice-recruitment-2024/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Latest Jobs",
+      "title": "SSC Junior Engineer JE Option Form 2024",
+      "url": "https://sarkariresult.com.cm/ssc-junior-engineer-je-option-form-2024/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Latest Jobs",
+      "title": "National Co-Operative Bank (NCBL) Clerk Online Form 2024",
+      "url": "https://sarkariresult.com.cm/national-bank-ncbl-clerk-recruitment-2024/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Latest Jobs",
+      "title": "CUH Haryana Non Teaching Online Form 2024",
+      "url": "https://sarkariresult.com.cm/cuh-haryana-non-teaching-online-form-2024/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Latest Jobs",
+      "title": "CGPSC State Service Exam SSE Pre Online Form 2024 – Start",
+      "url": "https://sarkariresult.com.cm/cgpsc-state-service-exam-sse-recruitment-2024/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Latest Jobs",
+      "title": "HP High Court Shimla Various Post Online Form 2024",
+      "url": "https://sarkariresult.com.cm/hp-high-court-shimla-various-post-online-form-2024/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "SIDBI Assistant Manager Admit Card 2026",
+      "url": "https://sarkariresult.com.cm/sidbi-bank-grade-a-b-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "Bihar Board Class 10th / 12th Model Question Paper 2027",
+      "url": "https://sarkariresult.com.cm/bihar-board-class-10th-12th-2027/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "UKPSC Lower PCS Pre Admit Card 2026",
+      "url": "https://sarkariresult.com.cm/ukpsc-lower-pcs-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "BPSC AES Interview Schedule 2026",
+      "url": "https://sarkariresult.com.cm/bihar-bpsc-aes-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Exam Date",
+      "title": "Railway RRB Station Master Exam Date 2026",
+      "url": "https://sarkariresult.com.cm/railway-rrb-station-master-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Exam Date",
+      "title": "RPSC APO Mains Exam Date 2026",
+      "url": "https://sarkariresult.com.cm/rpsc-apo-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Exam Date",
+      "title": "RSSB CET Graduate Level Exam Date 2026",
+      "url": "https://sarkariresult.com.cm/rssb-cet-graduate-level-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Exam Date",
+      "title": "IIT GATE 2027 Subject Wise Exam Date",
+      "url": "https://sarkariresult.com.cm/iit-gate-2027/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "NICL Administrative Officer Mains Admit Card 2026",
+      "url": "https://sarkariresult.com.cm/nicl-ao-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "CWC Assistant Manager & Junior Executive Admit Card 2026",
+      "url": "https://sarkariresult.com.cm/cwc-assistant-manager-junior-executive-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "UPSC EPFO / APFC Admit Card 2026",
+      "url": "https://sarkariresult.com.cm/upsc-epfo-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "RSSB Clerk Jr-II / Junior Assistant Typing Test Admit Card 2026",
+      "url": "https://sarkariresult.com.cm/rssb-clerk-jr-ii-junior-assistant-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "UPPSC Medical Officer & Other Post Exam City Details 2026",
+      "url": "https://sarkariresult.com.cm/uppsc-officer-other-posts-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Latest Jobs",
+      "title": "Bihar BSSC Sports Trainer 2025 Exam Postponed",
+      "url": "https://sarkariresult.com.cm/bihar-bssc-sports-trainer-recruitment-2025-last-date/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "BSSC Field Assistant 2025 Mains Exam Postponed",
+      "url": "https://sarkariresult.com.cm/bihar-bssc-field-assistant-pre-result-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "SAV Bihar Class 6 Mains Admit Card 2027",
+      "url": "https://sarkariresult.com.cm/sav-bihar-class-6-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "CRPF Constable Tradesman PET / PST Admit Card 2026",
+      "url": "https://sarkariresult.com.cm/crpf-tradesman-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "MPESB Exam Calendar 2027",
+      "url": "https://sarkariresult.com.cm/mpesb-exam-2027/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Latest Jobs",
+      "title": "IBPS CRP PO MT XVI Vacancy Increase 2026",
+      "url": "https://sarkariresult.com.cm/ibps-po-mt-xvi-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "MPESB MP Police Constable Admit Card 2026",
+      "url": "https://sarkariresult.com.cm/2026-mp-police-constable-sep26/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "UPSSSC Excise Constable PET Admit Card 2026 – Out",
+      "url": "https://sarkariresult.com.cm/upsssc-excise-constable-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "UKSSSC Group C Scaler Admit Card 2026",
+      "url": "https://sarkariresult.com.cm/uksssc-group-c-scaler-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Important Updates",
+      "title": "HSSC Stenographer Skill Test Notice 2026",
+      "url": "https://sarkariresult.com.cm/hssc-stenographer-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Exam Date",
+      "title": "HSSC CET Group D Exam Date 2026",
+      "url": "https://sarkariresult.com.cm/hssc-cet-group-d-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "NTA SWAYAM Admit Card 2026",
+      "url": "https://sarkariresult.com.cm/nta-swayam-2026-2/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "UPSSSC Exam Calendar 2027",
+      "url": "https://sarkariresult.com.cm/upsssc-exam-calendar-2027/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "SSB HC (Ministerial) 2020 DV Admit Card",
+      "url": "https://sarkariresult.com.cm/ssb-hc-ministerial-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "RCFL Management Trainee MT Admit Card 2026",
+      "url": "https://sarkariresult.com.cm/rcfl-management-trainee-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "RPSC School Lecturer (Special) Exam City Details 2026",
+      "url": "https://sarkariresult.com.cm/rpsc-school-lecturer-special-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Important Updates",
+      "title": "UPSSSC Revised Exam Calendar 2026",
+      "url": "https://sarkariresult.com.cm/upsssc-exam-calendar-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Exam Date",
+      "title": "DSSSB Various Post Exam Date 2026",
+      "url": "https://sarkariresult.com.cm/dsssb-various-post-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "GIMS Noida Staff Nurse Admit Card 2026",
+      "url": "https://sarkariresult.com.cm/gims-noida-staff-nurse-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "RRB NTPC 10+2 UG CBTST Admit Card 2026",
+      "url": "https://sarkariresult.com.cm/rrb-ntpc-inter-level-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Exam Date",
+      "title": "MP High Court Stenographer & Assistant Exam Date 2026",
+      "url": "https://sarkariresult.com.cm/mp-high-court-stenographer-assistant-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "BPSC Exam Calendar 2026-27",
+      "url": "https://sarkariresult.com.cm/bpsc-exam-calendar-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "Bank of India BOI SO Admit Card 2026",
+      "url": "https://sarkariresult.com.cm/boi-so-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "NTPC NGEL Engineer and Executive Post Admit Card 2026",
+      "url": "https://sarkariresult.com.cm/ntpc-ngel-engineer-and-executive-post-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "BPSC 71th DV Schedule 2026",
+      "url": "https://sarkariresult.com.cm/bpsc-71th-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "SBI Junior Associates Clerk Mains Admit Card 2026",
+      "url": "https://sarkariresult.com.cm/sbi-junior-associates-clerk-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "UPSC Civil Services IAS Interview Schedule 2026",
+      "url": "https://sarkariresult.com.cm/upsc-civil-services-ias-ifs-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "Bihar Library Eligibility Test BLET Admit Card 2026",
+      "url": "https://sarkariresult.com.cm/bseb-slet-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "RSSB Teaching Associate Admit card 2026",
+      "url": "https://sarkariresult.com.cm/rssb-teaching-associate-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "RPSC Protection Officer Admit Card 2026",
+      "url": "https://sarkariresult.com.cm/rpsc-protection-officer-recruitment-2026-last-date/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "CISCE ICSE Board Class 10th & 12th Date Sheet 2027",
+      "url": "https://sarkariresult.com.cm/cisce-board-class-10th-12th-2027/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Exam Date",
+      "title": "UPSC Engineering Services Pre Exam Schedule 2027",
+      "url": "https://sarkariresult.com.cm/upsc-engineering-services-pre-2027/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "CBSE Board Class 10th & 12th Date Sheet 2027",
+      "url": "https://sarkariresult.com.cm/cbse-board-class-10th-12th-2027/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "UPSC EPFO Interview Schedule 2026",
+      "url": "https://sarkariresult.com.cm/upsc-epfo-result-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "NVS Class 6 Admit Card 2026",
+      "url": "https://sarkariresult.com.cm/nvs-class-6-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "NTPC Assistant Officer Admit Card 2026",
+      "url": "https://sarkariresult.com.cm/ntpc-assistant-officer-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "Delhi Cantonment Board DCB AE and JE Admit Card 2026",
+      "url": "https://sarkariresult.com.cm/delhi-dcb-ae-and-je-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "Bank of Baroda SO Admit Card 2026",
+      "url": "https://sarkariresult.com.cm/bob-so-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "UPPSC Lecturer 2023 Exam City Details",
+      "url": "https://sarkariresult.com.cm/uppsc-scientific-officer-2023-admit-card/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Exam Date",
+      "title": "UP Board Class 10th & 12th Time Table 2027",
+      "url": "https://sarkariresult.com.cm/up-board-class-10th-12th-2027/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "Rajasthan High Court Stenographer Admit Card 2026",
+      "url": "https://sarkariresult.com.cm/rajasthan-high-court-stenographer-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "WCL Mining Sirdar & Assistant Foreman Admit Card 2026",
+      "url": "https://sarkariresult.com.cm/wcl-mining-sirdar-assistant-foreman-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "Indian Overseas Bank Security Guard Admit Card 2026",
+      "url": "https://sarkariresult.com.cm/indian-overseas-bank-security-guard-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "Delhi High Court Higher Judicial Service HJS Mains Admit Card 2026",
+      "url": "https://sarkariresult.com.cm/delhi-high-court-hjs-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Exam Date",
+      "title": "RRB Ministerial & Isolated Category Junior Translator (Hindi) CBT Exam Date 2026",
+      "url": "https://sarkariresult.com.cm/rrb-ministerial-isolated-category-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "MPESB Van Rakshak / Jail Prahari PET Admit Card 2026",
+      "url": "https://sarkariresult.com.cm/mpesb-van-rakshak-jail-prahari-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "SSC Exam Calendar 2026-27",
+      "url": "https://sarkariresult.com.cm/ssc-exam-calendar-2026-27/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "UPSC CAPF AC PET / PST Admit Card 2026",
+      "url": "https://sarkariresult.com.cm/upsc-capf-ac-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "UPPSC ATP Mains Exam City Details 2026",
+      "url": "https://sarkariresult.com.cm/uppsc-atp-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "RSSB Exam Calendar 2026-27",
+      "url": "https://sarkariresult.com.cm/rssb-exam-calendar-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "Chhattisgarh State Eligibility Test SET Admit Card 2026",
+      "url": "https://sarkariresult.com.cm/chhattisgarh-state-eligibility-test-set-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "SSC Delhi Police Driver Physical Admit Card 2026",
+      "url": "https://sarkariresult.com.cm/ssc-delhi-police-driver-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "UKPSC Lecturer Admit Card 2026",
+      "url": "https://sarkariresult.com.cm/ukpsc-lecturer-recruitment-2026-last-date/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "UPPSC 2025 PCS Interview Letter",
+      "url": "https://sarkariresult.com.cm/uppsc-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "BPSC Project Manager Pre Exam 2026 – Postpned",
+      "url": "https://sarkariresult.com.cm/bpsc-project-manager-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "IOB Local Bank Officer LBO Admit Card 2026",
+      "url": "https://sarkariresult.com.cm/iob-lbo-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "Indian Navy Agniveer SSR / MR Stage-II Admit Card 2026",
+      "url": "https://sarkariresult.com.cm/indian-navy-agniveer-ssr-mr-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "SSC Delhi Police HC (Ministerial) PE & MT Admit Card 2026",
+      "url": "https://sarkariresult.com.cm/ssc-delhi-police-hc-ministerial-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "NTA Exam Calendar 2026-27",
+      "url": "https://sarkariresult.com.cm/nta-exam-calendar-2026-27/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "RPSC Factories & Boiler Inspector Admit Card 2026",
+      "url": "https://sarkariresult.com.cm/rpsc-factories-boiler-inspector-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "CGPSC Assistant District Prosecution Officer ADPO Admit Card 2026",
+      "url": "https://sarkariresult.com.cm/cgpsc-adpo-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "MPPSC Assistant Town Planner Admit Card 2026",
+      "url": "https://sarkariresult.com.cm/mppsc-assistant-town-planner-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "UPPSC Assistant Professor Mains Admit Card 2026",
+      "url": "https://sarkariresult.com.cm/uppsc-assistant-professor-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "SSC GD Constable PET / PST Result 2026",
+      "url": "https://sarkariresult.com.cm/ssc-gd-constable-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "NCL HEMM Result 2026",
+      "url": "https://sarkariresult.com.cm/ncl-various-post-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "Delhi High Court SPA Typing Test Result 2026",
+      "url": "https://sarkariresult.com.cm/delhi-high-court-spa-pa-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "UPSSSC Regional Youth Welfare Officer Eligibility Result 2026",
+      "url": "https://sarkariresult.com.cm/upsssc-regional-youth-welfare-officer-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "UPSSSC Sports Directorate Eligibility Result 2026",
+      "url": "https://sarkariresult.com.cm/upsssc-sports-directorate-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "SSC JHT 2025 Paper-II Marks – Out",
+      "url": "https://sarkariresult.com.cm/ssc-chte-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "UPSSSC Livestock Extension Officer Answer Key 2026",
+      "url": "https://sarkariresult.com.cm/upsssc-leo-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "UPSSSC Computer Operator Answer Key 2026",
+      "url": "https://sarkariresult.com.cm/upsssc-computer-operator-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "IIM CAT 2026 Result – Out",
+      "url": "https://sarkariresult.com.cm/iim-cat-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "RRB Junior Engineer JE CBT-I Result 2026",
+      "url": "https://sarkariresult.com.cm/rrb-je-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "Delhi High Court JJA Mains Result 2026",
+      "url": "https://sarkariresult.com.cm/delhi-high-court-jja-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "RPSC RAS Pre Result With Marks 2026 – Out",
+      "url": "https://sarkariresult.com.cm/rpsc-ras-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "MPPSC SFSE Mains Result 2026 – Out",
+      "url": "https://sarkariresult.com.cm/mppsc-pre-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "MPPSC ADPO Result 2026",
+      "url": "https://sarkariresult.com.cm/mppsc-adpo-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "Canara Bank Apprentice Result 2026",
+      "url": "https://sarkariresult.com.cm/canara-bank-apprentice-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "AIIMS CRE 5th Group B, C Result 2026 – Updated",
+      "url": "https://sarkariresult.com.cm/aiims-cre-5th-group-b-c-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "SSC Delhi Police Constable (Executive) Final Result 2026 – Out",
+      "url": "https://sarkariresult.com.cm/ssc-delhi-police-constable-executive-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "Railway ICF Apprentice Result 2026",
+      "url": "https://sarkariresult.com.cm/railway-icf-apprentice-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "SSC MTS / Havaldar FRTA Result 2026 – Out",
+      "url": "https://sarkariresult.com.cm/ssc-mts-havaldar-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "Indian Airforce Group Y/ Medical Assistant Airmen Intake 02/2027 Result – Out",
+      "url": "https://sarkariresult.com.cm/airforce-group-y-medical-assistant-airmen-intake-02-2027/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "Indian Airforce Agniveer Vayu Intake 02/2027 Result – Out",
+      "url": "https://sarkariresult.com.cm/indian-airforce-agniveer-vayu-intake-02-2027/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "IBPS RRB 15th Officer Scale-I Pre Score Card 2026",
+      "url": "https://sarkariresult.com.cm/ibps-rrb-15th-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "CLAT 2027 Exam Result – Out",
+      "url": "https://sarkariresult.com.cm/clat-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "RRB ALP CBAT Exam Result / Score Card 2026",
+      "url": "https://sarkariresult.com.cm/railway-rrb-alp-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "UPSSSC Lekhpal Final Result 2026 – Out",
+      "url": "https://sarkariresult.com.cm/upsssc-lekhpal-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "KVS NVS Teaching & Non-Teaching Final Result 2026 – Updated",
+      "url": "https://sarkariresult.com.cm/kvs-nvs-teaching-non-teaching-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "UPCISB UP Co-operative Bank Various Post Final Result 2026",
+      "url": "https://sarkariresult.com.cm/up-co-operative-bank-various-post-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "SSC CPO SI CAPF Paper-I Answer Key 2026 – Out",
+      "url": "https://sarkariresult.com.cm/2026-ssc-cpo-si-sep26/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "Indian Coast Guard AC 01/2027 Batch Final Result",
+      "url": "https://sarkariresult.com.cm/indian-coast-guard-ac-01-2027-batch-result-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Latest Jobs",
+      "title": "IBPS SO XVI Vacancy Increase 2026",
+      "url": "https://sarkariresult.com.cm/ibps-so-xvi-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "UPTET Revised Result 2026 – Out",
+      "url": "https://sarkariresult.com.cm/uptet-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "Allahabad High Court RO / ARO / CA Answer Key 2026",
+      "url": "https://sarkariresult.com.cm/allahabad-high-court-ro-aro-ca-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "UPPSC Pre Answer Key 2026 – Out",
+      "url": "https://sarkariresult.com.cm/uppsc-pre-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "RPSC AAE Merit List with Marks 2026",
+      "url": "https://sarkariresult.com.cm/rpsc-assistant-agriculture-engineer-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "RSSB REET Upper Teacher Final Result 2026",
+      "url": "https://sarkariresult.com.cm/rssb-reet-mains-upper-teacher-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "RSSB Forester Short List For DV 2026",
+      "url": "https://sarkariresult.com.cm/rssb-forester-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "RSSB Jamadar Grade-II Short List For DV 2026",
+      "url": "https://sarkariresult.com.cm/rssb-jamadar-grade-ii-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "UPSC IES / ISS Final Result 2026",
+      "url": "https://sarkariresult.com.cm/upsc-ies-iss-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "Bihar STET Answer Key 2026 – Out",
+      "url": "https://sarkariresult.com.cm/bihar-stet-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "SKAU Kurukshetra Non Teaching Post Result 2026",
+      "url": "https://sarkariresult.com.cm/skau-non-teaching-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "Union Bank Specialist Officer SO Result 2026",
+      "url": "https://sarkariresult.com.cm/union-bank-so-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "UPESSC UP Primary Teacher Answer Key 2026 – Out",
+      "url": "https://sarkariresult.com.cm/upessc-prt-assistant-teacher-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "SSC CPO SI 2025 Paper-II Answer Key – Out",
+      "url": "https://sarkariresult.com.cm/ssc-cpo-si-paper-i-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "CISF Constable Tradesmen Answer Key 2026 – Out",
+      "url": "https://sarkariresult.com.cm/cisf-constable-tradesmen-trade-test-dv-admit-card-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "CISF Constable Fire Answer Key 2026 – Out",
+      "url": "https://sarkariresult.com.cm/cisf-constable-fire-dv-pet-pst-exam-date/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "UPSC Engineering Services Reserve List 2026",
+      "url": "https://sarkariresult.com.cm/upsc-engineering-services-final-result-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "CCI Various Post Score Card 2026",
+      "url": "https://sarkariresult.com.cm/cci-various-post-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "UPSSSC Female Health Worker 2024 Final Result",
+      "url": "https://sarkariresult.com.cm/upsssc-health-worker-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "UP Special TET E-Certificate 2026 – Out",
+      "url": "https://sarkariresult.com.cm/up-special-tet-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "Indian Army Agniveer CEE Final Result 2026 – Out",
+      "url": "https://sarkariresult.com.cm/indian-army-agniveer-cee-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "RPSC School Lecturer PGT (Math) Result 2026 – Updated",
+      "url": "https://sarkariresult.com.cm/rpsc-1st-grade-teacher-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "SBI Bank Clerk 2nd Waiting List Result 2026",
+      "url": "https://sarkariresult.com.cm/sbi-bank-clerk-mains-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "SBI Junior Associates Clerk Backlog Mains Result 2026",
+      "url": "https://sarkariresult.com.cm/sbi-clerk-backlog-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "Rajasthan State Eligibility Test SET Score Card 2026",
+      "url": "https://sarkariresult.com.cm/rajasthan-set-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admit Card",
+      "title": "BPSC DSO/ AD Final Result 2026",
+      "url": "https://sarkariresult.com.cm/bpsc-dso-ad-mains-admit-card-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "NICL Assistant Score Card 2026",
+      "url": "https://sarkariresult.com.cm/nicl-assistant-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "UPESSC Principal Result 2026 – Out",
+      "url": "https://sarkariresult.com.cm/upessc-principal-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "Bihar BPSC APO Result 2026",
+      "url": "https://sarkariresult.com.cm/bpsc-apo-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "UPPSC LT Grade Assistant Teacher Mains Result 2026 – Updated",
+      "url": "https://sarkariresult.com.cm/uppsc-lt-grade-assistant-teacher-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "UPSC NDA / NA-I Final Result With Marks 2026",
+      "url": "https://sarkariresult.com.cm/upsc-nda-na-i-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "SSC 10+2 CHSL 2025 Tier-II Marks",
+      "url": "https://sarkariresult.com.cm/ssc-chsl-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "Railway RRB Group D CBT-I Score Card 2026 – Out",
+      "url": "https://sarkariresult.com.cm/railway-rrb-group-d-level-1-recruitment-2026-online/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "UP Police Constable Score Card 2026 – Out",
+      "url": "https://sarkariresult.com.cm/up-police-constable-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "Uttarakhand TET Result 2026 – Out",
+      "url": "https://sarkariresult.com.cm/utet-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "PNB Bank LBO Result 2026",
+      "url": "https://sarkariresult.com.cm/pnb-bank-lbo-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "UPSSSC BCG Technician Result 2026 – Out",
+      "url": "https://sarkariresult.com.cm/upsssc-bcg-technician-2024/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "Haryana HTET Revised Result 2026",
+      "url": "https://sarkariresult.com.cm/haryana-htet-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "BPSC District Sports Officer DSO Result 2026",
+      "url": "https://sarkariresult.com.cm/bpsc-dso-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "PFRDA Assistant Manager Stage-I Result 2026",
+      "url": "https://sarkariresult.com.cm/pfrda-assistant-manager-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "RSSB Female Supervisor Result 2026",
+      "url": "https://sarkariresult.com.cm/rssb-female-supervisor-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "SSC CGL Tier-I Answer Key 2026 – Out",
+      "url": "https://sarkariresult.com.cm/ssc-cgl-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Result",
+      "title": "RBI Bank Office Attendant Cutoff / Score Card 2026 – Out",
+      "url": "https://sarkariresult.com.cm/rbi-bank-office-attendant-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "BSF HC RO / RM Answer Key 2026",
+      "url": "https://sarkariresult.com.cm/bsf-hc-ro-rm-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "UP PGT Teacher Answer Key 2026 – Out",
+      "url": "https://sarkariresult.com.cm/up-pgt-teacher-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "RSSB CET 12th Level Answer Key 2026",
+      "url": "https://sarkariresult.com.cm/rssb-cet-12th-level-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "Indian Coast Guard CGEPT 01/2027 & 02/2027 Answer Key – Out",
+      "url": "https://sarkariresult.com.cm/indian-coast-guard-cgept-01-2027-02-2027/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "HPPSC HPAS Answer Key 2026 – Out",
+      "url": "https://sarkariresult.com.cm/hppsc-hpas-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "NCL Assistant Foreman Answer Key 2026 – Out",
+      "url": "https://sarkariresult.com.cm/ncl-foreman-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "BHEL Artisan Various Trade Post Answer Key 2026",
+      "url": "https://sarkariresult.com.cm/bhel-artisan-various-trade-post-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "Bihar BSSC Stenographer Answer Key 2026",
+      "url": "https://sarkariresult.com.cm/bihar-bssc-stenographer-recruitment-2025-chk/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "SSC Junior Engineer JE (Telecom) Answer Key 2026 – Out",
+      "url": "https://sarkariresult.com.cm/ssc-je-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "NFL Management Trainee Answer Key 2026",
+      "url": "https://sarkariresult.com.cm/nfl-management-trainee-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "Supreme Court SCI Court Master Answer Key 2026",
+      "url": "https://sarkariresult.com.cm/supreme-court-sci-court-master-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "Supreme Court of India Junior Court Assistant Answer Key 2026",
+      "url": "https://sarkariresult.com.cm/supreme-court-junior-court-assistant-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "Supreme Court SPA Answer Key 2026 – Out",
+      "url": "https://sarkariresult.com.cm/supreme-court-spa-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "RRB Paramedical Staff Answer Key 2026 – Out",
+      "url": "https://sarkariresult.com.cm/rrb-paramedical-staff-05-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "BSF Constable Tradesman Written Exam Answer Key 2026",
+      "url": "https://sarkariresult.com.cm/bsf-constable-tradesman-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "AIBE 22th Answer Key 2026",
+      "url": "https://sarkariresult.com.cm/2026-aibe-22th-aug26/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "UKPSC Upper PCS Pre Answer Key 2026",
+      "url": "https://sarkariresult.com.cm/ukpsc-upper-pcs-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "UPSSSC Cane Supervisor Answer Key 2026 – Out",
+      "url": "https://sarkariresult.com.cm/upsssc-cane-supervisor-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "UPSSSC Moharir 2022 Answer Key – Out",
+      "url": "https://sarkariresult.com.cm/upsssc-moharir-2022/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "CONCOR MT, Assistant Officer Answer Key 2026",
+      "url": "https://sarkariresult.com.cm/concor-mt-assistant-officer-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "MP High Court Assistant Grade III Answer Key 2026",
+      "url": "https://sarkariresult.com.cm/mp-high-court-assistant-grade-iii-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "UPSSSC Havildar Instructor Answer Key 2026",
+      "url": "https://sarkariresult.com.cm/upsssc-havildar-instructor-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "UPSSSC Platoon Commander / Block Organizer Answer Key 2026",
+      "url": "https://sarkariresult.com.cm/upsssc-platoon-commander-block-organizer-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "MPESB Subedar Steno, ASI Answer Key 2026",
+      "url": "https://sarkariresult.com.cm/mpesb-subedar-steno-asi-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "UPESSC UP Assistant Professor Answer Key 2026",
+      "url": "https://sarkariresult.com.cm/upessc-ap-sep-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "UPSSSC Lower PCS Revised Answer Key 2026 – Out",
+      "url": "https://sarkariresult.com.cm/upsssc-lower-pcs-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "ISRO ICRB Scientist / Engineer Answer Key 2026",
+      "url": "https://sarkariresult.com.cm/isro-icrb-scientist-engineer-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "MPESB MP Police SI, Subedar Answer Key 2026",
+      "url": "https://sarkariresult.com.cm/mp-police-si-subedar-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "SSC Constable GD 2025 Final Answer Key 2026 – Out",
+      "url": "https://sarkariresult.com.cm/ssc-constable-gd-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "ISRO Assistant, JPA, UDC & Stenographer Revised Answer Key 2026",
+      "url": "https://sarkariresult.com.cm/isro-assistant-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "MPESB Group-2 Sub Group-4 Patwari Answer Key 2026",
+      "url": "https://sarkariresult.com.cm/mpesb-group-2-sub-group-4-patwari-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "Patna High Court Assistant Answer Key 2026",
+      "url": "https://sarkariresult.com.cm/patna-high-court-assistant-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "UPSSSC Pharmacist Ayurvedic Answer Key 2026",
+      "url": "https://sarkariresult.com.cm/upsssc-pharmacist-ayurvedic-2024/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "MPESB Krashi Vistar Adhikari Answer Key 2026 – Out",
+      "url": "https://sarkariresult.com.cm/mpesb-krashi-vistar-adhikari/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "RPSC Sub Inspector Answer Key 2026 – Out",
+      "url": "https://sarkariresult.com.cm/rpsc-sub-inspector-2021/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "RSSB Computer Instructor Answer Key 2026",
+      "url": "https://sarkariresult.com.cm/rssb-computer-instructor-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "UPSSSC Teacher Cadre JTC Final Answer Key 2026",
+      "url": "https://sarkariresult.com.cm/upsssc-teacher-cadre-jtc-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "UPSSSC Assistant Boring Technician Final Answer Key 2026 – Out",
+      "url": "https://sarkariresult.com.cm/upsssc-assistant-boring-technician-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "RPSC Statistical Officer Answer Key 2026 – Out",
+      "url": "https://sarkariresult.com.cm/rpsc-statistical-officer-recruitment-2025-start/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "BSNL Junior Telecom Officer JTO Answer Key 2026 – Out",
+      "url": "https://sarkariresult.com.cm/bsnl-junior-telecom-officer-jto-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "UPSSSC UP Pollution Control Board Various Post Final Answer Key 2026 – Out",
+      "url": "https://sarkariresult.com.cm/upsssc-up-pollution-control-board-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "UPSSSC Agriculture Technical Assistant Group-C Answer Key 2026 – Out",
+      "url": "https://sarkariresult.com.cm/upsssc-agriculture-technical-assistant-group-c-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "JSSC Field Worker Answer Key 2026 – Out",
+      "url": "https://sarkariresult.com.cm/jssc-field-worker-2024/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "Punjab PSPCL JE Electrical Answer Key 2026 – Out",
+      "url": "https://sarkariresult.com.cm/punjab-pspcl-je-electrical-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "Patna High Court Computer Operator-cum-Typist Answer Key 2026 – Out",
+      "url": "https://sarkariresult.com.cm/patna-high-court-computer-operator-cum-typist-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "UPSSSC Assistant Statistical Officer Answer Key 2026",
+      "url": "https://sarkariresult.com.cm/upsssc-assistant-statistical-officer-aso-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "Bihar BPSC Stenographer Final Answer Key 2026 – Out",
+      "url": "https://sarkariresult.com.cm/bihar-bpsc-stenographer-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "UPSSSC Junior Engineer Revised Answer Key 2026 – Out",
+      "url": "https://sarkariresult.com.cm/upsssc-junior-engineer-civil-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "BSNL Senior Executive Trainee Answer Key 2026 – Out",
+      "url": "https://sarkariresult.com.cm/bsnl-senior-executive-trainee-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "MPESB Hospital Assistant Answer Key 2026 – Out",
+      "url": "https://sarkariresult.com.cm/mpesb-hospital-assistant-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "RSSB Agriculture Supervisor Final Answer Key 2026 – Out",
+      "url": "https://sarkariresult.com.cm/rssb-agriculture-supervisor-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "SSC CGL Tier-II Final Answer Key / Marks 2026 – Out",
+      "url": "https://sarkariresult.com.cm/ssc-cgl-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "JCECEB Jharkhand BEd Answer Key 2026 – Out",
+      "url": "https://sarkariresult.com.cm/jceceb-jharkhand-bed-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "Indian Navy Civilian INCET 01/2025 Answer Key – Out",
+      "url": "https://sarkariresult.com.cm/indian-navy-civilian-incet-01-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "MPESB Nursing Officer / Sister Tutor Answer Key 2026 – Out",
+      "url": "https://sarkariresult.com.cm/mpesb-nursing-officer-sister-tutor-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Important Updates",
+      "title": "BPSC AEDO Exam Cancelled Notice 2026",
+      "url": "https://sarkariresult.com.cm/bpsc-aedo-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "MPPSC SES Answer Key 2026",
+      "url": "https://sarkariresult.com.cm/mppsc-ses-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "Bihar BPSC Special School Teacher Final Answer Key 2026 – Out",
+      "url": "https://sarkariresult.com.cm/bihar-bpsc-special-school-teacher-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "SSC Selection Phase 13 Final Answer Key 2026 – Out",
+      "url": "https://sarkariresult.com.cm/ssc-phase-13-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "UPPSC Staff Nurse Unani Answer Key 2026 – Out",
+      "url": "https://sarkariresult.com.cm/uppsc-staff-nurse-unani-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "RPSC Assistant Electrical Inspector Answer Key 2026",
+      "url": "https://sarkariresult.com.cm/rpsc-assistant-electrical-inspector-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "UKSSSC Asst. Inspector / ADO Answer Key 2025",
+      "url": "https://sarkariresult.com.cm/uksssc-asst-inspector-ado-answer-key-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "BSEB Sakshamta Pariksha CTT 4th Phase Answer Key 2025 -Out",
+      "url": "https://sarkariresult.com.cm/bseb-sakshamta-pariksha-ctt-4th-phase-answer-key-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "Bihar BPSC Assistant Engineer AE Final Answer Key 2025 – Out",
+      "url": "https://sarkariresult.com.cm/bpsc-assistant-engineer-ae-final-answer-key-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "CPCB Various Post Answer Key 2025",
+      "url": "https://sarkariresult.com.cm/cpcb-various-post-answer-key-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "CCI Various 147 Post Answer Key 2025 – Out",
+      "url": "https://sarkariresult.com.cm/cci-various-147-post-answer-key-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "NCL CIL Technician Answer Key 2025 – Out",
+      "url": "https://sarkariresult.com.cm/ncl-cil-technician-answer-key-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "NIELIT Scientific Assistant Answer Key 2025 – Out",
+      "url": "https://sarkariresult.com.cm/nielit-scientific-assistant-answer-key-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "RPSC PRO Answer Key 2025 – Out",
+      "url": "https://sarkariresult.com.cm/rpsc-pro-answer-key-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "Bihar Board 10th Compartmental Answer Key 2025 – Out",
+      "url": "https://sarkariresult.com.cm/bihar-board-10th-compartmental-answer-key-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "NTA NSSNET Answer Key 2025 – Out",
+      "url": "https://sarkariresult.com.cm/nta-nssnet-answer-key-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "SSC MTS & Havaldar 2024 Final Answer Key – Out",
+      "url": "https://sarkariresult.com.cm/ssc-mts-havaldar-2024-final-answer-key/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "SSC CGL 2024 Final Result/ Final Answer Key/ Marks",
+      "url": "https://sarkariresult.com.cm/ssc-cgl-2024-final-result-final-answer-key-marks/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "Rajasthan RSMSSB Junior Instructor 2024 Answer Key",
+      "url": "https://sarkariresult.com.cm/rajasthan-rsmssb-junior-instructor-2024-answer-key/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "RPSC Sr. Teacher (Sanskrit Edu.) Answer Key 2024 – Out",
+      "url": "https://sarkariresult.com.cm/rpsc-senior-teacher-sanskrit-edu-dept-answer-key-2024/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admission",
+      "title": "MUIT Admissions Online Form 2025",
+      "url": "https://sarkariresult.com.cm/muit-admissions-online-form-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Latest Jobs",
+      "title": "Rajasthan B.Ed. 2025 Online Form",
+      "url": "https://sarkariresult.com.cm/rajasthan-b-ed-2025-online-form/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admission",
+      "title": "UPDELED 2024 Online Counseling",
+      "url": "https://sarkariresult.com.cm/updeled-2024-online-counseling/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Latest Jobs",
+      "title": "Haryana HTET Online Form 2024",
+      "url": "https://sarkariresult.com.cm/haryana-htet-online-form-2024/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Latest Jobs",
+      "title": "Bihar STET 2024 Online Form (Re-Open)",
+      "url": "https://sarkariresult.com.cm/bihar-stet-2024-online-form-re-open/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Admission",
+      "title": "NTA CUET PG Admission Application Form 2024",
+      "url": "https://sarkariresult.com.cm/cucet-pg-application-form-2024/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
     }
   ],
-  "detailCount": 70
+  "detailCount": 90
 }
