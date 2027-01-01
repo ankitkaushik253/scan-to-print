@@ -80,7 +80,7 @@ def main():
     data = {"source": SOURCE, "updatedAt": datetime.now(timezone.utc).isoformat(), "items": items}
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
-        f.write("\\n")
+        f.write("\n")
     print(f"Saved {len(items)} listing links to {OUT}")
 
 if __name__ == "__main__":
