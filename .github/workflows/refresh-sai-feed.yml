@@ -1,0 +1,38 @@
+name: Refresh SAI Jobs and Results Feed
+
+on:
+  schedule:
+    - cron: "0 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-sai-feed
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout website
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Fetch public listing updates
+        run: python scripts/update_feed.py
+      - name: Publish changed feed
+        run: |
+          if git diff --quiet -- auto-updates.json; then
+            echo "No new listing changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add auto-updates.json
+          git commit -m "Hourly refresh of jobs and results feed"
+          git push
