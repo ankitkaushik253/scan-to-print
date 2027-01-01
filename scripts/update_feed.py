@@ -21,7 +21,7 @@ CATEGORY_PAGES = [
     ("Admission", "admission"),
     ("Syllabus", "syllabus"),
 ]
-MAX_CATEGORY_PAGES = 10
+MAX_CATEGORY_PAGES = 12
 class Parser(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True)
@@ -119,7 +119,7 @@ def detail_for(url):
     return facts,official
 
 def main():
-    found=[]; seen=set()
+    found=[]; seen={}; archive_assigned=set()
     def add(link,category):
         url=link["url"]; title=link["title"]
         host=urlparse(url).netloc.lower()
@@ -127,12 +127,21 @@ def main():
         if url.rstrip("/") in {SOURCE.rstrip("/"),"https://sarkariresult.com.cm/latest-jobs","https://sarkariresult.com.cm/admit-card","https://sarkariresult.com.cm/result","https://sarkariresult.com.cm/answer-key","https://sarkariresult.com.cm/admission","https://sarkariresult.com.cm/syllabus"}: return
         if len(title)<5 or title.lower() in ("home","more","view all","view more","read more","click here","skip to content","contact us","privacy policy","disclaimer","about us"): return
         if urlparse(url).path.rstrip("/") in ("","/contact","/privacy-policy","/disclaimer","/about","/latest-jobs","/admit-card","/result","/answer-key","/admission","/syllabus","/exam-date","/scholarship","/government-scheme","/important-updates"): return
-        if url in seen: return
-        seen.add(url)
+        if url in seen:
+            # If the homepage first exposed this item as a generic update,
+            # use the dedicated category archive as the stronger classification.
+            if category != "Latest Updates" and url not in archive_assigned:
+                found[seen[url]]["category"] = category
+                archive_assigned.add(url)
+            return
+        seen[url] = len(found)
+        if category != "Latest Updates":
+            archive_assigned.add(url)
         found.append({"category":category_for(title,url,category),"title":title,"url":url,"source":SOURCE})
     home=Parser(); home.feed(fetch(SOURCE))
     for link in home.links: add(link,category_for(link["title"],link["url"]))
     for category,slug in CATEGORY_PAGES:
+        empty_pages = 0
         for page in range(1,MAX_CATEGORY_PAGES+1):
             page_path = f"{slug}/" if page == 1 else f"{slug}/page/{page}/"
             page_url = urljoin(SOURCE,page_path)
@@ -142,9 +151,10 @@ def main():
                 for link in parser.links: add(link,category)
                 added = len(found)-before
                 print(f"Scanned {category} page {page}: {added} new links")
-                # Stop after two consecutive empty archive pages; this avoids
-                # wasting time on archives that do not have further pagination.
-                if added == 0 and page > 1:
+                empty_pages = empty_pages + 1 if added == 0 else 0
+                # A single archive can repeat links from the home page; allow
+                # another page before deciding that pagination has ended.
+                if empty_pages >= 2 and page > 1:
                     break
             except Exception as exc:
                 print("Category page skipped:",page_url,str(exc)[:120])
