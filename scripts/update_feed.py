@@ -18,8 +18,11 @@ CATEGORY_PAGES = [
     ("Answer Key", "answer-key"),
     ("Admission", "admission"),
     ("Syllabus", "syllabus"),
+    ("Exam Date", "exam-date"),
+    ("Scholarship", "scholarship"),
+    ("Government Schemes", "government-scheme"),
+    ("Important Updates", "important-updates"),
 ]
-
 class Parser(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True)
@@ -58,14 +61,20 @@ def fetch(url):
         return response.read().decode("utf-8","replace")
 
 def category_for(title,url,default="Latest Updates"):
-    text=(title+" "+url).lower()
+    # Never classify from the hostname: "sarkariresult.com.cm" contains "result".
+    path=urlparse(url).path.lower()
+    text=(title+" "+path).lower()
     rules=[
-      ("Admit Card",r"admit.?card|hall.?ticket|exam.?city|call.?letter"),
-      ("Result",r"result|score.?card|merit.?list|cut.?off"),
-      ("Answer Key",r"answer.?key|response.?sheet"),
+      ("Answer Key",r"answer[\s_-]?key|response[\s_-]?sheet"),
+      ("Admit Card",r"admit[\s_-]?card|hall[\s_-]?ticket|exam[\s_-]?city|call[\s_-]?letter"),
+      ("Exam Date",r"exam[\s_-]?date|exam[\s_-]?schedule|time[\s_-]?table| परीक्षा तिथि"),
+      ("Result",r"result|score[\s_-]?card|merit[\s_-]?list|cut[\s_-]?off"),
+      ("Syllabus",r"syllabus|exam[\s_-]?pattern"),
       ("Admission",r"admission|counselling|entrance|jeecup|deled"),
-      ("Syllabus",r"syllabus|exam.?pattern"),
-      ("Latest Jobs",r"job|vacancy|recruit|online.?form|apply|apprentice|constable|officer|assistant|teacher|engineer|group.?[abcdy]|bharti"),
+      ("Scholarship",r"scholarship| छात्रवृत्ति"),
+      ("Government Schemes",r"yojana|scheme|benefit|pension|आवास योजना"),
+      ("Latest Jobs",r"job|vacancy|recruit|online[\s_-]?form|apply|apprentice|constable|officer|assistant|teacher|engineer|group[\s_-]?[abcdy]|bharti"),
+      ("Important Updates",r"notice|notification|correction|extension|revised|document[\s_-]?upload"),
     ]
     for cat,pattern in rules:
         if re.search(pattern,text): return cat
@@ -117,7 +126,8 @@ def main():
         host=urlparse(url).netloc.lower()
         if not title or not host.endswith("sarkariresult.com.cm"): return
         if url.rstrip("/") in {SOURCE.rstrip("/"),"https://sarkariresult.com.cm/latest-jobs","https://sarkariresult.com.cm/admit-card","https://sarkariresult.com.cm/result","https://sarkariresult.com.cm/answer-key","https://sarkariresult.com.cm/admission","https://sarkariresult.com.cm/syllabus"}: return
-        if len(title)<5 or title.lower() in ("home","more","view all","read more","click here"): return
+        if len(title)<5 or title.lower() in ("home","more","view all","view more","read more","click here","skip to content","contact us","privacy policy","disclaimer","about us"): return
+        if urlparse(url).path.rstrip("/") in ("","/contact","/privacy-policy","/disclaimer","/about","/latest-jobs","/admit-card","/result","/answer-key","/admission","/syllabus","/exam-date","/scholarship","/government-scheme","/important-updates"): return
         if url in seen: return
         seen.add(url)
         found.append({"category":category_for(title,url,category),"title":title,"url":url,"source":SOURCE})
