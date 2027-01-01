@@ -111,9 +111,18 @@ async function loadPublicPosts(){
   const tag=document.createElement('p');tag.style.cssText='color:#2457e6;font-weight:800;font-size:11px;margin:12px 0 0';tag.textContent=cat+(isAuto?' • AUTO UPDATE':'');
   const title=document.createElement('h3');title.textContent=p.title||'Update';
   card.append(icon,tag,title);
-  if(p.details){const desc=document.createElement('p');desc.style.whiteSpace='pre-wrap';desc.textContent=p.details;card.appendChild(desc);}
+  if(p.facts&&p.facts.length){
+   const details=document.createElement('div');details.style.cssText='margin-top:12px;display:grid;gap:8px';
+   p.facts.forEach(f=>{const line=document.createElement('p');line.style.cssText='font-size:12px;color:#526078;margin:0';const strong=document.createElement('strong');strong.textContent=f.label+': ';line.append(strong,document.createTextNode(f.value));details.appendChild(line);});
+   card.appendChild(details);
+  }else if(p.details){const desc=document.createElement('p');desc.style.whiteSpace='pre-wrap';desc.textContent=p.details;card.appendChild(desc);}
   if(p.deadline){const d=document.createElement('p');d.style.cssText='margin-top:10px;font-size:12px;color:#a15c00';d.textContent='Last date: '+p.deadline;card.appendChild(d);}
-  if(p.url||p.link){const link=document.createElement('a');link.className='btn light';link.style.marginTop='14px';link.href=p.url||p.link;link.target='_blank';link.rel='noopener';link.textContent='View source / details ↗';card.appendChild(link);}
+  if(p.officialLinks&&p.officialLinks.length){
+   const links=document.createElement('div');links.style.cssText='display:flex;flex-wrap:wrap;gap:8px;margin-top:14px';
+   p.officialLinks.forEach(x=>{const a=document.createElement('a');a.className='btn light';a.href=x.url;a.target='_blank';a.rel='noopener';a.textContent=(x.label||'Official link').slice(0,42)+' ↗';links.appendChild(a);});
+   card.appendChild(links);
+  }
+  if(isAuto&&!p.detailChecked){const note=document.createElement('p');note.style.cssText='font-size:11px;color:#8a6470;margin-top:10px';note.textContent='Detailed information is being refreshed. Please verify on the official department website.';card.appendChild(note);}
   box.appendChild(card);
  };
  try{
