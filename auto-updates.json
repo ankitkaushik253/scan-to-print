@@ -1,6 +1,6 @@
 {
   "source": "https://sarkariresult.com.cm/",
-  "updatedAt": "2027-01-02T02:28:28.296981+00:00",
+  "updatedAt": "2027-01-02T09:58:33.205774+00:00",
   "items": [
     {
       "category": "Government Schemes",
@@ -10,7 +10,7 @@
       "facts": [
         {
           "label": "Post Date",
-          "value": "Post Date: January 1, 2027"
+          "value": "Post Date: January 2, 2027"
         },
         {
           "label": "Apply Start",
@@ -77,7 +77,7 @@
       "facts": [
         {
           "label": "Post Date",
-          "value": "Post Date: January 1, 2027"
+          "value": "Post Date: January 2, 2027"
         },
         {
           "label": "Apply Start",
@@ -188,26 +188,22 @@
       "detailChecked": true
     },
     {
-      "category": "Latest Jobs",
-      "title": "UP Police Constable Form (2954 Posts)",
-      "url": "https://sarkariresult.com.cm/up-police-constable-2027/",
+      "category": "Government Schemes",
+      "title": "CM Kamal Yojana UP 2nd Installment – Rs. 10000",
+      "url": "https://sarkariresult.com.cm/cm-kamal-yojana/",
       "source": "https://sarkariresult.com.cm/",
       "facts": [
         {
           "label": "Post Date",
-          "value": "Post Date: January 1, 2027"
+          "value": "Post Date: January 2, 2027"
         },
         {
           "label": "Apply Start",
-          "value": "Online Apply Start Date : 11 December 2026"
+          "value": "Online Apply Start Date"
         },
         {
           "label": "Last Date",
-          "value": "Online Apply Last Date : 10 January 2027"
-        },
-        {
-          "label": "Exam Date",
-          "value": "Exam Date : Notify Later"
+          "value": "Last Date : As per Schedule"
         },
         {
           "label": "Application Fee",
@@ -215,33 +211,37 @@
         },
         {
           "label": "Age Limit",
-          "value": "Minimum Age : 18 Years."
+          "value": "Age Limit"
         },
         {
           "label": "Qualification",
-          "value": "Eligibility Criteria"
-        },
-        {
-          "label": "Selection Process",
-          "value": "UP Police Constable Recruitment 2026 : Mode Of Selection"
+          "value": "CM Kamal Yojana UP 2026: Online Registration, Eligibility, Form & ₹20,000 Benefit – CM Kamal Yojana: दूसरी किस्त के ₹10,000 पाने के लिए ट्रेनिंग नियमों में सरकार ने दी बड़ी छूट"
         }
       ],
       "officialLinks": [
         {
-          "label": "Uttar Pradesh Police Recruitment and Promotion Board (UPPRPB)",
-          "url": "https://uppbpb.gov.in/Home/Index"
+          "label": "CM Kamal Yojana UP 2026: Online Registration, Eligibility, Form & ₹20,000 Benefi",
+          "url": "https://cmkamal.up.gov.in/"
         },
         {
-          "label": "10 January 2027",
-          "url": "https://uppbpb.gov.in/"
+          "label": "cmkamal.up.gov.in",
+          "url": "https://cmkamal.up.gov.in/?utm_source=chatgpt.com"
+        },
+        {
+          "label": "Self Apply (Aavedan)",
+          "url": "https://cmkamal.up.gov.in/Apply/Aavedan.aspx"
+        },
+        {
+          "label": "Sahayak / CSC Apply",
+          "url": "https://cmkamal.up.gov.in/Apply/Aavedan.aspx?mode=anya"
+        },
+        {
+          "label": "Check Status",
+          "url": "https://cmkamal.up.gov.in/Status.aspx"
         },
         {
           "label": "Click Here",
-          "url": "https://www.upprpb.in/#/auth/landing"
-        },
-        {
-          "label": "Click Here",
-          "url": "https://uppbpb.gov.in/FilesUploaded/Notice/Notice_Constable_2026eb1b9005-fc79-4111-bc25-4b935dc60727.pdf"
+          "url": "https://x.com/UPGovt/status/2131306441449538014"
         }
       ],
       "detailChecked": true
@@ -313,7 +313,7 @@
       "facts": [
         {
           "label": "Post Date",
-          "value": "Post Date: January 1, 2027"
+          "value": "Post Date: January 2, 2027"
         },
         {
           "label": "Apply Start",
@@ -361,22 +361,26 @@
       "detailChecked": true
     },
     {
-      "category": "Important Updates",
-      "title": "Assam Rifles Technical / Tradesman Form",
-      "url": "https://sarkariresult.com.cm/assam-rifles-technical-tradesman-2026/",
+      "category": "Latest Jobs",
+      "title": "UP Police Constable Form (2954 Posts)",
+      "url": "https://sarkariresult.com.cm/up-police-constable-2027/",
       "source": "https://sarkariresult.com.cm/",
       "facts": [
         {
           "label": "Post Date",
-          "value": "Post Date: December 30, 2026"
+          "value": "Post Date: January 2, 2027"
         },
         {
           "label": "Apply Start",
-          "value": "Online Apply Start Date : 15 November 2026"
+          "value": "Online Apply Start Date : 11 December 2026"
         },
         {
           "label": "Last Date",
-          "value": "Online Apply Last Date : 18 January 2027"
+          "value": "Online Apply Last Date : 10 January 2027"
+        },
+        {
+          "label": "Exam Date",
+          "value": "Exam Date : Notify Later"
         },
         {
           "label": "Application Fee",
@@ -384,7 +388,7 @@
         },
         {
           "label": "Age Limit",
-          "value": "Minimum Age : 18 Years"
+          "value": "Minimum Age : 18 Years."
         },
         {
           "label": "Qualification",
@@ -392,17 +396,100 @@
         },
         {
           "label": "Selection Process",
-          "value": "Assam Rifles Technical / Tradesman Recruitment 2026 : Mode Of Selection"
+          "value": "UP Police Constable Recruitment 2026 : Mode Of Selection"
         }
       ],
       "officialLinks": [
         {
-          "label": "Assam Rifles",
-          "url": "https://www.assamrifles.gov.in/"
+          "label": "Uttar Pradesh Police Recruitment and Promotion Board (UPPRPB)",
+          "url": "https://uppbpb.gov.in/Home/Index"
+        },
+        {
+          "label": "10 January 2027",
+          "url": "https://uppbpb.gov.in/"
         },
         {
           "label": "Click Here",
-          "url": "https://www.assamrifles.gov.in/onlineapp/Default.aspx"
+          "url": "https://www.upprpb.in/#/auth/landing"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://uppbpb.gov.in/FilesUploaded/Notice/Notice_Constable_2026eb1b9005-fc79-4111-bc25-4b935dc60727.pdf"
+        }
+      ],
+      "detailChecked": true
+    },
+    {
+      "category": "Important Updates",
+      "title": "UPSC CPF CAPF 2025 Allocated Force Details",
+      "url": "https://sarkariresult.com.cm/upsc-capf-ac-2025/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [
+        {
+          "label": "Post Date",
+          "value": "Post Date: January 2, 2027"
+        },
+        {
+          "label": "Apply Start",
+          "value": "Online Apply Start Date : 05 March 2025"
+        },
+        {
+          "label": "Last Date",
+          "value": "Online Apply Last Date : 25 March 2025"
+        },
+        {
+          "label": "Exam Date",
+          "value": "Check Exam Date Notice"
+        },
+        {
+          "label": "Application Fee",
+          "value": "Application Fee"
+        },
+        {
+          "label": "Age Limit",
+          "value": "Minimum Age : 20 Years"
+        },
+        {
+          "label": "Qualification",
+          "value": "Eligibility Criteria"
+        },
+        {
+          "label": "Selection Process",
+          "value": "UPSC CPF Assistant Commandant CAPF Recruitment 2025 : Mode Of Selection"
+        }
+      ],
+      "officialLinks": [
+        {
+          "label": "Union Public Service Commission UPSC",
+          "url": "https://upsc.gov.in/whats-new"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://www.upsc.gov.in/sites/default/files/Mks_RecoCandi_CAPF_AC_Exam_2025_Eng_12082026.pdf"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://www.upsc.gov.in/sites/default/files/FR-CAPF-2025-Engl-070826.pdf"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsc.gov.in/sites/default/files/Intv-CAPF-2025-Engl-170426.pdf"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsc.gov.in/sites/default/files/WR-NameList-CAPF-2025-Engl-09042026.pdf"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsc.gov.in/sites/default/files/WR-RollList-CAPF-25-Engl-101025.pdf"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsconline.gov.in/eadmitcard/index.php"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsc.gov.in/sites/default/files/TT-CAPF-25-Engl-020725.pdf"
         }
       ],
       "detailChecked": true
@@ -2120,30 +2207,26 @@
       "detailChecked": true
     },
     {
-      "category": "Result",
-      "title": "UIICL Administrative Officers AO Mains Result 2026",
-      "url": "https://sarkariresult.com.cm/uiicl-ao-2026/",
+      "category": "Admit Card",
+      "title": "Railway RRB Isolated Categories Exam City Details 2027 – Out",
+      "url": "https://sarkariresult.com.cm/rrb-isolated-categories-2026/",
       "source": "https://sarkariresult.com.cm/",
       "facts": [
         {
           "label": "Post Date",
-          "value": "Post Date: December 26, 2026"
-        },
-        {
-          "label": "Total Posts",
-          "value": "Total Post"
+          "value": "Post Date: January 2, 2027"
         },
         {
           "label": "Apply Start",
-          "value": "Online Apply Start On : 08 September 2026"
+          "value": "Apply Online Start Date : 05 November 2026"
         },
         {
           "label": "Last Date",
-          "value": "Fee Payment Last Date : 01 October 2026"
+          "value": "Apply Online Last Date : 04 December 2026"
         },
         {
           "label": "Exam Date",
-          "value": "Pre Exam Date : 22 October 2026"
+          "value": "Check Exam Date Notice"
         },
         {
           "label": "Application Fee",
@@ -2151,7 +2234,7 @@
         },
         {
           "label": "Age Limit",
-          "value": "Maximum Age :30 Years"
+          "value": "Minimum Age : 18 Years"
         },
         {
           "label": "Qualification",
@@ -2159,37 +2242,175 @@
         },
         {
           "label": "Selection Process",
-          "value": "UIICL Administrative Officer AO Recruitment 2026 : Mode Of Selection"
+          "value": "Railway RRB Isolated Categories Recruitment 2026 : Mode Of Selection"
         }
       ],
       "officialLinks": [
         {
-          "label": "Click Here",
-          "url": "https://uiic.co.in/web/sites/default/files/Recruitment_UiiC/List%20of%20candidates%20shortlisted%20for%20Interview%20AO%202026.pdf"
+          "label": "Railway Recruitment Board RRB",
+          "url": "https://rrb.indianrailways.gov.in/"
         },
         {
           "label": "Click Here",
-          "url": "https://ibpsreg.ibps.in/uiicljul26/oecla_nov26/login.php?appid=f7318e812cd7ed08ba74ad0b466431f9"
+          "url": "https://rrb.digialm.com//EForms/configuredHtml/33244/104089/somdEQ5wx5sKaU9G6Z/login.html"
         },
         {
           "label": "Click Here",
-          "url": "https://uiic.co.in/web/sites/default/files/Recruitment_UiiC/6.%20Note%20-%20Prelims%20Result%20Publishing.pdf"
+          "url": "https://www.rrbapply.gov.in/#/auth/landing"
         },
         {
           "label": "Click Here",
-          "url": "https://ibpsreg.ibps.in/uiicljul26/oecla_oct26/login.php?appid=ce02324495f4184290ee0e7c5a463df6"
+          "url": "https://rrb.indianrailways.gov.in/-/image/1797426658044RRB_Guwahati_CEN_09-2026_CBT_Notice_English.pdf/examsDocuments"
         },
         {
           "label": "Click Here",
-          "url": "https://ibpsreg.ibps.in/uiicljul26/"
+          "url": "https://www.rrbapply.gov.in/"
         },
         {
           "label": "Click Here",
-          "url": "https://uiic.co.in/web/sites/default/files/Recruitment_UiiC/UIIC-AO-notification-2026%20final.pdf"
+          "url": "https://www.rrbapply.gov.in/assets/forms/CEN_09_2026_IsolatedCategory.pdf"
+        }
+      ],
+      "detailChecked": true
+    },
+    {
+      "category": "Admit Card",
+      "title": "RRB NTPC 10+2 UG Admit Card 2026",
+      "url": "https://sarkariresult.com.cm/rrb-ntpc-inter-level-07-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [
+        {
+          "label": "Post Date",
+          "value": "Post Date: January 2, 2027"
+        },
+        {
+          "label": "Apply Start",
+          "value": "Online Apply Start Date : 15 October 2026"
+        },
+        {
+          "label": "Last Date",
+          "value": "Last Date For Fee Payment : 15 November 2026"
+        },
+        {
+          "label": "Exam Date",
+          "value": "Check Exam Date Notice"
+        },
+        {
+          "label": "Application Fee",
+          "value": "Application Fee"
+        },
+        {
+          "label": "Age Limit",
+          "value": "Minimum Age : 18 Years"
+        },
+        {
+          "label": "Qualification",
+          "value": "Eligibility Criteria"
+        },
+        {
+          "label": "Selection Process",
+          "value": "RRB NTPC Inter Level Recruitment 2026 : Mode Of Selection"
+        }
+      ],
+      "officialLinks": [
+        {
+          "label": "Railway Recruitment Board (RRB)",
+          "url": "https://www.rrbapply.gov.in/#/auth/landing"
         },
         {
           "label": "Click Here",
-          "url": "https://uiic.co.in/"
+          "url": "https://rrb.digialm.com/EForms/configuredHtml/33244/103752/mU0yirEpuSEcHMuZRp/login.html"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://rrb.indianrailways.gov.in/-/image/1797057703427Notice_on_Application_Status_CEN-07_2026_(English).pdf/examsDocuments"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://rrb.indianrailways.gov.in/-/image/1796730171756Tentative_schedule_notice_for_CBT-1_under_CEN__07-2026__English_(1).pdf/examsDocuments"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://rrb.indianrailways.gov.in/-/image/1796045711369CEN_07-2026_CBT-1_tentative_schedule_(1).pdf/examsDocuments"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://www.rrbapply.gov.in/#/auth/home"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://rrb.indianrailways.gov.in/-/image/1794594347754corrigendum1.pdf/examsDocuments"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://rrb.indianrailways.gov.in/-/image/1791999622770Final_CEN_07-2026_14.10.2026_English.pdf/examsDocuments"
+        }
+      ],
+      "detailChecked": true
+    },
+    {
+      "category": "Admit Card",
+      "title": "UPSC Geo Scientist Admit Card 2027",
+      "url": "https://sarkariresult.com.cm/upsc-geo-scientist-2027/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [
+        {
+          "label": "Post Date",
+          "value": "Post Date: January 2, 2027"
+        },
+        {
+          "label": "Apply Start",
+          "value": "Online Apply Start Date : 02 September 2026"
+        },
+        {
+          "label": "Last Date",
+          "value": "Online Apply Last Date : 22 September 2026"
+        },
+        {
+          "label": "Exam Date",
+          "value": "Pre Exam Date : 10 January 2027"
+        },
+        {
+          "label": "Application Fee",
+          "value": "Application Fee"
+        },
+        {
+          "label": "Age Limit",
+          "value": "Minimum Age : 21 Year"
+        },
+        {
+          "label": "Qualification",
+          "value": "Eligibility Criteria"
+        },
+        {
+          "label": "Selection Process",
+          "value": "UPSC Geo Scientist Recruitment 2027 : Mode Of Selection"
+        }
+      ],
+      "officialLinks": [
+        {
+          "label": "Union Public Service Commission (UPSC)",
+          "url": "https://upsc.gov.in/"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsconline.nic.in/candidate/realms/candidate-portal/protocol/openid-connect/auth?client_id=account&redirect_uri=https%3A%2F%2Fupsconline.nic.in%2Fcandidate%2Frealms%2Fcandidate-portal%2Faccount%2Flogin-redirect&state=0%2Fd6fa18a6-aa1b-5ce6-cf4b-58356d07fbbe&response_type=code&scope=openid"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://www.upsc.gov.in/whats-new/Combined%20Geo-Scientist%20%28Preliminary%29%20Examination%2C%202027/Examination%20Time%20Table"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://upsconline.nic.in/candidate/realms/candidate-portal/protocol/openid-connect/auth?client_id=account&redirect_uri=https%3A%2F%2Fupsconline.nic.in%2Fcandidate%2Frealms%2Fcandidate-portal%2Faccount%2Flogin-redirect&state=0%2F6323832b-0023-f953-dc3f-08149893755a&response_type=code&scope=openid"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://www.upsc.gov.in/sites/default/files/Notif-CGSPE-2027-Engl-020926.pdf"
+        },
+        {
+          "label": "Click Here",
+          "url": "http://www.upsc.gov.in/"
         }
       ],
       "detailChecked": true
@@ -2340,73 +2561,6 @@
         {
           "label": "Click Here",
           "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Approved_WriteUp_23092026.pdf"
-        }
-      ],
-      "detailChecked": true
-    },
-    {
-      "category": "Admit Card",
-      "title": "UPSC Geo Scientist Admit Card 2027",
-      "url": "https://sarkariresult.com.cm/upsc-geo-scientist-2027/",
-      "source": "https://sarkariresult.com.cm/",
-      "facts": [
-        {
-          "label": "Post Date",
-          "value": "Post Date: January 1, 2027"
-        },
-        {
-          "label": "Apply Start",
-          "value": "Online Apply Start Date : 02 September 2026"
-        },
-        {
-          "label": "Last Date",
-          "value": "Online Apply Last Date : 22 September 2026"
-        },
-        {
-          "label": "Exam Date",
-          "value": "Pre Exam Date : 10 January 2027"
-        },
-        {
-          "label": "Application Fee",
-          "value": "Application Fee"
-        },
-        {
-          "label": "Age Limit",
-          "value": "Minimum Age : 21 Year"
-        },
-        {
-          "label": "Qualification",
-          "value": "Eligibility Criteria"
-        },
-        {
-          "label": "Selection Process",
-          "value": "UPSC Geo Scientist Recruitment 2027 : Mode Of Selection"
-        }
-      ],
-      "officialLinks": [
-        {
-          "label": "Union Public Service Commission (UPSC)",
-          "url": "https://upsc.gov.in/"
-        },
-        {
-          "label": "Click Here",
-          "url": "https://upsconline.nic.in/candidate/realms/candidate-portal/protocol/openid-connect/auth?client_id=account&redirect_uri=https%3A%2F%2Fupsconline.nic.in%2Fcandidate%2Frealms%2Fcandidate-portal%2Faccount%2Flogin-redirect&state=0%2Fd6fa18a6-aa1b-5ce6-cf4b-58356d07fbbe&response_type=code&scope=openid"
-        },
-        {
-          "label": "Click Here",
-          "url": "https://www.upsc.gov.in/whats-new/Combined%20Geo-Scientist%20%28Preliminary%29%20Examination%2C%202027/Examination%20Time%20Table"
-        },
-        {
-          "label": "Click Here",
-          "url": "https://upsconline.nic.in/candidate/realms/candidate-portal/protocol/openid-connect/auth?client_id=account&redirect_uri=https%3A%2F%2Fupsconline.nic.in%2Fcandidate%2Frealms%2Fcandidate-portal%2Faccount%2Flogin-redirect&state=0%2F6323832b-0023-f953-dc3f-08149893755a&response_type=code&scope=openid"
-        },
-        {
-          "label": "Click Here",
-          "url": "https://www.upsc.gov.in/sites/default/files/Notif-CGSPE-2027-Engl-020926.pdf"
-        },
-        {
-          "label": "Click Here",
-          "url": "http://www.upsc.gov.in/"
         }
       ],
       "detailChecked": true
@@ -2771,81 +2925,6 @@
       "detailChecked": true
     },
     {
-      "category": "Admit Card",
-      "title": "RRB NTPC 10+2 UG Admit Card 2026",
-      "url": "https://sarkariresult.com.cm/rrb-ntpc-inter-level-07-2026/",
-      "source": "https://sarkariresult.com.cm/",
-      "facts": [
-        {
-          "label": "Post Date",
-          "value": "Post Date: December 30, 2026"
-        },
-        {
-          "label": "Apply Start",
-          "value": "Online Apply Start Date : 15 October 2026"
-        },
-        {
-          "label": "Last Date",
-          "value": "Last Date For Fee Payment : 15 November 2026"
-        },
-        {
-          "label": "Exam Date",
-          "value": "Check Exam Date Notice"
-        },
-        {
-          "label": "Application Fee",
-          "value": "Application Fee"
-        },
-        {
-          "label": "Age Limit",
-          "value": "Minimum Age : 18 Years"
-        },
-        {
-          "label": "Qualification",
-          "value": "Eligibility Criteria"
-        },
-        {
-          "label": "Selection Process",
-          "value": "RRB NTPC Inter Level Recruitment 2026 : Mode Of Selection"
-        }
-      ],
-      "officialLinks": [
-        {
-          "label": "Railway Recruitment Board (RRB)",
-          "url": "https://www.rrbapply.gov.in/#/auth/landing"
-        },
-        {
-          "label": "Click Here",
-          "url": "https://rrb.digialm.com/EForms/configuredHtml/33244/103752/mU0yirEpuSEcHMuZRp/login.html"
-        },
-        {
-          "label": "Click Here",
-          "url": "https://rrb.indianrailways.gov.in/-/image/1797057703427Notice_on_Application_Status_CEN-07_2026_(English).pdf/examsDocuments"
-        },
-        {
-          "label": "Click Here",
-          "url": "https://rrb.indianrailways.gov.in/-/image/1796730171756Tentative_schedule_notice_for_CBT-1_under_CEN__07-2026__English_(1).pdf/examsDocuments"
-        },
-        {
-          "label": "Click Here",
-          "url": "https://rrb.indianrailways.gov.in/-/image/1796045711369CEN_07-2026_CBT-1_tentative_schedule_(1).pdf/examsDocuments"
-        },
-        {
-          "label": "Click Here",
-          "url": "https://www.rrbapply.gov.in/#/auth/home"
-        },
-        {
-          "label": "Click Here",
-          "url": "https://rrb.indianrailways.gov.in/-/image/1794594347754corrigendum1.pdf/examsDocuments"
-        },
-        {
-          "label": "Click Here",
-          "url": "https://rrb.indianrailways.gov.in/-/image/1791999622770Final_CEN_07-2026_14.10.2026_English.pdf/examsDocuments"
-        }
-      ],
-      "detailChecked": true
-    },
-    {
       "category": "Exam Date",
       "title": "Haryana Special TET Exam Date 2027",
       "url": "https://sarkariresult.com.cm/haryana-htet-2027/",
@@ -2920,7 +2999,7 @@
         },
         {
           "label": "Exam Date",
-          "value": "Related PostsNTA JEE Mains Session I Exam City Details 2027 – OutRRB NTPC 10+2 UG Admit Card 2026Haryana Special TET Exam Date 2027BPSC School Teacher TRE 4.0 Exam Date 2027SSC Combined Hindi Translators JHT Paper-II Exa"
+          "value": "Related PostsRRB NTPC 10+2 UG Admit Card 2026UPSC Geo Scientist Admit Card 2027SSC Combined Hindi Translators JHT Paper-II Revised Exam Date 2027SSC Stenographer Grade C & D Skill Test Date 2026 – OutUPSSSC Senior Instru"
         },
         {
           "label": "Application Fee",
@@ -3046,69 +3125,6 @@
         {
           "label": "Click Here",
           "url": "http://www.bpsc.bih.nic.in/"
-        }
-      ],
-      "detailChecked": true
-    },
-    {
-      "category": "Important Updates",
-      "title": "Railway RRB Isolated Categories Application Status 2026 – Out",
-      "url": "https://sarkariresult.com.cm/rrb-isolated-categories-2026/",
-      "source": "https://sarkariresult.com.cm/",
-      "facts": [
-        {
-          "label": "Post Date",
-          "value": "Post Date: December 29, 2026"
-        },
-        {
-          "label": "Apply Start",
-          "value": "Apply Online Start Date : 05 November 2026"
-        },
-        {
-          "label": "Last Date",
-          "value": "Apply Online Last Date : 04 December 2026"
-        },
-        {
-          "label": "Exam Date",
-          "value": "Check Exam Date Notice"
-        },
-        {
-          "label": "Application Fee",
-          "value": "Application Fee"
-        },
-        {
-          "label": "Age Limit",
-          "value": "Minimum Age : 18 Years"
-        },
-        {
-          "label": "Qualification",
-          "value": "Eligibility Criteria"
-        },
-        {
-          "label": "Selection Process",
-          "value": "Railway RRB Isolated Categories Recruitment 2026 : Mode Of Selection"
-        }
-      ],
-      "officialLinks": [
-        {
-          "label": "Railway Recruitment Board RRB",
-          "url": "https://rrb.indianrailways.gov.in/"
-        },
-        {
-          "label": "Click Here",
-          "url": "https://www.rrbapply.gov.in/#/auth/landing"
-        },
-        {
-          "label": "Click Here",
-          "url": "https://rrb.indianrailways.gov.in/-/image/1797426658044RRB_Guwahati_CEN_09-2026_CBT_Notice_English.pdf/examsDocuments"
-        },
-        {
-          "label": "Click Here",
-          "url": "https://www.rrbapply.gov.in/"
-        },
-        {
-          "label": "Click Here",
-          "url": "https://www.rrbapply.gov.in/assets/forms/CEN_09_2026_IsolatedCategory.pdf"
         }
       ],
       "detailChecked": true
@@ -3934,6 +3950,340 @@
       "detailChecked": true
     },
     {
+      "category": "Important Updates",
+      "title": "UPTET Exam 2027 Correction Form",
+      "url": "https://sarkariresult.com.cm/uptet-2027-feb-exam/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [
+        {
+          "label": "Post Date",
+          "value": "Post Date: January 2, 2027"
+        },
+        {
+          "label": "Apply Start",
+          "value": "Online Apply Start Date : 24 November 2026"
+        },
+        {
+          "label": "Last Date",
+          "value": "Fee Payment Last Date: 30 December 2026"
+        },
+        {
+          "label": "Exam Date",
+          "value": "Exam Date (TET): 26 – 27 February 2027"
+        },
+        {
+          "label": "Application Fee",
+          "value": "Application Fee"
+        },
+        {
+          "label": "Age Limit",
+          "value": "Minimum Age : N/A"
+        },
+        {
+          "label": "Qualification",
+          "value": "UPESSC Uttar Pradesh TET Examination 2027 : Eligibility Criteria"
+        },
+        {
+          "label": "Selection Process",
+          "value": "Uttar Pradesh TET Examination 2027 : Mode Of Selection"
+        }
+      ],
+      "officialLinks": [
+        {
+          "label": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
+          "url": "https://www.upessc.up.gov.in/"
+        },
+        {
+          "label": "30 December 2026.",
+          "url": "https://upessc.up.gov.in/"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://apply.upessc.org/login"
+        },
+        {
+          "label": "Registration",
+          "url": "https://apply.upessc.org/register"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://www.upessc.up.gov.in/Notice/3b60-2875-44ae-ea9b-0d5f.pdf"
+        }
+      ],
+      "detailChecked": true
+    },
+    {
+      "category": "Latest Jobs",
+      "title": "CRPF Paramedical Staff Online Form 2027",
+      "url": "https://sarkariresult.com.cm/crpf-paramedical-staff-2027/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [
+        {
+          "label": "Post Date",
+          "value": "Post Date: January 2, 2027"
+        },
+        {
+          "label": "Apply Start",
+          "value": "Online Apply Start Date : 01 January 2027"
+        },
+        {
+          "label": "Last Date",
+          "value": "Online Apply Last Date : 30 January 2027"
+        },
+        {
+          "label": "Exam Date",
+          "value": "Exam Date : Notify Later"
+        },
+        {
+          "label": "Application Fee",
+          "value": "Application Fee"
+        },
+        {
+          "label": "Age Limit",
+          "value": "Minimum Age : 18 – 20 Years (Post Wise)"
+        },
+        {
+          "label": "Qualification",
+          "value": "Eligibility Criteria"
+        },
+        {
+          "label": "Selection Process",
+          "value": "CRPF Paramedical Staff Recruitment 2027 : Mode Of Selection"
+        }
+      ],
+      "officialLinks": [
+        {
+          "label": "Central Reserve Police Force (CRPF)",
+          "url": "https://rect.crpf.gov.in/"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://rect.crpf.gov.in/Upload/Recruitment/NOTICE_FOR_RECRUITMENT_OF_PARA_MEDICAL_STAFF_IN_CRPF_340122026-630.pdf"
+        }
+      ],
+      "detailChecked": true
+    },
+    {
+      "category": "Latest Jobs",
+      "title": "UPSSSC Assistant Deputy Controller Online Form 2027",
+      "url": "https://sarkariresult.com.cm/upsssc-assistant-deputy-controller-2027/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [
+        {
+          "label": "Post Date",
+          "value": "Post Date: January 2, 2027"
+        },
+        {
+          "label": "Apply Start",
+          "value": "Online Apply Start Date : 01 January 2027"
+        },
+        {
+          "label": "Last Date",
+          "value": "Online Apply Last Date : 30 January 2027"
+        },
+        {
+          "label": "Exam Date",
+          "value": "Exam Date : Notify Later"
+        },
+        {
+          "label": "Application Fee",
+          "value": "Application Fee"
+        },
+        {
+          "label": "Age Limit",
+          "value": "Minimum Age : 18 – 20 Years (Post Wise)"
+        },
+        {
+          "label": "Qualification",
+          "value": "Eligibility Criteria"
+        },
+        {
+          "label": "Selection Process",
+          "value": "CRPF Paramedical Staff Recruitment 2027 : Mode Of Selection"
+        }
+      ],
+      "officialLinks": [
+        {
+          "label": "Central Reserve Police Force (CRPF)",
+          "url": "https://rect.crpf.gov.in/"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://recruitment.crpf.gov.in/login"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://rect.crpf.gov.in/Upload/Recruitment/NOTICE_FOR_RECRUITMENT_OF_PARA_MEDICAL_STAFF_IN_CRPF_340122026-630.pdf"
+        }
+      ],
+      "detailChecked": true
+    },
+    {
+      "category": "Latest Jobs",
+      "title": "UKPSC RO / ARO Online Form 2027",
+      "url": "https://sarkariresult.com.cm/ukpsc-ro-aro-2027/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [
+        {
+          "label": "Post Date",
+          "value": "Post Date: January 2, 2027"
+        },
+        {
+          "label": "Apply Start",
+          "value": "Online Apply Start Date : 31 December 2026"
+        },
+        {
+          "label": "Last Date",
+          "value": "Online Apply Last Date : 20 January 2027"
+        },
+        {
+          "label": "Exam Date",
+          "value": "Exam Date : Notified Soon"
+        },
+        {
+          "label": "Application Fee",
+          "value": "Application Fee"
+        },
+        {
+          "label": "Age Limit",
+          "value": "Minimum Age : 21 Years"
+        },
+        {
+          "label": "Qualification",
+          "value": "Eligibility Criteria"
+        },
+        {
+          "label": "Selection Process",
+          "value": "UKPSC RO / ARO Recruitment 2027 : Mode Of Selection"
+        }
+      ],
+      "officialLinks": [
+        {
+          "label": "Uttarakhand Public Service Commission (UKPSC)",
+          "url": "https://psc.uk.gov.in/"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://pscuk.net.in/notification?postid=eyJpdiI6ImtQa2NRT2VGTU9QTGNsSE0iLCJ2YWx1ZSI6InhPOU44d0k9IiwibWFjIjoiIiwidGFnIjoiWDI4YWtXczBWVVJNQ1VIRmRCcUJRQT09In0="
+        },
+        {
+          "label": "Click Here",
+          "url": "https://pscuk.net.in/public/advertisements/1798708092_6b361b7c6bcfbRO%20&%20ARO%20ADVERTISEMENT%202026.docxxx.pdf"
+        }
+      ],
+      "detailChecked": true
+    },
+    {
+      "category": "Latest Jobs",
+      "title": "Indian Navy SSC Officer January 2028 Batch Online Form",
+      "url": "https://sarkariresult.com.cm/indian-navy-ssc-officer-january-2028-batch/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [
+        {
+          "label": "Post Date",
+          "value": "Post Date: January 2, 2027"
+        },
+        {
+          "label": "Apply Start",
+          "value": "Online Apply Start Date : 01 January 2027"
+        },
+        {
+          "label": "Last Date",
+          "value": "Online Apply Last Date : 04 February 2027"
+        },
+        {
+          "label": "Exam Date",
+          "value": "Exam Date : Notify Soon"
+        },
+        {
+          "label": "Application Fee",
+          "value": "Application Fee"
+        },
+        {
+          "label": "Age Limit",
+          "value": "Age Limit : 02/01/2003 to 01/07/2008"
+        },
+        {
+          "label": "Qualification",
+          "value": "Eligibility Criteria"
+        },
+        {
+          "label": "Selection Process",
+          "value": "Indian Navy SSC Officer January 2028 Online Form : Mode Of Selection"
+        }
+      ],
+      "officialLinks": [
+        {
+          "label": "Join Indian Navy (Nausena Bharti)",
+          "url": "https://www.joinindiannavy.gov.in/"
+        },
+        {
+          "label": "Register",
+          "url": "https://www.joinindiannavy.gov.in/account/register"
+        },
+        {
+          "label": "Login",
+          "url": "https://www.joinindiannavy.gov.in/account/state"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://www.joinindiannavy.gov.in/files/SSC_Jan_28_Notification.pdf"
+        }
+      ],
+      "detailChecked": true
+    },
+    {
+      "category": "Latest Jobs",
+      "title": "DSSSB Group B, C Various Post Online Form 2027 (1994 Posts)",
+      "url": "https://sarkariresult.com.cm/dsssb-group-b-c-various-post-2027/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [
+        {
+          "label": "Post Date",
+          "value": "Post Date: January 2, 2027"
+        },
+        {
+          "label": "Apply Start",
+          "value": "Online Apply Start Date : 07 January 2027"
+        },
+        {
+          "label": "Last Date",
+          "value": "Online Apply Last Date : 05 February 2027"
+        },
+        {
+          "label": "Exam Date",
+          "value": "Exam Date : Notify Soon"
+        },
+        {
+          "label": "Application Fee",
+          "value": "Application Fee"
+        },
+        {
+          "label": "Age Limit",
+          "value": "Minimum Age : 18 – 21 Years"
+        },
+        {
+          "label": "Qualification",
+          "value": "Eligibility"
+        },
+        {
+          "label": "Selection Process",
+          "value": "DSSSB Group B, C Various Post Recruitment 2027 : Mode Of Selection"
+        }
+      ],
+      "officialLinks": [
+        {
+          "label": "Delhi Subordinate Services Selection Board (DSSSB)",
+          "url": "https://dsssb.delhi.gov.in/"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026_1.pdf"
+        }
+      ],
+      "detailChecked": true
+    },
+    {
       "category": "Latest Jobs",
       "title": "Indian Airforce Group-Y / Medical Assistant Airmen Intake 01/2028 Online Form",
       "url": "https://sarkariresult.com.cm/indian-airforce-group-y-medical-assistant-airmen-intake-01-2028/",
@@ -4037,120 +4387,6 @@
     },
     {
       "category": "Latest Jobs",
-      "title": "DSSSB Group B, C Various Post Online Form 2027 (1994 Posts)",
-      "url": "https://sarkariresult.com.cm/dsssb-group-b-c-various-post-2027/",
-      "source": "https://sarkariresult.com.cm/",
-      "facts": [
-        {
-          "label": "Post Date",
-          "value": "Post Date: January 1, 2027"
-        },
-        {
-          "label": "Apply Start",
-          "value": "Online Apply Start Date : 07 January 2027"
-        },
-        {
-          "label": "Last Date",
-          "value": "Online Apply Last Date : 05 February 2027"
-        },
-        {
-          "label": "Exam Date",
-          "value": "Exam Date : Notify Soon"
-        },
-        {
-          "label": "Application Fee",
-          "value": "Application Fee"
-        },
-        {
-          "label": "Age Limit",
-          "value": "Minimum Age : 18 – 21 Years"
-        },
-        {
-          "label": "Qualification",
-          "value": "Eligibility"
-        },
-        {
-          "label": "Selection Process",
-          "value": "DSSSB Group B, C Various Post Recruitment 2027 : Mode Of Selection"
-        }
-      ],
-      "officialLinks": [
-        {
-          "label": "Delhi Subordinate Services Selection Board (DSSSB)",
-          "url": "https://dsssb.delhi.gov.in/"
-        },
-        {
-          "label": "Click Here",
-          "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026_1.pdf"
-        }
-      ],
-      "detailChecked": true
-    },
-    {
-      "category": "Important Updates",
-      "title": "UPTET Exam 2027 Correction Form",
-      "url": "https://sarkariresult.com.cm/uptet-2027-feb-exam/",
-      "source": "https://sarkariresult.com.cm/",
-      "facts": [
-        {
-          "label": "Post Date",
-          "value": "Post Date: January 1, 2027"
-        },
-        {
-          "label": "Apply Start",
-          "value": "Online Apply Start Date : 24 November 2026"
-        },
-        {
-          "label": "Last Date",
-          "value": "Fee Payment Last Date: 30 December 2026"
-        },
-        {
-          "label": "Exam Date",
-          "value": "Exam Date (TET): 26 – 27 February 2027"
-        },
-        {
-          "label": "Application Fee",
-          "value": "Application Fee"
-        },
-        {
-          "label": "Age Limit",
-          "value": "Minimum Age : N/A"
-        },
-        {
-          "label": "Qualification",
-          "value": "UPESSC Uttar Pradesh TET Examination 2027 : Eligibility Criteria"
-        },
-        {
-          "label": "Selection Process",
-          "value": "Uttar Pradesh TET Examination 2027 : Mode Of Selection"
-        }
-      ],
-      "officialLinks": [
-        {
-          "label": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
-          "url": "https://www.upessc.up.gov.in/"
-        },
-        {
-          "label": "30 December 2026.",
-          "url": "https://upessc.up.gov.in/"
-        },
-        {
-          "label": "Click Here",
-          "url": "https://apply.upessc.org/login"
-        },
-        {
-          "label": "Registration",
-          "url": "https://apply.upessc.org/register"
-        },
-        {
-          "label": "Click Here",
-          "url": "https://www.upessc.up.gov.in/Notice/3b60-2875-44ae-ea9b-0d5f.pdf"
-        }
-      ],
-      "detailChecked": true
-    },
-    {
-      "category": "Latest Jobs",
       "title": "UP Police SI Confidential ASI Clerk, Accounts Online Form 2026",
       "url": "https://sarkariresult.com.cm/up-police-si-confidential-asi-clerk-asi-accounts-dec-2026/",
       "source": "https://sarkariresult.com.cm/",
@@ -4240,7 +4476,7 @@
         },
         {
           "label": "Age Limit",
-          "value": "Maximum Age : 42 Years"
+          "value": "Minimum Age : 21 Years"
         },
         {
           "label": "Qualification",
@@ -4489,6 +4725,53 @@
     },
     {
       "category": "Latest Jobs",
+      "title": "Assam Rifles Technical / Tradesman Online Form 2026 – Re-Open",
+      "url": "https://sarkariresult.com.cm/assam-rifles-technical-tradesman-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [
+        {
+          "label": "Post Date",
+          "value": "Post Date: December 30, 2026"
+        },
+        {
+          "label": "Apply Start",
+          "value": "Online Apply Start Date : 15 November 2026"
+        },
+        {
+          "label": "Last Date",
+          "value": "Online Apply Last Date : 18 January 2027"
+        },
+        {
+          "label": "Application Fee",
+          "value": "Application Fee"
+        },
+        {
+          "label": "Age Limit",
+          "value": "Minimum Age : 18 Years"
+        },
+        {
+          "label": "Qualification",
+          "value": "Eligibility Criteria"
+        },
+        {
+          "label": "Selection Process",
+          "value": "Assam Rifles Technical / Tradesman Recruitment 2026 : Mode Of Selection"
+        }
+      ],
+      "officialLinks": [
+        {
+          "label": "Assam Rifles",
+          "url": "https://www.assamrifles.gov.in/"
+        },
+        {
+          "label": "Click Here",
+          "url": "https://www.assamrifles.gov.in/onlineapp/Default.aspx"
+        }
+      ],
+      "detailChecked": true
+    },
+    {
+      "category": "Latest Jobs",
       "title": "Railway RRC WR Apprentice Online Form 2027 (6473 Posts)",
       "url": "https://sarkariresult.com.cm/rrc-wr-apprentice-2027/",
       "source": "https://sarkariresult.com.cm/",
@@ -4699,269 +4982,6 @@
         {
           "label": "Click Here",
           "url": "http://www.lichousing.com/"
-        }
-      ],
-      "detailChecked": true
-    },
-    {
-      "category": "Latest Jobs",
-      "title": "United Insurance UIIC Assistant Online Form 2026",
-      "url": "https://sarkariresult.com.cm/uiic-assistant-2027/",
-      "source": "https://sarkariresult.com.cm/",
-      "facts": [
-        {
-          "label": "Post Date",
-          "value": "Post Date: December 28, 2026"
-        },
-        {
-          "label": "Apply Start",
-          "value": "Online Apply Start Date : 26 December 2026"
-        },
-        {
-          "label": "Last Date",
-          "value": "Online Apply Last Date : 14 January 2027"
-        },
-        {
-          "label": "Exam Date",
-          "value": "Exam Date : 20 February 2027"
-        },
-        {
-          "label": "Application Fee",
-          "value": "Application Fee"
-        },
-        {
-          "label": "Age Limit",
-          "value": "Minimum Age : 21 Years"
-        },
-        {
-          "label": "Qualification",
-          "value": "Eligibility Criteria"
-        },
-        {
-          "label": "Selection Process",
-          "value": "United Insurance UIIC Assistant Recruitment 2026 : Mode Of Selection"
-        }
-      ],
-      "officialLinks": [
-        {
-          "label": "Click Here",
-          "url": "https://ibpsreg.ibps.in/uiiclajul26/"
-        },
-        {
-          "label": "Click Here",
-          "url": "https://uiic.co.in/web/sites/default/files/Recruitment_UiiC/Uiic-assistant-notification-2026.pdf"
-        },
-        {
-          "label": "Click Here",
-          "url": "https://uiic.co.in/web/careers/recruitment"
-        }
-      ],
-      "detailChecked": true
-    },
-    {
-      "category": "Latest Jobs",
-      "title": "CRPF Paramedical Staff Online Form 2027",
-      "url": "https://sarkariresult.com.cm/crpf-paramedical-staff-2027/",
-      "source": "https://sarkariresult.com.cm/",
-      "facts": [
-        {
-          "label": "Post Date",
-          "value": "Post Date: December 28, 2026"
-        },
-        {
-          "label": "Apply Start",
-          "value": "Online Apply Start Date : 01 January 2027"
-        },
-        {
-          "label": "Last Date",
-          "value": "Online Apply Last Date : 30 January 2027"
-        },
-        {
-          "label": "Exam Date",
-          "value": "Exam Date : Notify Later"
-        },
-        {
-          "label": "Application Fee",
-          "value": "Application Fee"
-        },
-        {
-          "label": "Age Limit",
-          "value": "Minimum Age : 18 – 20 Years (Post Wise)"
-        },
-        {
-          "label": "Qualification",
-          "value": "Eligibility Criteria"
-        },
-        {
-          "label": "Selection Process",
-          "value": "CRPF Paramedical Staff Recruitment 2027 : Mode Of Selection"
-        }
-      ],
-      "officialLinks": [
-        {
-          "label": "Central Reserve Police Force (CRPF)",
-          "url": "https://rect.crpf.gov.in/"
-        },
-        {
-          "label": "Click Here",
-          "url": "https://rect.crpf.gov.in/Upload/Recruitment/NOTICE_FOR_RECRUITMENT_OF_PARA_MEDICAL_STAFF_IN_CRPF_340122026-630.pdf"
-        }
-      ],
-      "detailChecked": true
-    },
-    {
-      "category": "Latest Jobs",
-      "title": "Allahabad High Court UPHJS Online Form 2027",
-      "url": "https://sarkariresult.com.cm/allahabad-high-court-uphjs-2027/",
-      "source": "https://sarkariresult.com.cm/",
-      "facts": [
-        {
-          "label": "Post Date",
-          "value": "Post Date: December 28, 2026"
-        },
-        {
-          "label": "Apply Start",
-          "value": "Online Apply Start Date : 15 February 2027"
-        },
-        {
-          "label": "Last Date",
-          "value": "Online Apply Last Date : 15 March 2027"
-        },
-        {
-          "label": "Exam Date",
-          "value": "Exam Date : Notify Later"
-        },
-        {
-          "label": "Application Fee",
-          "value": "Application Fee"
-        },
-        {
-          "label": "Age Limit",
-          "value": "Minimum Age : 35 Year"
-        },
-        {
-          "label": "Qualification",
-          "value": "Eligibility Criteria"
-        },
-        {
-          "label": "Selection Process",
-          "value": "Allahabad High Court HJS Recruitment 2027 : Mode Of Selection"
-        }
-      ],
-      "officialLinks": [
-        {
-          "label": "Click Here",
-          "url": "https://www.allahabadhighcourt.in/event/event_28021_24-12-2026.pdf"
-        },
-        {
-          "label": "Click Here",
-          "url": "https://www.allahabadhighcourt.in/"
-        }
-      ],
-      "detailChecked": true
-    },
-    {
-      "category": "Latest Jobs",
-      "title": "Indian Navy 10+2 B.Tech Cadet Entry July 2027 Online Form",
-      "url": "https://sarkariresult.com.cm/indian-navy-102-b-tech-july-2027/",
-      "source": "https://sarkariresult.com.cm/",
-      "facts": [
-        {
-          "label": "Post Date",
-          "value": "Post Date: December 28, 2026"
-        },
-        {
-          "label": "Total Posts",
-          "value": "Total Post"
-        },
-        {
-          "label": "Apply Start",
-          "value": "Online Apply Start Date : 18 December 2026"
-        },
-        {
-          "label": "Last Date",
-          "value": "Online Apply Last Date : 11 January 2027"
-        },
-        {
-          "label": "Exam Date",
-          "value": "Exam Date : Notify Soon"
-        },
-        {
-          "label": "Application Fee",
-          "value": "Application Fee"
-        },
-        {
-          "label": "Age Limit",
-          "value": "Note – छात्रो से ये अनुरोध किया जाता है की वो अपना फॉर्म भरने से पहले Official Notification को ध्यान से जरूर पढे उसके बाद ही अपना फॉर्म भरे । (Last Date, Age Limit, & Education Qualification)"
-        },
-        {
-          "label": "Qualification",
-          "value": "Indian Navy 10+2 -B.Tech Cadet Entry July 2027 Recruitment : Education Qualification"
-        },
-        {
-          "label": "Selection Process",
-          "value": "Indian Navy 10+2 -B.Tech Cadet Entry July 2027 Recruitment : Mode Of Selection"
-        }
-      ],
-      "officialLinks": [
-        {
-          "label": "Join Indian Navy (Nausena Bharti)",
-          "url": "https://www.joinindiannavy.gov.in/"
-        },
-        {
-          "label": "Click Here",
-          "url": "https://www.joinindiannavy.gov.in/account/state"
-        },
-        {
-          "label": "Click Here",
-          "url": "https://www.joinindiannavy.gov.in/files/10+2_B.Tech_Jul_27_Notification.pdf"
-        }
-      ],
-      "detailChecked": true
-    },
-    {
-      "category": "Latest Jobs",
-      "title": "Indian Army SSC Technical 69th Women October 2027 Online Form",
-      "url": "https://sarkariresult.com.cm/indian-army-ssc-technical-69th-women-oct2027/",
-      "source": "https://sarkariresult.com.cm/",
-      "facts": [
-        {
-          "label": "Post Date",
-          "value": "Post Date: December 25, 2026"
-        },
-        {
-          "label": "Apply Start",
-          "value": "Online Apply Start Date : 04 January 2027"
-        },
-        {
-          "label": "Last Date",
-          "value": "Online Apply Last Date : 02 February 2027"
-        },
-        {
-          "label": "Exam Date",
-          "value": "Exam Date : Notify Soon"
-        },
-        {
-          "label": "Application Fee",
-          "value": "Application Fee"
-        },
-        {
-          "label": "Age Limit",
-          "value": "Minimum Age : 20 Years"
-        },
-        {
-          "label": "Qualification",
-          "value": "Eligibility Criteria"
-        },
-        {
-          "label": "Selection Process",
-          "value": "Indian Army SSC Technical 69th Women October Recruitment 2027 : Mode Of Selection"
-        }
-      ],
-      "officialLinks": [
-        {
-          "label": "Click Here",
-          "url": "https://joinindianarmy.nic.in/Authentication.aspx"
         }
       ],
       "detailChecked": true
@@ -6123,15 +6143,6 @@
     },
     {
       "category": "Latest Jobs",
-      "title": "Central Sanskrit University CSU Prak Shastri Online Form 2025",
-      "url": "https://sarkariresult.com.cm/central-sanskrit-university-csu-prak-shastri-online-form-2025/",
-      "source": "https://sarkariresult.com.cm/",
-      "facts": [],
-      "officialLinks": [],
-      "detailChecked": false
-    },
-    {
-      "category": "Latest Jobs",
       "title": "MPESB MP Police Constable Driver Online Form 2026",
       "url": "https://sarkariresult.com.cm/mp-police-constable-driver-2026/",
       "source": "https://sarkariresult.com.cm/",
@@ -6428,9 +6439,9 @@
       "detailChecked": false
     },
     {
-      "category": "Admission",
-      "title": "Bihar BSEB DElEd 2027 Online Form – Last Date Today",
-      "url": "https://sarkariresult.com.cm/bseb-deled-2027/",
+      "category": "Latest Jobs",
+      "title": "United Insurance UIIC Assistant Online Form 2026",
+      "url": "https://sarkariresult.com.cm/uiic-assistant-2027/",
       "source": "https://sarkariresult.com.cm/",
       "facts": [],
       "officialLinks": [],
@@ -6438,8 +6449,8 @@
     },
     {
       "category": "Latest Jobs",
-      "title": "BPSC AEDO Online Form 2026 – Last Date Today",
-      "url": "https://sarkariresult.com.cm/bpsc-aedo-nov26/",
+      "title": "Allahabad High Court UPHJS Online Form 2027",
+      "url": "https://sarkariresult.com.cm/allahabad-high-court-uphjs-2027/",
       "source": "https://sarkariresult.com.cm/",
       "facts": [],
       "officialLinks": [],
@@ -6447,8 +6458,17 @@
     },
     {
       "category": "Latest Jobs",
-      "title": "UKSSSC SI & Other Post Online Form 2026 – Last Date Today",
-      "url": "https://sarkariresult.com.cm/uksssc-si-other-post-2026/",
+      "title": "Indian Navy 10+2 B.Tech Cadet Entry July 2027 Online Form",
+      "url": "https://sarkariresult.com.cm/indian-navy-102-b-tech-july-2027/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Latest Jobs",
+      "title": "Indian Army SSC Technical 69th Women October 2027 Online Form",
+      "url": "https://sarkariresult.com.cm/indian-army-ssc-technical-69th-women-oct2027/",
       "source": "https://sarkariresult.com.cm/",
       "facts": [],
       "officialLinks": [],
@@ -6458,15 +6478,6 @@
       "category": "Latest Jobs",
       "title": "Indian Army SSC Technical 69th Men October 2027 Online Form",
       "url": "https://sarkariresult.com.cm/indian-army-ssc-technical-69th-men-oct27/",
-      "source": "https://sarkariresult.com.cm/",
-      "facts": [],
-      "officialLinks": [],
-      "detailChecked": false
-    },
-    {
-      "category": "Latest Jobs",
-      "title": "Indian Navy SSC Officer January 2028 Batch Online Form",
-      "url": "https://sarkariresult.com.cm/indian-navy-ssc-officer-january-2028-batch/",
       "source": "https://sarkariresult.com.cm/",
       "facts": [],
       "officialLinks": [],
@@ -7088,33 +7099,6 @@
       "category": "Latest Jobs",
       "title": "National Co-Operative Bank (NCBL) Clerk Online Form 2024",
       "url": "https://sarkariresult.com.cm/national-bank-ncbl-clerk-recruitment-2024/",
-      "source": "https://sarkariresult.com.cm/",
-      "facts": [],
-      "officialLinks": [],
-      "detailChecked": false
-    },
-    {
-      "category": "Latest Jobs",
-      "title": "CUH Haryana Non Teaching Online Form 2024",
-      "url": "https://sarkariresult.com.cm/cuh-haryana-non-teaching-online-form-2024/",
-      "source": "https://sarkariresult.com.cm/",
-      "facts": [],
-      "officialLinks": [],
-      "detailChecked": false
-    },
-    {
-      "category": "Latest Jobs",
-      "title": "CGPSC State Service Exam SSE Pre Online Form 2024 – Start",
-      "url": "https://sarkariresult.com.cm/cgpsc-state-service-exam-sse-recruitment-2024/",
-      "source": "https://sarkariresult.com.cm/",
-      "facts": [],
-      "officialLinks": [],
-      "detailChecked": false
-    },
-    {
-      "category": "Latest Jobs",
-      "title": "HP High Court Shimla Various Post Online Form 2024",
-      "url": "https://sarkariresult.com.cm/hp-high-court-shimla-various-post-online-form-2024/",
       "source": "https://sarkariresult.com.cm/",
       "facts": [],
       "officialLinks": [],
@@ -7778,27 +7762,9 @@
       "detailChecked": false
     },
     {
-      "category": "Admit Card",
-      "title": "CGPSC Assistant District Prosecution Officer ADPO Admit Card 2026",
-      "url": "https://sarkariresult.com.cm/cgpsc-adpo-2026/",
-      "source": "https://sarkariresult.com.cm/",
-      "facts": [],
-      "officialLinks": [],
-      "detailChecked": false
-    },
-    {
-      "category": "Admit Card",
-      "title": "MPPSC Assistant Town Planner Admit Card 2026",
-      "url": "https://sarkariresult.com.cm/mppsc-assistant-town-planner-2026/",
-      "source": "https://sarkariresult.com.cm/",
-      "facts": [],
-      "officialLinks": [],
-      "detailChecked": false
-    },
-    {
-      "category": "Admit Card",
-      "title": "UPPSC Assistant Professor Mains Admit Card 2026",
-      "url": "https://sarkariresult.com.cm/uppsc-assistant-professor-2025/",
+      "category": "Result",
+      "title": "UIICL Administrative Officers AO Mains Result 2026",
+      "url": "https://sarkariresult.com.cm/uiicl-ao-2026/",
       "source": "https://sarkariresult.com.cm/",
       "facts": [],
       "officialLinks": [],
@@ -8193,15 +8159,6 @@
     },
     {
       "category": "Answer Key",
-      "title": "CISF Constable Tradesmen Answer Key 2026 – Out",
-      "url": "https://sarkariresult.com.cm/cisf-constable-tradesmen-trade-test-dv-admit-card-2025/",
-      "source": "https://sarkariresult.com.cm/",
-      "facts": [],
-      "officialLinks": [],
-      "detailChecked": false
-    },
-    {
-      "category": "Answer Key",
       "title": "CISF Constable Fire Answer Key 2026 – Out",
       "url": "https://sarkariresult.com.cm/cisf-constable-fire-dv-pet-pst-exam-date/",
       "source": "https://sarkariresult.com.cm/",
@@ -8454,15 +8411,6 @@
     },
     {
       "category": "Answer Key",
-      "title": "BSF HC RO / RM Answer Key 2026",
-      "url": "https://sarkariresult.com.cm/bsf-hc-ro-rm-2025/",
-      "source": "https://sarkariresult.com.cm/",
-      "facts": [],
-      "officialLinks": [],
-      "detailChecked": false
-    },
-    {
-      "category": "Answer Key",
       "title": "UP PGT Teacher Answer Key 2026 – Out",
       "url": "https://sarkariresult.com.cm/up-pgt-teacher-2026/",
       "source": "https://sarkariresult.com.cm/",
@@ -8699,6 +8647,15 @@
       "category": "Answer Key",
       "title": "MPESB MP Police SI, Subedar Answer Key 2026",
       "url": "https://sarkariresult.com.cm/mp-police-si-subedar-2026/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Answer Key",
+      "title": "BSF HC RO / RM Answer Key 2026",
+      "url": "https://sarkariresult.com.cm/bsf-hc-ro-rm-2025/",
       "source": "https://sarkariresult.com.cm/",
       "facts": [],
       "officialLinks": [],
@@ -9122,6 +9079,15 @@
       "category": "Answer Key",
       "title": "RPSC Sr. Teacher (Sanskrit Edu.) Answer Key 2024 – Out",
       "url": "https://sarkariresult.com.cm/rpsc-senior-teacher-sanskrit-edu-dept-answer-key-2024/",
+      "source": "https://sarkariresult.com.cm/",
+      "facts": [],
+      "officialLinks": [],
+      "detailChecked": false
+    },
+    {
+      "category": "Latest Jobs",
+      "title": "Central Sanskrit University CSU Prak Shastri Online Form 2025",
+      "url": "https://sarkariresult.com.cm/central-sanskrit-university-csu-prak-shastri-online-form-2025/",
       "source": "https://sarkariresult.com.cm/",
       "facts": [],
       "officialLinks": [],
